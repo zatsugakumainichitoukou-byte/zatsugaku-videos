@@ -13,6 +13,11 @@ import edge_tts, edge_tts.communicate as ec
 CA = os.path.expanduser("~/.ccr/ca-bundle.crt")
 if os.path.exists(CA):
     ec._SSL_CTX = ssl.create_default_context(cafile=CA)
+    ec.SSL_CTX = ec._SSL_CTX  # edge-tts 7.x は communicate.SSL_CTX を参照する
+    try:
+        import edge_tts.network as _en; _en.SSL_CTX = ec._SSL_CTX
+    except ImportError:
+        pass
 
 FONT_B = "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc"
 FONT_M = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
