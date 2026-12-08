@@ -1,7 +1,7 @@
 # 雑学太郎 毎日投稿 手順書（スケジュール実行用）
 
 YouTubeチャンネル「雑学太郎」（チャンネルID: UC5btyvlkpQWNlyMhDj2I6Rg）に、毎日19時ごろ
-**横動画（本編）1本＋その一部を切り出したショート1本**を公開する。人の確認なしで最後まで実行する。
+**横動画（本編）1本＋その一部を切り出したショート2本**（19:05と21:00、それぞれ別の雑学）を公開する。人の確認なしで最後まで実行する。
 
 ## 0. 準備
 1. このリポジトリが無ければ `mcp__claude-code-remote__add_repo`（owner: zatsugakumainichitoukou-byte, repo: zatsugaku-videos, access: push）→ 指示どおり clone。
@@ -33,6 +33,7 @@ YouTubeチャンネル「雑学太郎」（チャンネルID: UC5btyvlkpQWNlyMhD
   - `chapter_names`（任意）: チャプター名を変えたいときだけ `{"その1": "バナナはベリー"}` のように書く。
   - `thumbnail`: text（20字以内）, sub, emoji, tag
   - `short`: 10個のうち**いちばん意外な雑学**を `segment` に指定。`hook`（「〜って知ってましたか？」型のつかみ）と `outro`（続きは本編へ誘導）を書く。切り出すパートの1シーン目が「ふたつめは〜」等で始まる場合は `say_short` を付ける。
+  - `short2`（2本目のショート・21:00公開）: `short` と同じ形式（segment / tag / title / description / tags / hook / outro）。`segment` には `short` と**別の**、2番目に意外な雑学を指定する（同じだとエラーになる）。`hook` は `short` と違う型にする（例：1本目が「知ってましたか？」なら2本目は「◯◯と△△、どっちだと思いますか？」や言い切り型）。タイトル・説明文・最初のコメントも1本目と別の文にする。パートの1シーン目を言い換えるときは `say_short2` を付ける。
   - 「まとめ」シーンの呼びかけはYouTube・TikTok共通で使うので、「チャンネル登録」「フォロー」など特定のSNSの言葉は使わない（例：「毎日ひとつ雑学をお届けしています。また明日！」）。
   - タイトル・説明文・タグ（long と short それぞれ）。説明文の最後に必ず「※この動画はAIツールを使って制作しています。」を入れる。ショートのタイトル末尾に `#雑学 #shorts`。
 
@@ -40,16 +41,16 @@ YouTubeチャンネル「雑学太郎」（チャンネルID: UC5btyvlkpQWNlyMhD
 ```
 python3 pipeline/make_video.py scripts/YYYYMMDD.json out --frames   # 静止画チェック
 ```
-`out/work_long/` と `out/work_short/` のJPGを数枚 Read で目視し、文字のはみ出し・不自然な改行（行頭の「」」「ゃ」、行末の「「」など）や、見出しが単語の途中で折り返していないか確認。気になる場合は見出しを短くする。問題があれば台本の文言を直す。
+`out/work_long/`・`out/work_short/`・`out/work_short2/` のJPGを数枚 Read で目視し、文字のはみ出し・不自然な改行（行頭の「」」「ゃ」、行末の「「」など）や、見出しが単語の途中で折り返していないか確認。気になる場合は見出しを短くする。問題があれば台本の文言を直す。
 ```
 python3 pipeline/make_video.py scripts/YYYYMMDD.json out
 ```
-出力: `out/YYYYMMDD_long.mp4`, `out/YYYYMMDD_short.mp4`, `out/YYYYMMDD_tiktok.mp4`（本編と同じ内容の縦型・TikTok用）, `out/YYYYMMDD_thumb.png`
+出力: `out/YYYYMMDD_long.mp4`, `out/YYYYMMDD_short.mp4`, `out/YYYYMMDD_short2.mp4`, `out/YYYYMMDD_tiktok.mp4`（本編と同じ内容の縦型・TikTok用）, `out/YYYYMMDD_thumb.png`
 - 本編は**8分以上**（目標10分前後・上限なし。長くても削らない）、TikTok版は**61秒以上**にする（どちらも短いとWARNINGが出る）。出たら台本を足して作り直す。
 - 本編の作成には20分ほどかかる。
 
 ## 4. 公開用URLの用意
-動画ファイルは main に入れない。別ディレクトリで孤立ブランチ `upload-YYYYMMDD` を作り、4ファイル（long / short / tiktok / thumb）だけをコミットして push する。
+動画ファイルは main に入れない。別ディレクトリで孤立ブランチ `upload-YYYYMMDD` を作り、5ファイル（long / short / short2 / tiktok / thumb）だけをコミットして push する。
 URL: `https://raw.githubusercontent.com/zatsugakumainichitoukou-byte/zatsugaku-videos/upload-YYYYMMDD/<ファイル名>`
 
 ## 5. YouTubeへ投稿予約（Metricool。blogId `8198074`、`createScheduledPost`）
@@ -59,14 +60,15 @@ Metricoolは予約時に動画を自社サーバーへコピーするので、Gi
    - `text`: 説明文。`out/YYYYMMDD_meta.json` の `long.chapters` を「■目次」の見出しの下にそのまま貼る（YouTubeが自動で目次にする）。最後に「※この動画はAIツールを使って制作しています。」
    - `youtubeData`: `{"title": "<タイトル>", "type": "video", "privacy": "public", "tags": [...], "category": "EDUCATION", "madeForKids": false, "isAiGeneratedContent": false}`
 2. **ショート**：公開日時は今日の **19:05**。`media`: ショートのraw URL。`youtubeData` の `type` は `"short"`、ほかは同じ（サムネは付けない）。説明文の1行目付近に「▶本編（フル版）はこちら https://www.youtube.com/channel/UC5btyvlkpQWNlyMhDj2I6Rg/videos」を入れる。
-3. 横動画・ショートとも `firstCommentText` に、チャンネルからの最初のコメントを入れる（あとで毛糸さんが手で「固定」する）。どちらも**意見が分かれて、ちょっとした議論が起きそうな問いかけ**にする（参考動画の方針）。二択や「どっち派？」で、どちらを選んでも間違いではないもの。横動画の例：「この中で一番『知っても役に立たない』のは何番？」「正直、◯番はウソだと思った人いる？」。ショートは、その雑学に合わせた問いかけ（例：ピラミッドとクレオパトラの話なら「タイムスリップできるなら、ピラミッドを作ってる時代とクレオパトラの時代、どっちに行く？」）。政治・宗教・特定の人や地域を下げる話題、炎上を狙う言い方は避ける。1〜2行、絵文字1つ程度、URLは入れない（本編へは毛糸さんが手で「関連動画」を設定している）。毎日同じ文にならないよう、ネタに合わせて変える。もし `firstCommentText` 付きでエラーになったら、外して予約し直し、報告に書く。
-4. 返ってきた `uuid` と `plannerUrl` を控える。エラーが出たら1回だけ再試行し、それでも失敗したらそこで止めて報告する。
-5. 予約したら作業を終えてよい（公開はMetricoolが行う）。翌日のレポートで公開を確認する。
+3. **ショート2本目**：公開日時は今日の **21:00**。`media`: `YYYYMMDD_short2.mp4` のraw URL。タイトル・説明文・タグは `out/YYYYMMDD_meta.json` の `short2`。ほかは1本目のショートと同じ（本編への誘導行も入れる、サムネは付けない）。
+4. 横動画・ショート2本とも `firstCommentText` に、チャンネルからの最初のコメントを入れる（あとで毛糸さんが手で「固定」する）。どちらも**意見が分かれて、ちょっとした議論が起きそうな問いかけ**にする（参考動画の方針）。二択や「どっち派？」で、どちらを選んでも間違いではないもの。横動画の例：「この中で一番『知っても役に立たない』のは何番？」「正直、◯番はウソだと思った人いる？」。ショートは、その雑学に合わせた問いかけ（例：ピラミッドとクレオパトラの話なら「タイムスリップできるなら、ピラミッドを作ってる時代とクレオパトラの時代、どっちに行く？」）。政治・宗教・特定の人や地域を下げる話題、炎上を狙う言い方は避ける。1〜2行、絵文字1つ程度、URLは入れない（本編へは毛糸さんが手で「関連動画」を設定している）。毎日同じ文にならないよう、ネタに合わせて変える。もし `firstCommentText` 付きでエラーになったら、外して予約し直し、報告に書く。
+5. 返ってきた `uuid` と `plannerUrl` を控える。エラーが出たら1回だけ再試行し、それでも失敗したらそこで止めて報告する。
+6. 予約したら作業を終えてよい（公開はMetricoolが行う）。翌日のレポートで公開を確認する。
 
 ## 6. 記録
-- `topics.json` に `{"date", "theme", "format", "style", "voice_preset", "facts":[...], "long_title", "short_title", "metricool_uuids":[...]}（YouTubeの動画IDは予約時点では分からないので、タイトルで記録する）` を追記。
+- `topics.json` に `{"date", "theme", "format", "style", "voice_preset", "facts":[...], "long_title", "short_title", "short2_title", "metricool_uuids":[...]}（uuidは本編・ショート・ショート2の順）（YouTubeの動画IDは予約時点では分からないので、タイトルで記録する）` を追記。
 - `scripts/YYYYMMDD.json` と `topics.json` を main にコミットして push（`git -c push.negotiate=true push origin main`）。
-- 最後に、タイトル2本・動画URL2本・扱った雑学の一覧を短く報告する。
+- 最後に、タイトル3本・動画URL3本・扱った雑学の一覧を短く報告する。
 
 ## 7. Instagramリール・TikTokへの投稿予約（Metricool、毎日）
 有料プラン（Starter）なので投稿数の上限はない。**毎日**両方に出す。

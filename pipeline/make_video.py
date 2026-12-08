@@ -419,14 +419,21 @@ def main(path, outdir, frames_only=False):
     long_durs = None
     if not SHORT_ONLY: long_durs = render_video(s["scenes"], "long", s, outdir, "long", seed, frames_only)
     # ショート(縦) = 本編の1パートを切り出し＋冒頭フック＋本編への誘導
+    # "short"（19:05公開）と、任意の "short2"（2本目・別の雑学）を同じ作り方で書き出す
     sh = s["short"]
-    seg = [dict(sc, tag=sh.get("tag", "今日の雑学"), say=sc.get("say_short", sc["say"]),
-                caption=sc.get("caption_short", sc.get("say_short", sc["caption"])))
-           for sc in s["scenes"] if sc.get("tag") == sh["segment"]]
-    sscenes = [dict(sh["hook"], tag=sh.get("tag", "今日の雑学"), theme=seg[0].get("theme", 0))] + seg + \
-              [dict(sh["outro"], tag=sh.get("tag", "今日の雑学"), theme=seg[0].get("theme", 0))]
-    for sc in sscenes: sc.setdefault("caption", sc["say"])
-    render_video(sscenes, "short", s, outdir, "short", seed + 1, frames_only)
+    for key, sd in (("short", 1), ("short2", 3)):
+        if key not in s: continue
+        q = s[key]
+        if key == "short2" and q["segment"] == sh["segment"]:
+            raise ValueError("short2.segment は short.segment と別の雑学にすること")
+        seg = [dict(sc, tag=q.get("tag", "今日の雑学"), say=sc.get(f"say_{key}", sc["say"]),
+                    caption=sc.get(f"caption_{key}", sc.get(f"say_{key}", sc["caption"])))
+               for sc in s["scenes"] if sc.get("tag") == q["segment"]]
+        if not seg: raise ValueError(f"{key}.segment '{q['segment']}' に当たるシーンがない")
+        sscenes = [dict(q["hook"], tag=q.get("tag", "今日の雑学"), theme=seg[0].get("theme", 0))] + seg + \
+                  [dict(q["outro"], tag=q.get("tag", "今日の雑学"), theme=seg[0].get("theme", 0))]
+        for sc in sscenes: sc.setdefault("caption", sc["say"])
+        render_video(sscenes, "short", s, outdir, key, seed + sd, frames_only)
     # TikTok用（縦・本編の全編。収益化対象の1分以上にする）
     if not SHORT_ONLY and not s.get("no_tiktok"):
         tags = s.get("tiktok_tags")
@@ -441,6 +448,8 @@ def main(path, outdir, frames_only=False):
     draw_thumb(s, outdir)
     meta = {"long": {k: s[k] for k in ("title", "description", "tags")},
             "short": {k: sh[k] for k in ("title", "description", "tags")}}
+    if "short2" in s:
+        meta["short2"] = {k: s["short2"][k] for k in ("title", "description", "tags")}
     if long_durs:
         # YouTubeのチャプター（タグが変わる所ごと。0:00から始め、各10秒以上）
         t, last, chapters = 0.0, None, []

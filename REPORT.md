@@ -16,7 +16,8 @@ GitHubリポジトリ zatsugakumainichitoukou-byte/zatsugaku-videos を追加し
 - YouTubeの数字はMetricool側への反映が2〜3日遅れることがある。直近の動画の数字が0や空のときは「反映待ちの可能性」と書く。
 - 取得に失敗した項目は推測で埋めず「取得できず」と書く。
 
-- 前日にMetricoolで予約した投稿（YouTube・Instagram・TikTok）が公開されたかも確認し、されていなければ報告の冒頭に書く（`getScheduledPosts` に残っている／エラーになっているものがないか）。
+- YouTubeショートは2026-12-08から1日2本（19:05と21:00、同じ本編の別の雑学）。動画ごとの記録では `short_slot`（1本目=1／2本目=2、公開時刻で判定）を付け、7日間の数字ではショートの本数が増えた点に注意して前週と比べる（1本あたりの平均も添える）。2本目を始めてから1〜2週間は、1本目と2本目の再生数の差と、本数を増やしたことによるショート合計の変化を報告に1行入れる。
+- 前日にMetricoolで予約した投稿（YouTube本編・ショート2本・Instagram・TikTok）が公開されたかも確認し、されていなければ報告の冒頭に書く（`getScheduledPosts` に残っている／エラーになっているものがないか）。
 
 ## 3. 保存
 `stats/YYYYMMDD.json` に、期間・SNS別合計・動画ごとの数字（YouTubeは topics.json と動画ID、または公開日とタイトルで突き合わせ、その日の theme / format / style / voice_preset と、横動画かショートかを付ける）を保存し、main に push。
