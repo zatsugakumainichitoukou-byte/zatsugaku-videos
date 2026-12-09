@@ -1,0 +1,646 @@
+{
+ "date": "2026-12-09",
+ "collected_at": "2026-12-10T08:48+09:00",
+ "period": {
+  "yesterday": "2026-12-09",
+  "last_7d": "2026-12-03〜2026-12-09"
+ },
+ "note": "動画ごとの数字は取得時点の累計。『昨日』=12/09公開分（公開から約半日）。YouTube動画別(YTVV)は前回から更新なし（12/06公開分まで。12/07〜12/09の8本は未反映＝反映待ちの可能性）。YTEV02/05/06/03は12/06まで追加（12/06: 総再生125・登録±0、収益0）。YTEV01 12/09=11（±0）。TKEV07 12/09=4（±0）。Instagramフォロワー（IGEV01/43/44）は12/03〜12/09すべてnull→取得できず。TKPO13全件null。12/08のInstagramリールは前回19→131に回復＝前回は集計遅れだった。予約投稿5件（12/09 19:00 YT本編pMROfeoVLgw、19:05ショート1本目x9j4gGlixf8、21:00ショート2本目0GVUs-FQQ9U、19:10 IG・TikTok）はすべてPUBLISHED。",
+ "totals": {
+  "youtube": {
+   "yesterday": {
+    "views": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "videos_published": 3,
+    "status": "12/09公開分はMetricool未反映"
+   },
+   "growth_since_prev_report": {
+    "views": 0,
+    "note": "YTVVは前回から変化なし（データ更新が止まっている可能性）"
+   },
+   "last_7d": {
+    "views": 665,
+    "likes": 1,
+    "comments": 8,
+    "shares": 0,
+    "videos": 8,
+    "videos_published": 16,
+    "reflected_note": "12/03〜12/06公開の8本のみ反映。12/07(2)・12/08(3)・12/09(3)は未反映",
+    "shorts": {
+     "views": 571,
+     "likes": 1,
+     "comments": 4,
+     "shares": 0,
+     "videos": 4,
+     "avg_per_video": 142.8
+    },
+    "long": {
+     "views": 94,
+     "likes": 0,
+     "comments": 4,
+     "shares": 0,
+     "videos": 4
+    }
+   },
+   "subscribers": 11,
+   "subscribers_note": "YTEV01 12/09=11（12/08=11、±0）。7日間: 12/03=9→12/09=11で+2",
+   "channel_views_YTEV02": {
+    "2026-12-03": 596,
+    "2026-12-04": 197,
+    "2026-12-05": 345,
+    "2026-12-06": 125
+   },
+   "subs_gained_lost_YTEV05_06": {
+    "2026-12-03": [
+     0,
+     0
+    ],
+    "2026-12-04": [
+     2,
+     1
+    ],
+    "2026-12-05": [
+     0,
+     0
+    ],
+    "2026-12-06": [
+     0,
+     0
+    ]
+   },
+   "revenue_YTEV03": {
+    "〜2026-12-06": 0.0
+   }
+  },
+  "tiktok": {
+   "yesterday": {
+    "views": 53,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "videos": 1,
+    "followers_change": "±0（TKEV07 12/08=4→12/09=4）"
+   },
+   "growth_since_prev_report": {
+    "views": 60
+   },
+   "last_7d": {
+    "views": 549,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "videos": 7,
+    "followers_change": "+1（TKEV07 12/03=3→12/09=4）"
+   },
+   "followers": 4
+  },
+  "instagram": {
+   "yesterday": {
+    "views": 136,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "videos": 1,
+    "followers_change": "取得できず（IGEV43/44 null）"
+   },
+   "growth_since_prev_report": {
+    "views": 248
+   },
+   "last_7d": {
+    "views": 898,
+    "likes": 2,
+    "comments": 7,
+    "shares": 0,
+    "saves": 0,
+    "videos": 7
+   },
+   "followers": "取得できず"
+  }
+ },
+ "goal": {
+  "stage": "収益化達成",
+  "revenue_30d_jpy": 0,
+  "note": "YTEV03は12/06までの合計0ドル"
+ },
+ "comparison": {
+  "first_morning_views": {
+   "instagram": {
+    "11/19動物": 79,
+    "11/20宇宙": 109,
+    "11/21地理": 131,
+    "11/22生活用品": 113,
+    "11/23人体": 125,
+    "11/24日本語": 135,
+    "11/25植物": 142,
+    "11/26食べ物": 90,
+    "11/27歴史": 159,
+    "11/28動物": 105,
+    "11/29地理": 130,
+    "11/30宇宙": 51,
+    "12/01生活用品": 112,
+    "12/02日本語": 98,
+    "12/03人体": 112,
+    "12/04食べ物": 53,
+    "12/05歴史": 82,
+    "12/06動物": 146,
+    "12/07天気": 139,
+    "12/08海": 19,
+    "12/09生活用品": 136
+   },
+   "tiktok": {
+    "11/21地理": 70,
+    "11/22生活用品": 22,
+    "11/23人体": 61,
+    "11/24日本語": null,
+    "11/25植物": 57,
+    "11/26食べ物": 57,
+    "11/27歴史": 66,
+    "11/28動物": 54,
+    "11/29地理": 54,
+    "11/30宇宙": 60,
+    "12/01生活用品": 49,
+    "12/02日本語": 40,
+    "12/03人体": 46,
+    "12/04食べ物": 59,
+    "12/05歴史": 67,
+    "12/06動物": 52,
+    "12/07天気": 50,
+    "12/08海": 57,
+    "12/09生活用品": 53
+   }
+  },
+  "youtube_short_first_reflect": {
+   "7_xm4SCnhr4_地理(11/29)": 364,
+   "wQ96flR3q_g_宇宙(11/30)": 84,
+   "wox1XCy4qF8_生活用品(12/01)": 145,
+   "CEq4IgeYXf4_日本語(12/02)": 95,
+   "uh4049qjrH4_人体(12/03)": 31,
+   "VQVwKdbF9UU_食べ物(12/04)": 184,
+   "3re-axQBjK4_歴史(12/05)": 290,
+   "NEH2u_nQcZk_動物(12/06)": 64
+  },
+  "short_slot_compare": "YouTube未反映のため1本目と2本目の比較はまだできない（12/08・12/09の各2本が反映待ち）"
+ },
+ "videos": {
+  "youtube": [
+   {
+    "video_id": "NEH2u_nQcZk",
+    "type": "short",
+    "published_jst": "2026-12-06T19:05:53+09:00",
+    "date": "2026-12-06",
+    "title": "年をとると赤ちゃんに戻る！？“若返るクラゲ”ベニクラゲ #雑学 #shorts",
+    "theme": "動物",
+    "format": "10選",
+    "style": "pastel",
+    "voice_preset": "nanami",
+    "views": 64,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "avg_view_duration_sec": 39,
+    "views_since_prev": 0,
+    "short_slot": 1
+   },
+   {
+    "video_id": "2TkVs5Svz00",
+    "type": "long",
+    "published_jst": "2026-12-06T19:05:15+09:00",
+    "date": "2026-12-06",
+    "title": "クマムシは宇宙でも生き返った！？知るほど見る目が変わる動物の“すごい能力”10選【雑学】",
+    "theme": "動物",
+    "format": "10選",
+    "style": "pastel",
+    "voice_preset": "nanami",
+    "views": 10,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "avg_view_duration_sec": 50,
+    "views_since_prev": 0
+   },
+   {
+    "video_id": "3re-axQBjK4",
+    "type": "short",
+    "published_jst": "2026-12-05T19:06:14+09:00",
+    "date": "2026-12-05",
+    "title": "クレオパトラはピラミッドより月面着陸に近い…本当？ウソ？ #雑学 #shorts",
+    "theme": "歴史",
+    "format": "本当？ウソ？",
+    "style": "night",
+    "voice_preset": "keita_bright",
+    "views": 290,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "avg_view_duration_sec": 42,
+    "views_since_prev": 0,
+    "short_slot": 1
+   },
+   {
+    "video_id": "BBZIYll9pKQ",
+    "type": "long",
+    "published_jst": "2026-12-05T19:06:10+09:00",
+    "date": "2026-12-05",
+    "title": "クレオパトラは“月面着陸”のほうが時代が近い！？ 歴史の常識10個を本当かウソかでジャッジ【雑学】",
+    "theme": "歴史",
+    "format": "本当？ウソ？",
+    "style": "night",
+    "voice_preset": "keita_bright",
+    "views": 81,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "avg_view_duration_sec": 56,
+    "views_since_prev": 0
+   },
+   {
+    "video_id": "64JDxxwddgk",
+    "type": "long",
+    "published_jst": "2026-12-04T19:09:12+09:00",
+    "date": "2026-12-04",
+    "title": "昔の寿司はご飯を捨てていた！？発酵食から回転寿司まで「寿司」の1000年を深掘りしてみた【雑学】",
+    "theme": "食べ物",
+    "format": "深掘り",
+    "style": "note",
+    "voice_preset": "nanami_calm",
+    "views": 3,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "avg_view_duration_sec": 0,
+    "views_since_prev": 0
+   },
+   {
+    "video_id": "VQVwKdbF9UU",
+    "type": "short",
+    "published_jst": "2026-12-04T19:07:59+09:00",
+    "date": "2026-12-04",
+    "title": "江戸時代、トロは捨てられていた!? #雑学 #shorts",
+    "theme": "食べ物",
+    "format": "深掘り",
+    "style": "note",
+    "voice_preset": "nanami_calm",
+    "views": 184,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "avg_view_duration_sec": 6,
+    "views_since_prev": 0,
+    "short_slot": 1
+   },
+   {
+    "video_id": "xBkwVfKkFzM",
+    "type": "long",
+    "published_jst": "2026-12-03T19:15:27+09:00",
+    "date": "2026-12-03",
+    "title": "小腸は“テニスコート”じゃなかった！？自分の体なのに知らなかった人体のウソみたいな本当ランキング10【雑学】",
+    "theme": "人体",
+    "format": "ランキング",
+    "style": "pop",
+    "voice_preset": "keita_bright",
+    "views": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "avg_view_duration_sec": null,
+    "views_since_prev": 0
+   },
+   {
+    "video_id": "uh4049qjrH4",
+    "type": "short",
+    "published_jst": "2026-12-03T19:09:57+09:00",
+    "date": "2026-12-03",
+    "title": "小腸の広さ「テニスコート1面分」は古い説だった!? #雑学 #shorts",
+    "theme": "人体",
+    "format": "ランキング",
+    "style": "pop",
+    "voice_preset": "keita_bright",
+    "views": 33,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "avg_view_duration_sec": 20,
+    "views_since_prev": 0,
+    "short_slot": 1
+   }
+  ],
+  "youtube_pending": [
+   {
+    "video_id": "rq02-leTNZM",
+    "type": "long",
+    "date": "2026-12-07",
+    "title": "「降水確率30%」の本当の意味、答えられる？毎日見ているのに知らない天気のクイズ10問【雑学】",
+    "status": "Metricool未反映"
+   },
+   {
+    "video_id": "MBulRiyOXsw",
+    "type": "short",
+    "short_slot": 1,
+    "date": "2026-12-07",
+    "title": "日本がつけた台風の名前は全部〇〇だった！？ #雑学 #shorts",
+    "status": "Metricool未反映"
+   },
+   {
+    "video_id": "bURtN1obCW4",
+    "type": "long",
+    "date": "2026-12-08",
+    "title": "世界最大の滝は“海の中”にあった！海のウソみたいな本当ランキング10【雑学】",
+    "theme": "海",
+    "format": "ランキング",
+    "style": "note",
+    "voice_preset": "nanami_calm",
+    "status": "Metricool未反映"
+   },
+   {
+    "video_id": "giM1MLaeiQ4",
+    "type": "short",
+    "short_slot": 1,
+    "date": "2026-12-08",
+    "title": "世界最大の滝は、誰も見られない“海の中”にあった！？ #雑学 #shorts",
+    "theme": "海",
+    "format": "ランキング",
+    "style": "note",
+    "voice_preset": "nanami_calm",
+    "status": "Metricool未反映"
+   },
+   {
+    "video_id": "4xHAMahoHjg",
+    "type": "short",
+    "short_slot": 2,
+    "date": "2026-12-08",
+    "title": "世界一長い山脈、地図帳には載っていない場所にあった #雑学 #shorts",
+    "theme": "海",
+    "format": "ランキング",
+    "style": "note",
+    "voice_preset": "nanami_calm",
+    "status": "Metricool未反映"
+   },
+   {
+    "video_id": "pMROfeoVLgw",
+    "type": "long",
+    "date": "2026-12-09",
+    "title": "鏡は“左右逆”じゃなかった！？ 家の中の常識10個、本当かウソかジャッジ【雑学】",
+    "theme": "生活用品",
+    "format": "本当？ウソ？",
+    "style": "pastel",
+    "voice_preset": "keita_bright",
+    "status": "Metricool未反映"
+   },
+   {
+    "video_id": "x9j4gGlixf8",
+    "type": "short",
+    "short_slot": 1,
+    "date": "2026-12-09",
+    "title": "古い窓ガラスの下が厚いのは“ガラスが流れた”から…本当？ウソ？ #雑学 #shorts",
+    "theme": "生活用品",
+    "format": "本当？ウソ？",
+    "style": "pastel",
+    "voice_preset": "keita_bright",
+    "status": "Metricool未反映"
+   },
+   {
+    "video_id": "0GVUs-FQQ9U",
+    "type": "short",
+    "short_slot": 2,
+    "date": "2026-12-09",
+    "title": "鏡は左右を逆に映していない。入れかえているのは“前と後ろ” #雑学 #shorts",
+    "theme": "生活用品",
+    "format": "本当？ウソ？",
+    "style": "pastel",
+    "voice_preset": "keita_bright",
+    "status": "Metricool未反映"
+   }
+  ],
+  "tiktok": [
+   {
+    "published_utc": "20261209101021",
+    "published_jst": "2026-12-09T19:10:21+09:00",
+    "url": "https://www.tiktok.com/@zatsugaku.taro/video/7717244551550864646",
+    "date": "2026-12-09",
+    "theme": "生活用品",
+    "format": "本当？ウソ？",
+    "style": "pastel",
+    "voice_preset": "keita_bright",
+    "views": 53,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "full_watch_rate": null,
+    "views_since_prev": null
+   },
+   {
+    "published_utc": "20261208101036",
+    "published_jst": "2026-12-08T19:10:36+09:00",
+    "url": "https://www.tiktok.com/@zatsugaku.taro/video/7716873569065602312",
+    "date": "2026-12-08",
+    "theme": "海",
+    "format": "ランキング",
+    "style": "note",
+    "voice_preset": "nanami_calm",
+    "views": 64,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "full_watch_rate": null,
+    "views_since_prev": 7
+   },
+   {
+    "published_utc": "20261207101023",
+    "published_jst": "2026-12-07T19:10:23+09:00",
+    "url": "https://www.tiktok.com/@zatsugaku.taro/video/7716502443244260628",
+    "date": "2026-12-07",
+    "theme": "天気",
+    "format": "クイズ",
+    "style": "pop",
+    "voice_preset": "keita",
+    "views": 74,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "full_watch_rate": null,
+    "views_since_prev": 0
+   },
+   {
+    "published_utc": "20261206101046",
+    "published_jst": "2026-12-06T19:10:46+09:00",
+    "url": "https://www.tiktok.com/@zatsugaku.taro/video/7716131425438715156",
+    "date": "2026-12-06",
+    "theme": "動物",
+    "format": "10選",
+    "style": "pastel",
+    "voice_preset": "nanami",
+    "views": 76,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "full_watch_rate": null,
+    "views_since_prev": 0
+   },
+   {
+    "published_utc": "20261205101041",
+    "published_jst": "2026-12-05T19:10:41+09:00",
+    "url": "https://www.tiktok.com/@zatsugaku.taro/video/7715760338112924949",
+    "date": "2026-12-05",
+    "theme": "歴史",
+    "format": "本当？ウソ？",
+    "style": "night",
+    "voice_preset": "keita_bright",
+    "views": 117,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "full_watch_rate": null,
+    "views_since_prev": 0
+   },
+   {
+    "published_utc": "20261204101033",
+    "published_jst": "2026-12-04T19:10:33+09:00",
+    "url": "https://www.tiktok.com/@zatsugaku.taro/video/7715389208969481492",
+    "date": "2026-12-04",
+    "theme": "食べ物",
+    "format": "深掘り",
+    "style": "note",
+    "voice_preset": "nanami_calm",
+    "views": 87,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "full_watch_rate": null,
+    "views_since_prev": 0
+   },
+   {
+    "published_utc": "20261203101037",
+    "published_jst": "2026-12-03T19:10:37+09:00",
+    "url": "https://www.tiktok.com/@zatsugaku.taro/video/7715018135950183688",
+    "date": "2026-12-03",
+    "theme": "人体",
+    "format": "ランキング",
+    "style": "pop",
+    "voice_preset": "keita_bright",
+    "views": 78,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "full_watch_rate": null,
+    "views_since_prev": 0
+   }
+  ],
+  "instagram": [
+   {
+    "published_utc": "20261209101154",
+    "published_jst": "2026-12-09T19:11:54+09:00",
+    "url": "https://www.instagram.com/reel/DguVTrEpaEw/",
+    "date": "2026-12-09",
+    "theme": "生活用品",
+    "format": "本当？ウソ？",
+    "style": "pastel",
+    "voice_preset": "keita_bright",
+    "views": 136,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "views_since_prev": null
+   },
+   {
+    "published_utc": "20261208101158",
+    "published_jst": "2026-12-08T19:11:58+09:00",
+    "url": "https://www.instagram.com/reel/DgrwfrbNCS6/",
+    "date": "2026-12-08",
+    "theme": "海",
+    "format": "ランキング",
+    "style": "note",
+    "voice_preset": "nanami_calm",
+    "views": 131,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "views_since_prev": 112
+   },
+   {
+    "published_utc": "20261207101157",
+    "published_jst": "2026-12-07T19:11:57+09:00",
+    "url": "https://www.instagram.com/reel/DgpLtGpyx10/",
+    "date": "2026-12-07",
+    "theme": "天気",
+    "format": "クイズ",
+    "style": "pop",
+    "voice_preset": "keita",
+    "views": 139,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "views_since_prev": 0
+   },
+   {
+    "published_utc": "20261206101155",
+    "published_jst": "2026-12-06T19:11:55+09:00",
+    "url": "https://www.instagram.com/reel/Dgmm5vMhd4i/",
+    "date": "2026-12-06",
+    "theme": "動物",
+    "format": "10選",
+    "style": "pastel",
+    "voice_preset": "nanami",
+    "views": 148,
+    "likes": 2,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "views_since_prev": 0
+   },
+   {
+    "published_utc": "20261205101200",
+    "published_jst": "2026-12-05T19:12:00+09:00",
+    "url": "https://www.instagram.com/reel/DgkCG-OT4zT/",
+    "date": "2026-12-05",
+    "theme": "歴史",
+    "format": "本当？ウソ？",
+    "style": "night",
+    "voice_preset": "keita_bright",
+    "views": 115,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "views_since_prev": 0
+   },
+   {
+    "published_utc": "20261204101155",
+    "published_jst": "2026-12-04T19:11:55+09:00",
+    "url": "https://www.instagram.com/reel/DghdURrBh_d/",
+    "date": "2026-12-04",
+    "theme": "食べ物",
+    "format": "深掘り",
+    "style": "note",
+    "voice_preset": "nanami_calm",
+    "views": 117,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "views_since_prev": 0
+   },
+   {
+    "published_utc": "20261203101211",
+    "published_jst": "2026-12-03T19:12:11+09:00",
+    "url": "https://www.instagram.com/reel/Dge4mzliTIS/",
+    "date": "2026-12-03",
+    "theme": "人体",
+    "format": "ランキング",
+    "style": "pop",
+    "voice_preset": "keita_bright",
+    "views": 112,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "views_since_prev": 0
+   }
+  ]
+ }
+}
