@@ -87,7 +87,12 @@ def wrap_ja(text, f, maxw):
         if _probe.textlength(cur + ch, font=f) > maxw and cur:
             if ch in "、。！？」』）ーゃゅょっャュョッぁぃぅぇぉァィゥェォ…":
                 cur += ch; lines.append(cur); cur = ""; continue
-            if cur[-1] in "「『（":  # 開きかっこを行末に残さない
+            run = 0  # 数字・英字の途中で折り返さない（例：「1/6回」「N/ASA」）
+            while run < len(cur) and cur[-1 - run].isascii() and cur[-1 - run].isalnum():
+                run += 1
+            if ch.isascii() and ch.isalnum() and 0 < run < min(8, len(cur)):
+                lines.append(cur[:-run]); cur = cur[-run:] + ch
+            elif cur[-1] in "「『（":  # 開きかっこを行末に残さない
                 lines.append(cur[:-1]); cur = cur[-1] + ch
             else:
                 lines.append(cur); cur = ch
