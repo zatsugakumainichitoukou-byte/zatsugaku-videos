@@ -416,10 +416,31 @@ def draw_thumb(s, outdir):
     paste(fr, e.rotate(-8, expand=True, resample=Image.BICUBIC), 860, 170)
     fr.convert("RGB").save(f"{outdir}/{s['slug']}_thumb.png")
 
+def check_opening(s):
+    """本編の冒頭で離脱されないためのチェック（RUNBOOK「冒頭のルール」）。"""
+    sc = s["scenes"]
+    intro = 0
+    while intro < len(sc) and sc[intro].get("tag") == sc[0].get("tag"): intro += 1
+    if intro > 1:
+        raise ValueError(f"導入シーンが{intro}個ある。導入は1シーンだけにして、すぐ1つ目の雑学に入ること")
+    first = sc[0]["say"]
+    if len(first) > 70:
+        raise ValueError(f"冒頭のナレーションが{len(first)}字ある。70字以内にすること（最初の5秒で問いかける）")
+    for ng in ("こんにちは", "こんばんは", "どうも", "雑学太郎です", "今日は", "今回は"):
+        if ng in first[:15]:
+            raise ValueError(f"冒頭が「{ng}」で始まっている。あいさつや前置きなしで、いきなり問いかけから始めること")
+    tags = [t.get("tag") for t in sc[intro:] if t.get("tag") != "まとめ"]
+    order = list(dict.fromkeys(tags))
+    seg = s.get("short", {}).get("segment")
+    if seg in order and order.index(seg) < len(order) // 2:
+        print(f"WARNING: いちばん意外な雑学（{seg}）が前半にある。後半に置くと最後まで見てもらいやすい")
+
+
 def main(path, outdir, frames_only=False):
     s = json.load(open(path)); os.makedirs(outdir, exist_ok=True)
     seed = int(hashlib.md5(s["slug"].encode()).hexdigest()[:6], 16)
     for sc in s["scenes"]: sc.setdefault("caption", sc["say"])
+    check_opening(s)
     # 本編(横)
     long_durs = None
     if not SHORT_ONLY: long_durs = render_video(s["scenes"], "long", s, outdir, "long", seed, frames_only)
