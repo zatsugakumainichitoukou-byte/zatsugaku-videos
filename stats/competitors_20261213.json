@@ -1,0 +1,97 @@
+{
+  "week": "2026-12-07〜2026-12-13",
+  "collected_at": "2026-12-14T09:00+09:00",
+  "note": "YTCO06=期間内投稿数、YTCO11/07/09はMetricoolの値そのまま（1本平均の可能性）。subscribers_changeは前週（competitors_20261206）比。",
+  "channels": [
+    {
+      "name": "【ゆっくり解説】9割が知らない雑学",
+      "subscribers": 504000,
+      "subscribers_change": 1000,
+      "videos": 0,
+      "views": 0.0,
+      "likes": 0.0,
+      "comments": 0.0
+    },
+    {
+      "name": "雑学ミステリー通信",
+      "subscribers": 233000,
+      "subscribers_change": 0,
+      "videos": 0,
+      "views": 0.0,
+      "likes": 0.0,
+      "comments": 0.0
+    },
+    {
+      "name": "ヤマヤデの生き様ッ！",
+      "subscribers": 297000,
+      "subscribers_change": 4000,
+      "videos": 7,
+      "views": 329010.85714285716,
+      "likes": 5073.571428571428,
+      "comments": 89.0
+    },
+    {
+      "name": "光と闇の雑学",
+      "subscribers": 71700,
+      "subscribers_change": 1300,
+      "videos": 16,
+      "views": 119766.25,
+      "likes": 2530.3125,
+      "comments": 172.125
+    },
+    {
+      "name": "圧縮雑学チャンネル",
+      "subscribers": 347000,
+      "subscribers_change": 0,
+      "videos": 1,
+      "views": 26816.0,
+      "likes": 489.0,
+      "comments": 55.0
+    },
+    {
+      "name": "雑学王子ミツル - 役立つ雑学",
+      "subscribers": 285000,
+      "subscribers_change": 1000,
+      "videos": 0,
+      "views": 0.0,
+      "likes": 0.0,
+      "comments": 0.0
+    },
+    {
+      "name": "心に響く名言・タメになる雑学",
+      "subscribers": 121000,
+      "subscribers_change": 2000,
+      "videos": 5,
+      "views": 99749.6,
+      "likes": 653.0,
+      "comments": 42.0
+    },
+    {
+      "name": "『国の雑学』解説チャンネル【ゆっくり解説】",
+      "subscribers": 15100,
+      "subscribers_change": 0,
+      "videos": 0,
+      "views": 0.0,
+      "likes": 0.0,
+      "comments": 0.0
+    },
+    {
+      "name": "爆笑ショート雑学",
+      "subscribers": 294,
+      "subscribers_change": -2,
+      "videos": 0,
+      "views": 0.0,
+      "likes": 0.0,
+      "comments": 0.0
+    },
+    {
+      "name": "ゆっくり科学解説大学",
+      "subscribers": 14900,
+      "subscribers_change": 0,
+      "videos": 0,
+      "views": 0.0,
+      "likes": 0.0,
+      "comments": 0.0
+    }
+  ]
+}
