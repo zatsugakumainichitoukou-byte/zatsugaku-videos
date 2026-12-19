@@ -9,6 +9,7 @@ YouTubeチャンネル「雑学太郎」（チャンネルID: UC5btyvlkpQWNlyMhD
 3. `topics.json` を読み、過去に扱ったテーマ・雑学を把握する。
 
 ## 1. 日替わりの組み合わせを決める（量産型に見せないため）
+- **最初に `plan.json`（毛糸さんのネタ表）を見る。** 今日の日付があれば、テーマ・構成（format）・必ず入れる雑学・ショート1本目の雑学はそれに従い、下の日替わりルールより優先する（`style` と `voice_preset` はいつもどおり選ぶ）。指定の雑学に同じテーマの雑学を足して10個にする。
 - `tuning.json` の重み（毎週のデータで自動調整される）に比例して選ぶ。重みの高いものほど多く使うが、下の「前日と同じものを避ける」ルールのほうを優先する。`title_tips` があればタイトル・つかみに反映する。ジャンルも `tuning.json` の `genre` の重みで選ぶ（ここにないジャンルも時々は試してよい）。
 `topics.json` の直近の記録を見て、**前日と同じものを避けて**次の3つを選ぶ（同じ組み合わせが直近7日に無いように）。
 - **見た目** `style`: `pastel` / `night` / `note` / `pop`
@@ -23,6 +24,10 @@ YouTubeチャンネル「雑学太郎」（チャンネルID: UC5btyvlkpQWNlyMhD
 
 ## 2. 台本づくり（毎回いちばん手をかける工程）
 - テーマを1つ決める（食べ物／動物／人体／宇宙／日本語／歴史／生活用品／地理 など。直近7日と同じジャンルは避け、過去と同じ雑学は使わない）。
+- **雑学を決める前に、被りチェックをする（毎日）。**
+  1. `topics.json` の全日付の `facts`・`long_title`・`short_title`・`short2_title` と、`scripts/*.json` の `say` を、候補の雑学のキーワードで検索する。
+  2. Metricoolの過去の本編の目次も見る：`getScheduledPosts`（brandId 8198074、timezone Asia/Tokyo）を**7日ずつ**区切って開設日（2026-11-18）から昨日まで、`_save_result_to_file: true` で取り、`youtubeData.type == "video"` の `text` の「■目次」以降を jq で抜き出して照合する。
+  3. すでに扱った雑学（同じ事実。言い方が違っても中身が同じものを含む）は、同じテーマの別の雑学に替える。ネタ表の指定の雑学が被っていた場合も同じ。替えたものは報告に書く。
 - **本編は10分前後を目標**にする（YouTubeの再生時間を稼ぎ、8分以上で動画の途中に広告を入れられるようにするため）。**8分未満は不可**（下の第3章の WARNING が出たら台本を足して作り直す）。**上限はない**ので、12分などになっても削らずそのまま使ってよい。雑学は**10個**選ぶ。**1つずつWebSearchで裏付けを取る**。確認できないもの・俗説・諸説あるものは使わない（使うなら「〜という説があります」と明示）。
 - 医療・お金・事件など繊細な話題、実在の人物の噂話、ネガティブで不快な内容は扱わない。
 - 毎回、冒頭のつかみ・言い回し・タイトルの型を変える。前日までと同じ構成文を使い回さない（YouTubeの「量産型コンテンツ」判定を避けるため）。
@@ -35,13 +40,13 @@ YouTubeチャンネル「雑学太郎」（チャンネルID: UC5btyvlkpQWNlyMhD
     - いちばん意外な雑学（`short.segment`）は**後半**に置く。ランキングなら1位。
     - 途中、3〜4個ごとに「次はさらに意外です」「残り3つ、ここからが本番です」のような**先を見たくなる一言**を、各ネタの最後のシーンに入れる（毎回同じ言い方にしない）。
   - `scenes`: 導入1＋各ネタ3〜4シーン×10＋まとめ1。各ネタは「つかみ（問いかけ）→答え→理由・しくみ→意外な補足や身近な例」の流れで、ただの言い換えで水増ししない。各シーンに `tag`（構成に合わせた文言／"まとめ"）、`theme`（同じtagは同じ番号。0〜5を順に繰り返す）、`heading`（15字前後）、`emoji`（1文字。シーンごとに変えてよい）、`say`（ナレーション。1シーン80〜130字）。
-  - `tiktok_tags`: TikTok版に入れるパートを、いちばん意外な**3つ**のtagで指定（例：`["その3","その7","その9"]`）。冒頭とまとめは自動で入る。2〜3分になる。
+  - `tiktok`（TikTok版。**雑学1つだけ・1分ちょっと**）: `{"segment": <short.segmentと同じtag>, "hook": {...}, "outro": {...}, "extra": [ ]}`。`segment` を省くと `short.segment` を使う。`hook` を省くと `short.hook`。`outro` はYouTubeやSNSの名前を出さない締め（例：「毎日ひとつ、人に話したくなる雑学をお届けしています。」）。61秒に届かないときだけ `extra` に補足シーン（heading/emoji/say）を1〜2個足す。95秒を超えたら言い回しを短くする（どちらもWARNINGが出る）。`tiktok_tags` はもう使わない。
   - `chapter_names`（任意）: チャプター名を変えたいときだけ `{"その1": "バナナはベリー"}` のように書く。
   - `thumbnail`: text（20字以内）, sub, emoji, tag
   - `short`: 10個のうち**いちばん意外な雑学**を `segment` に指定。`hook`（「〜って知ってましたか？」型のつかみ）と `outro`（続きは本編へ誘導）を書く。切り出すパートの1シーン目が「ふたつめは〜」等で始まる場合は `say_short` を付ける。
   - `short2`（2本目のショート・21:00公開）: `short` と同じ形式（segment / tag / title / description / tags / hook / outro）。`segment` には `short` と**別の**、2番目に意外な雑学を指定する（同じだとエラーになる）。`hook` は `short` と違う型にする（例：1本目が「知ってましたか？」なら2本目は「◯◯と△△、どっちだと思いますか？」や言い切り型）。タイトル・説明文・最初のコメントも1本目と別の文にする。パートの1シーン目を言い換えるときは `say_short2` を付ける。
   - 「まとめ」シーンの呼びかけはYouTube・TikTok共通で使うので、「チャンネル登録」「フォロー」など特定のSNSの言葉は使わない（例：「毎日ひとつ雑学をお届けしています。また明日！」）。
-  - タイトル・説明文・タグ（long と short それぞれ）。説明文の最後に必ず「※この動画はAIツールを使って制作しています。」を入れる。ショートのタイトル末尾に `#雑学 #shorts`。
+  - タイトル・説明文・タグ（long と short それぞれ）。説明文の最後に必ず「※この動画はAIツールを使って制作しています。」を入れる。ショートのタイトル末尾に `#雑学 #shorts`。**ショートのタイトルは答えを言い切る形**にする（例：「デンマークでは大みそかに椅子から飛び降りて新年を迎える #雑学 #shorts」）。「本当？」「ウソ？」「〜って知ってた？」などの問いかけや「？」は使わない（`？` が入っていると make_video.py がエラーで止まる）。
 
 ## 3. 動画の生成
 ```
@@ -51,7 +56,7 @@ python3 pipeline/make_video.py scripts/YYYYMMDD.json out --frames   # 静止画�
 ```
 python3 pipeline/make_video.py scripts/YYYYMMDD.json out
 ```
-出力: `out/YYYYMMDD_long.mp4`, `out/YYYYMMDD_short.mp4`, `out/YYYYMMDD_short2.mp4`, `out/YYYYMMDD_tiktok.mp4`（本編と同じ内容の縦型・TikTok用）, `out/YYYYMMDD_thumb.png`
+出力: `out/YYYYMMDD_long.mp4`, `out/YYYYMMDD_short.mp4`, `out/YYYYMMDD_short2.mp4`, `out/YYYYMMDD_tiktok.mp4`（雑学1つの縦型・TikTok用、1分ちょっと）, `out/YYYYMMDD_thumb.png`
 - 本編は**8分以上**（目標10分前後・上限なし。長くても削らない）、TikTok版は**61秒以上**にする（どちらも短いとWARNINGが出る）。出たら台本を足して作り直す。
 - 本編の作成には20分ほどかかる。
 
@@ -79,10 +84,10 @@ Metricoolは予約時に動画を自社サーバーへコピーするので、Gi
 ## 7. Instagramリール・TikTokへの投稿予約（Metricool、毎日）
 有料プラン（Starter）なので投稿数の上限はない。**毎日**両方に出す。
 1. `getBrandSettings` で instagram と tiktok が接続済みか確認。未接続のネットワークは飛ばす。
-2. 使う動画は、**Instagramは今日のショート**（`YYYYMMDD_short.mp4`）、**TikTokは今日のTikTok版**（`YYYYMMDD_tiktok.mp4`、厳選3パートの縦型・1分以上）。どちらも `upload-YYYYMMDD` ブランチの raw URL。
+2. 使う動画は、**Instagramは今日のショート**（`YYYYMMDD_short.mp4`）、**TikTokは今日のTikTok版**（`YYYYMMDD_tiktok.mp4`、雑学1つの縦型・1分ちょっと）。どちらも `upload-YYYYMMDD` ブランチの raw URL。
 3. `createScheduledPost` を**ネットワークごとに1件ずつ**作る。公開日時は今日の **19:10**（YouTubeのショートの直後。timezone `Asia/Tokyo`。すでに過ぎていたら今から5分後）。
    - Instagram: providers `[{"network":"instagram"}]`、`instagramData`: `{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`。キャプションは2〜3行＋改行＋ハッシュタグ5〜8個（#雑学 #豆知識 ほか内容に合うもの）＋「YouTubeで本編公開中」。
-   - TikTok: providers `[{"network":"tiktok"}]`、`tiktokData`: `{"privacyOption":"PUBLIC_TO_EVERYONE","isAigc":true,"title":"<短いタイトル>"}`。キャプションは1〜2行（本編から選りすぐった3つの雑学だと分かるように）＋ハッシュタグ3〜5個。
+   - TikTok: providers `[{"network":"tiktok"}]`、`tiktokData`: `{"privacyOption":"PUBLIC_TO_EVERYONE","isAigc":true,"title":"<短いタイトル>"}`。キャプションは1〜2行（その1つの雑学の答えを言い切る形）＋ハッシュタグ3〜5個。
    - Instagramは `firstCommentText` にYouTubeと同じく意見が分かれそうな問いかけを入れる（あとで毛糸さんが手で固定する）。エラーになったら外して予約し直し、**報告の最後に「Instagramに投稿するコメント」としてその文面を書く**（毛糸さんが手で投稿・固定する）。
    - TikTokは外部からコメントを付けられないので、**毛糸さんが手で投稿・固定する**。その日のTikTok版に合ったコメント文（意見が分かれそうな問いかけ。1〜2行、絵文字1つ程度、URLは入れない）を作り、**報告の最後に「TikTokに投稿するコメント」としてそのまま貼れる形で書く**。
    - 文面はYouTubeのコピペにせず、各SNS向けに書き分ける。

@@ -429,6 +429,12 @@ def check_opening(s):
     for ng in ("こんにちは", "こんばんは", "どうも", "雑学太郎です", "今日は", "今回は"):
         if ng in first[:15]:
             raise ValueError(f"冒頭が「{ng}」で始まっている。あいさつや前置きなしで、いきなり問いかけから始めること")
+    for key in ("short", "short2"):
+        tt = s.get(key, {}).get("title", "")
+        if "？" in tt or "?" in tt:
+            raise ValueError(f"{key}.title に「？」がある。ショートの題名は答えを言い切る形にすること: {tt}")
+    if not s.get("no_tiktok") and "tiktok" not in s:
+        raise ValueError("tiktok ブロックがない。TikTok版は雑学1つ（RUNBOOK 第2章）で作ること")
     tags = [t.get("tag") for t in sc[intro:] if t.get("tag") != "まとめ"]
     order = list(dict.fromkeys(tags))
     seg = s.get("short", {}).get("segment")
@@ -462,14 +468,31 @@ def main(path, outdir, frames_only=False):
         render_video(sscenes, "short", s, outdir, key, seed + sd, frames_only)
     # TikTok用（縦・本編の全編。収益化対象の1分以上にする）
     if not SHORT_ONLY and not s.get("no_tiktok"):
-        tags = s.get("tiktok_tags")
-        tsc = [dict(sc) for i, sc in enumerate(s["scenes"])
-               if not tags or i == 0 or sc.get("tag") in tags or sc.get("tag") == "まとめ"]
+        if "tiktok" in s:
+            # 雑学1つだけ：フック → そのパート → 補足(extra) → 締め。1分ちょっとにする
+            q = s["tiktok"]
+            segname = q.get("segment", sh["segment"])
+            ttag = q.get("tag", sh.get("tag", "今日の雑学"))
+            seg = [dict(sc, tag=ttag, say=sc.get("say_tiktok", sc.get("say_short", sc["say"])),
+                        caption=sc.get("caption_tiktok", sc.get("say_tiktok", sc.get("say_short", sc["caption"]))))
+                   for sc in s["scenes"] if sc.get("tag") == segname]
+            if not seg: raise ValueError(f"tiktok.segment '{segname}' に当たるシーンがない")
+            th = seg[0].get("theme", 0)
+            tsc = [dict(q.get("hook", sh["hook"]), tag=ttag, theme=th)] + seg + \
+                  [dict(x, tag=ttag, theme=th) for x in q.get("extra", [])] + \
+                  [dict(q["outro"], tag=ttag, theme=th)]
+            for sc in tsc: sc.setdefault("caption", sc["say"])
+        else:
+            tags = s.get("tiktok_tags")
+            tsc = [dict(sc) for i, sc in enumerate(s["scenes"])
+                   if not tags or i == 0 or sc.get("tag") in tags or sc.get("tag") == "まとめ"]
         render_video(tsc, "short", s, outdir, "tiktok", seed + 2, frames_only)
         if not frames_only:
             tl = dur(f"{outdir}/{s['slug']}_tiktok.mp4")
             if tl < 61:
                 print(f"WARNING: tiktok version is {tl:.1f}s (<61s). 台本を足して1分以上にすること")
+            elif "tiktok" in s and tl > 95:
+                print(f"WARNING: tiktok version is {tl:.1f}s. 1分ちょっと（61〜90秒）が目安。extra を減らすか言い回しを短くする")
     if frames_only: return
     draw_thumb(s, outdir)
     meta = {"long": {k: s[k] for k in ("title", "description", "tags")},
