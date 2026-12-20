@@ -249,5 +249,14 @@
     "date": "2026-12-19",
     "instagram": true,
     "tiktok": true
+  },
+  {
+    "date": "2026-12-20",
+    "instagram": true,
+    "tiktok": true,
+    "metricool_uuids": [
+      "-1030139245564376305",
+      "-1353293701079613205"
+    ]
   }
 ]
