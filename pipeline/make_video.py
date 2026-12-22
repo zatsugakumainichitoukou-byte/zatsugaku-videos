@@ -437,7 +437,7 @@ def check_opening(s):
         raise ValueError("tiktok ブロックがない。TikTok版は雑学1つ（RUNBOOK 第2章）で作ること")
     tags = [t.get("tag") for t in sc[intro:] if t.get("tag") != "まとめ"]
     order = list(dict.fromkeys(tags))
-    seg = s.get("short", {}).get("segment")
+    seg = s.get("short2", s.get("short", {})).get("segment")
     if seg in order and order.index(seg) < len(order) // 2:
         print(f"WARNING: いちばん意外な雑学（{seg}）が前半にある。後半に置くと最後まで見てもらいやすい")
 
@@ -471,14 +471,15 @@ def main(path, outdir, frames_only=False):
         if "tiktok" in s:
             # 雑学1つだけ：フック → そのパート → 補足(extra) → 締め。1分ちょっとにする
             q = s["tiktok"]
-            segname = q.get("segment", sh["segment"])
+            top = s.get("short2", sh)
+            segname = q.get("segment", top["segment"])
             ttag = q.get("tag", sh.get("tag", "今日の雑学"))
             seg = [dict(sc, tag=ttag, say=sc.get("say_tiktok", sc.get("say_short", sc["say"])),
                         caption=sc.get("caption_tiktok", sc.get("say_tiktok", sc.get("say_short", sc["caption"]))))
                    for sc in s["scenes"] if sc.get("tag") == segname]
             if not seg: raise ValueError(f"tiktok.segment '{segname}' に当たるシーンがない")
             th = seg[0].get("theme", 0)
-            tsc = [dict(q.get("hook", sh["hook"]), tag=ttag, theme=th)] + seg + \
+            tsc = [dict(q.get("hook", top["hook"]), tag=ttag, theme=th)] + seg + \
                   [dict(x, tag=ttag, theme=th) for x in q.get("extra", [])] + \
                   [dict(q["outro"], tag=ttag, theme=th)]
             for sc in tsc: sc.setdefault("caption", sc["say"])
