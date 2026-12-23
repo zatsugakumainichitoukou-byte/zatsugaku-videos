@@ -2,6 +2,7 @@
 
 YouTubeチャンネル「雑学太郎」（チャンネルID: UC5btyvlkpQWNlyMhDj2I6Rg）に、毎日19時ごろ
 **横動画（本編）1本＋その一部を切り出したショート2本**（19:05と21:00、それぞれ別の雑学）を公開する。人の確認なしで最後まで実行する。
+**2026-12-26から、21:00のショートは「アニメ版」にする**（第5.5章。毛糸さんの了承済み）。12/25までは通常版のまま。
 
 ## 0. 準備
 1. このリポジトリが無ければ `mcp__claude-code-remote__add_repo`（owner: zatsugakumainichitoukou-byte, repo: zatsugaku-videos, access: push）→ 指示どおり clone。
@@ -60,6 +61,7 @@ python3 pipeline/make_video.py scripts/YYYYMMDD.json out
 出力: `out/YYYYMMDD_long.mp4`, `out/YYYYMMDD_short.mp4`, `out/YYYYMMDD_short2.mp4`, `out/YYYYMMDD_tiktok.mp4`（雑学1つの縦型・TikTok用、1分ちょっと）, `out/YYYYMMDD_thumb.png`
 - 本編は**8分以上**（目標10分前後・上限なし。長くても削らない）、TikTok版は**61秒以上**にする（どちらも短いとWARNINGが出る）。出たら台本を足して作り直す。
 - 本編の作成には20分ほどかかる。
+- `short2` の通常版（`YYYYMMDD_short2.mp4`）は、アニメ版の日も必ず作る（アニメが作れなかったときの控え）。
 
 ## 4. 公開用URLの用意
 動画ファイルは main に入れない。別ディレクトリで孤立ブランチ `upload-YYYYMMDD` を作り、5ファイル（long / short / short2 / tiktok / thumb）だけをコミットして push する。
@@ -72,10 +74,19 @@ Metricoolは予約時に動画を自社サーバーへコピーするので、Gi
    - `text`: 説明文。`out/YYYYMMDD_meta.json` の `long.chapters` を「■目次」の見出しの下にそのまま貼る（YouTubeが自動で目次にする）。最後に「※この動画はAIツールを使って制作しています。」
    - `youtubeData`: `{"title": "<タイトル>", "type": "video", "privacy": "public", "tags": [...], "category": "EDUCATION", "madeForKids": false, "isAiGeneratedContent": false}`
 2. **ショート**：公開日時は今日の **19:05**。`media`: ショートのraw URL。`youtubeData` の `type` は `"short"`、ほかは同じ（サムネは付けない）。説明文の1行目付近に「▶本編（フル版）はこちら https://www.youtube.com/channel/UC5btyvlkpQWNlyMhDj2I6Rg/videos」を入れる。
-3. **ショート2本目**：公開日時は今日の **21:00**。`media`: `YYYYMMDD_short2.mp4` のraw URL。タイトル・説明文・タグは `out/YYYYMMDD_meta.json` の `short2`。ほかは1本目のショートと同じ（本編への誘導行も入れる、サムネは付けない）。
+3. **ショート2本目**：（**12/26からはここでは予約せず**、第5.5章でアニメ版か通常版のどちらかを予約する）公開日時は今日の **21:00**。`media`: `YYYYMMDD_short2.mp4` のraw URL。タイトル・説明文・タグは `out/YYYYMMDD_meta.json` の `short2`。ほかは1本目のショートと同じ（本編への誘導行も入れる、サムネは付けない）。
 4. 横動画・ショート2本とも `firstCommentText` に、チャンネルからの最初のコメントを入れる（あとで毛糸さんが手で「固定」する）。どちらも**意見が分かれて、ちょっとした議論が起きそうな問いかけ**にする（参考動画の方針）。二択や「どっち派？」で、どちらを選んでも間違いではないもの。横動画の例：「この中で一番『知っても役に立たない』のは何番？」「正直、◯番はウソだと思った人いる？」。ショートは、その雑学に合わせた問いかけ（例：ピラミッドとクレオパトラの話なら「タイムスリップできるなら、ピラミッドを作ってる時代とクレオパトラの時代、どっちに行く？」）。政治・宗教・特定の人や地域を下げる話題、炎上を狙う言い方は避ける。1〜2行、絵文字1つ程度、URLは入れない（本編へは毛糸さんが手で「関連動画」を設定している）。毎日同じ文にならないよう、ネタに合わせて変える。もし `firstCommentText` 付きでエラーになったら、外して予約し直し、報告に書く。
 5. 返ってきた `uuid` と `plannerUrl` を控える。エラーが出たら1回だけ再試行し、それでも失敗したらそこで止めて報告する。
 6. 予約したら作業を終えてよい（公開はMetricoolが行う）。翌日のレポートで公開を確認する。
+
+## 5.5 21:00のショートをアニメ版で作る（2026-12-26から毎日）
+**19:00・19:05・19:10の予約（第5章と第7章）を全部すませてから**始める。先に始めて、ほかの投稿を遅らせない。
+1. `pip install --break-system-packages -q playwright`（入っていなければ）。`plan.json` の今日の欄に `anime` があれば、そのフォルダをそのまま使って書き出すだけでよい（作り直さない）。なければ `pipeline/anime/ANIME.md` の手順で、`short2` の雑学を `anime/YYYYMMDD/` に作る。
+2. `python3 pipeline/make_anime.py anime/YYYYMMDD out` で `out/YYYYMMDD_short2_anime.mp4` を書き出す。
+3. できたら `upload-YYYYMMDD` ブランチに追加で push し、そのraw URLを第5章の3のとおり **21:00** に予約する（タイトル・説明文・タグ・最初のコメントは `short2` のもの。説明文は動画の内容に合わせる）。
+4. **エラーが続く、出来に問題がある、または20:30を過ぎたら、通常版 `YYYYMMDD_short2.mp4` を21:00に予約する。** 21:00のショートは必ずどちらか1本だけ予約する（予約の前に `getScheduledPosts` で二重になっていないか見る）。
+5. `topics.json` の今日の記録に `"short2_kind": "anime"` か `"basic"` を付け、`anime/YYYYMMDD/` も main にコミットする。報告に、アニメ版か通常版か（通常版ならその理由）を1行書く。
+- TikTokは今までどおり `YYYYMMDD_tiktok.mp4`、Instagramは `YYYYMMDD_short.mp4`。アニメ版は使わない。
 
 ## 6. 記録
 - `topics.json` に `{"date", "theme", "format", "style", "voice_preset", "facts":[...], "long_title", "short_title", "short2_title", "metricool_uuids":[...]}（uuidは本編・ショート・ショート2の順）（YouTubeの動画IDは予約時点では分からないので、タイトルで記録する）` を追記。
