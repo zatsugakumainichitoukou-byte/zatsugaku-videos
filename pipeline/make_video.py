@@ -54,6 +54,7 @@ VOICES = {
     "nanami": ("ja-JP-NanamiNeural", "+10%", "+0Hz"),
     "nanami_calm": ("ja-JP-NanamiNeural", "+0%", "-4Hz"),
     "keita": ("ja-JP-KeitaNeural", "+8%", "+0Hz"),
+    "keita_calm": ("ja-JP-KeitaNeural", "+0%", "-2Hz"),  # 全アニメ版向けのゆっくりめ
     "keita_bright": ("ja-JP-KeitaNeural", "+15%", "+6Hz"),
 }
 
