@@ -6,7 +6,7 @@
   "last_7d": "2026-12-17〜2026-12-23",
   "prev_week": "2026-12-10〜2026-12-16"
  },
- "note": "動画ごとの数字は取得時点の累計（公開日ベース）。YouTube動画別(YTVV)は今朝も12/20公開分までで、12/20以前の値も前日から変化なし（Metricool側の更新が止まっている可能性）。12/21〜12/23の9本は未反映。YTEV02・YTEV05/06・YTEV03は12/20まで（収益0ドル）。YTEV01 12/23=13（±0）。TKEV07 12/23=6（±0）。Instagramフォロワー（IGEV01）は0またはnullで取得できず。TKPO13全件null。予約投稿5件（12/23 19:00 YT本編fr-WOOHKuAI、19:05ショート1本目i_n88hUHBCY、21:00ショート2本目2CFQGu2f21s、19:10 IG・TikTok）はすべてPUBLISHED。木曜のため自動チューニング・競合チェックはなし。12/23は全アニメ版の前日でアニメ枠なし（anime=false）。",
+ "note": "動画ごとの数字は取得時点の累計（公開日ベース）。YouTube動画別(YTVV)は今朝も12/20公開分までで、12/17〜12/20公開分の値は前日から変化なし（Metricool側の更新が止まっている可能性）。12/21〜12/23の9本は未反映。YTEV02・YTEV05/06・YTEV03は12/20まで（収益0ドル）。YTEV01 12/23=13（±0）。TKEV07 12/23=6（±0）。Instagramフォロワー（IGEV01）は0またはnullで取得できず。TKPO13全件null。予約投稿5件（12/23 19:00 YT本編fr-WOOHKuAI、19:05ショート1本目i_n88hUHBCY、21:00ショート2本目2CFQGu2f21s、19:10 IG・TikTok）はすべてPUBLISHED。木曜のため自動チューニング・競合チェックはなし。12/23は全アニメ版の前日でアニメ枠なし（anime=false）。 取得範囲外（11/23以前公開）の古い動画は前回(20261222)の値を保持。",
  "totals": {
   "youtube": {
    "yesterday": {
@@ -1513,13 +1513,13 @@
     "format": "クイズ",
     "style": "pastel",
     "voice_preset": "keita_bright",
-    "views": 4,
+    "views": 202,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "avg_view_duration_sec": 4,
     "short_slot": 1,
-    "avg_view_sec": 10
+    "avg_view_sec": 4
    },
    {
     "video_id": "mBaMJ6IU6t4",
@@ -1531,12 +1531,12 @@
     "format": "クイズ",
     "style": "pastel",
     "voice_preset": "keita_bright",
-    "views": 4,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "avg_view_duration_sec": 33,
-    "avg_view_sec": 11
+    "avg_view_sec": 28
    },
    {
     "video_id": "t6gcZnX_hL4",
@@ -1548,13 +1548,13 @@
     "format": "5選",
     "style": "night",
     "voice_preset": "nanami",
-    "views": 1,
-    "likes": 0,
+    "views": 990,
+    "likes": 4,
     "comments": 0,
     "shares": 0,
     "avg_view_duration_sec": 5,
     "short_slot": 1,
-    "avg_view_sec": 3
+    "avg_view_sec": 5
    },
    {
     "video_id": "98XduPh3up0",
@@ -1566,12 +1566,12 @@
     "format": "5選",
     "style": "night",
     "voice_preset": "nanami",
-    "views": 2,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "avg_view_duration_sec": 6,
-    "avg_view_sec": 7
+    "avg_view_sec": 4
    },
    {
     "video_id": "nhLYp58ZykA",
@@ -1583,13 +1583,13 @@
     "format": "本当？ウソ？",
     "style": "note",
     "voice_preset": "keita_bright",
-    "views": 4,
-    "likes": 0,
+    "views": 854,
+    "likes": 3,
     "comments": 0,
     "shares": 0,
     "avg_view_duration_sec": 9,
     "short_slot": 1,
-    "avg_view_sec": 0
+    "avg_view_sec": 9
    },
    {
     "video_id": "9Hm7wkL90x0",
@@ -1618,13 +1618,13 @@
     "format": "ランキング",
     "style": "pop",
     "voice_preset": "nanami_calm",
-    "views": 1,
-    "likes": 0,
+    "views": 292,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "avg_view_duration_sec": 4,
     "short_slot": 1,
-    "avg_view_sec": 2
+    "avg_view_sec": 4
    },
    {
     "video_id": "6OAh1-3Achk",
@@ -1653,8 +1653,8 @@
     "format": "クイズ",
     "style": "night",
     "voice_preset": "keita",
-    "views": 1,
-    "likes": 0,
+    "views": 978,
+    "likes": 4,
     "comments": 0,
     "shares": 0,
     "avg_view_duration_sec": 3,
@@ -1671,8 +1671,8 @@
     "format": "クイズ",
     "style": "night",
     "voice_preset": "keita",
-    "views": 4,
-    "likes": 0,
+    "views": 5,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "avg_view_duration_sec": 177,
@@ -1688,13 +1688,13 @@
     "format": "5選",
     "style": "pastel",
     "voice_preset": "nanami",
-    "views": 2,
+    "views": 260,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "avg_view_duration_sec": 1,
     "short_slot": 1,
-    "avg_view_sec": 2
+    "avg_view_sec": 4
    },
    {
     "video_id": "2ZQzh88KjYo",
