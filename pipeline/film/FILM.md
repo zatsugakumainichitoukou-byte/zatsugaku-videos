@@ -1,6 +1,6 @@
 # 映画版の作り方（2026-12-25から毎日・全部の動画）
 
-毛糸さんの決定（2026-12-25）：「声は日によって変える」「動画は一旦、全部最高品質で。問題があればその時に直す」。横の本編も縦の3本も、**立体の世界をカメラが動きまわる映画**として作る。絵文字の画面や平らなアニメには戻さない（間に合わないときの控えだけ）。
+毛糸さんの決定（2026-12-25）：「声は日によって変える」「動画は一旦、全部最高品質で。問題があればその時に直す」。横の本編も縦の4本も、**立体の世界をカメラが動きまわる映画**として作る。絵文字の画面や平らなアニメには戻さない（間に合わないときの控えだけ）。
 
 **お手本**：`anime/20261225/src/`（深海1万メートル。1本の旅にした例）と `anime/_sample/`（屋外・和室・夜・地図の板の書き方。まずこれを読む）。
 
@@ -26,7 +26,7 @@
 - `voice`・`render`・`finish` は10分を超えるので、裏で走らせて待つ。
 
 ## ファイル（`anime/YYYYMMDD/`）
-- `film.json`：`voices`／`start`／`tail`／`tune`（曲の変化。日付の日を入れる）／`lines`（`id`は英小文字+数字、`who`、`say`、`cap`、`after`=次までの間）／`music`：`[行か0, 雰囲気]`／`sfx`：`[時刻, 音, 音量]`／`ambient`：`[始, 終, 音]`／`verticals`：`short`・`short2`・`tiktok`
+- `film.json`：`voices`／`start`／`tail`／`tune`（曲の変化。日付の日を入れる）／`lines`（`id`は英小文字+数字、`who`、`say`、`cap`、`after`=次までの間）／`music`：`[行か0, 雰囲気]`／`sfx`：`[時刻, 音, 音量]`／`ambient`：`[始, 終, 音]`／`verticals`：`short`・`short2`・`short3`・`tiktok`（`short3` は12:00用。3番目の雑学）
   - 時刻は `"a1"`（行の始まり）、`"a1$"`（終わり）、`"a1+1.5"` のように書く。
   - 縦の行には `at`（本編のどの時刻の世界を映すか）、`rate`（時間の進み。1が普通）、`cam0`→`cam1`（縦用のカメラ。同じ形の7つの数字）が要る。`cap` は `|` で改行、1行10字前後。
   - 雰囲気：open bright playful wonder gentle wa festive mystery tension dark sad grand drive finale hush none ／ 効果音：whoosh dive splash pop ping hit sparkle correct wrong bell knock boing step tick drum ／ 環境音：sea waves wind birds room
@@ -49,7 +49,7 @@ $F voice $D                   # 声を作って時刻表も更新（裏で走ら
 $F still $D [時刻…]           # 静止画の一覧 work/check1.jpg…（時刻を省くと全部の行。every4 で4秒おき）
 $F vstill $D [short …]        # 縦の一覧
 $F cam $D                     # カメラの急な動きを探す
-$F render $D long short short2 tiktok   # 書き出し（本編10分で約2時間。止まっても続きから）
+$F render $D long short short2 short3 tiktok   # 書き出し（本編10分で約2時間。止まっても続きから）
 $F redo $D long 120 135       # その秒の範囲だけ描き直す
 $F finish $D                  # 音楽・効果音・声を合わせて、98MB未満で仕上げる
 $F thumb $D 時刻               # サムネ
