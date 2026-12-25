@@ -3,12 +3,14 @@
 YouTubeチャンネル「雑学太郎」（チャンネルID: UC5btyvlkpQWNlyMhDj2I6Rg）に、毎日19時ごろ
 **横動画（本編）1本＋その一部を切り出したショート2本**（19:05と21:00、それぞれ別の雑学）を公開する。人の確認なしで最後まで実行する。
 
-## ★ 2026-12-24から、全部アニメ版（毛糸さんの了承済み）
-- 横の本編・ショート2本・リール・TikTokのすべてを、`pipeline/anime/ANIME.md` の手順でアニメにする。**第3章は、アニメが間に合わないときの控え**。
-- **`plan.json` の今日の欄に `ready`（完成した動画のブランチ名）があれば、第2章と第3章は飛ばす。** そのブランチに5ファイルがそろっているかをURLで確かめ、`anime/YYYYMMDD/meta.json` の題名・説明文・タグ・コメントをそのまま使って、第5章・第7章の予約と第6章の記録だけを行う。
-- `ready` がない日の流れ：第0〜2章（準備・組み合わせ・雑学選びと裏付け。台本の形は第2章ではなく ANIME.md）→ ANIME.md で制作 → 第4章 → 第5章 → 第7章 → 第6章。
-- 予約の前に `getScheduledPosts` で今日の分を見て、同じ枠に二重に予約しない。
-- `topics.json` の記録には `"anime": {"long": true, "short": true, "short2": true, "tiktok": true}`（今までの形にした枠は false）を付ける。
+## ★★ 2026-12-25の夜から、全部「映画版」・前の晩に作る（毛糸さんの決定・最優先）
+- 横の本編・ショート2本・リール・TikTokのすべてを、`pipeline/film/FILM.md` の手順（立体の世界・新しい声・作曲した音楽）で作る。
+- **毎日20:11に始めて、「翌日」の分を作る。** この手順書で「今日」とある所は、すべて**対象日＝日本時間の翌日**と読む（plan.json の欄、フォルダ名、ブランチ名、予約の日付、topics.json の日付）。公開時刻は今までどおり 19:00／19:05／19:10／21:00。作り終わったらその場で対象日の予約まで入れる。
+- 始める前に `getScheduledPosts` で対象日の予約を見る。もう入っていれば作らず、そのことを報告して終わる。
+- `plan.json` の対象日に `ready` があれば、作り直さず、そのブランチの5ファイルと `anime/YYYYMMDD/meta.json` で予約と記録だけ行う。`old_ready` は控え（間に合わないときだけ使う）。
+- 流れ：第0〜2章（準備・組み合わせ・雑学選びと裏付け。台本の形は FILM.md）→ FILM.md で制作 → 第4章 → 第5章 → 第7章 → 第6章。
+- 声は日替わり（FILM.md「声」）。`topics.json` の `voice_preset` に `w1`／`w2`／`m1` を書き、`style` は `film`、`"anime": {"long": "film", "short": "film", "short2": "film", "tiktok": "film"}`（下げた枠は `true`＝平らなアニメ、`false`＝今までの形）。
+- 間に合わないときの順番：映画版 → `pipeline/anime/ANIME.md`（平らなアニメ）→ 第3章（絵文字の画面）。午前4時の決まりは FILM.md。
 
 ## 0. 準備
 1. このリポジトリが無ければ `mcp__claude-code-remote__add_repo`（owner: zatsugakumainichitoukou-byte, repo: zatsugaku-videos, access: push）→ 指示どおり clone。
