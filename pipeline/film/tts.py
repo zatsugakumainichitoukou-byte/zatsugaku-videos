@@ -1,14 +1,19 @@
-# 声づくり（Qwen3-TTS）。make_film.py voice が呼ぶ。引数: jobs.json
-import torch,time,sys,json,os,soundfile as sf
+# 声づくり（Qwen3-TTS）。make_film.py voice が呼ぶ。6行ずつまとめて作る（1行ずつより速い）。続きから再開できる。引数: jobs.json
+import torch,time,sys,json,os,gc,ctypes,soundfile as sf
 from qwen_tts import Qwen3TTSModel
-torch.set_num_threads(2)
-d=json.load(open(sys.argv[1]));J=[j for j in d['jobs'] if not os.path.exists(j['out'])]
+torch.set_num_threads(2);torch.set_grad_enabled(False)
+d=json.load(open(sys.argv[1]));lc=ctypes.CDLL('libc.so.6')
+def todo():return sorted([j for j in d['jobs'] if not os.path.exists(j['out'])],key=lambda j:(j['v'],j.get('seed',1)+j.get('_r',0),len(j['text'])))
+J=todo();tot=len(J)
 if J:
     m=Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-Base',device_map='cpu',dtype=torch.bfloat16,attn_implementation='sdpa')
-    P={k:m.create_voice_clone_prompt(ref_audio=v[0],ref_text=v[1]) for k,v in d['ref'].items() if any(j['v']==k for j in J)}
-    for i,j in enumerate(J):
-        t=time.time();n=len(j['text'])
-        for s in range(j.get('seed',1),j.get('seed',1)+4):
-            torch.manual_seed(s);w,sr=m.generate_voice_clone(text=j['text'],language='Japanese',voice_clone_prompt=P[j['v']],max_new_tokens=int(60+n*6))
-            if len(w[0])/sr<n*.36+1.6:break   # 止まらずに伸びたものは作り直す
-        sf.write(j['out']+'.tmp.wav',w[0],sr);os.rename(j['out']+'.tmp.wav',j['out']);print(f"{i+1}/{len(J)} {j['id']} {len(w[0])/sr:.1f}秒 作るのに{time.time()-t:.0f}秒",flush=True)
+    P={k:m.create_voice_clone_prompt(ref_audio=v[0],ref_text=v[1]) for k,v in d['ref'].items() if any(j['v']==k for j in J)};gc.collect();lc.malloc_trim(0)
+    while J:
+        s=lambda j:(j['v'],j.get('seed',1)+j.get('_r',0));b=[j for j in J if s(j)==s(J[0])];n=1
+        while n<min(6,len(b)) and len(b[n]['text'])*(n+1)<=150:n+=1   # 長い文を多くまとめるとメモリが足りなくなる
+        b=b[:n];t=time.time();torch.manual_seed(s(b[0])[1]);L=max(len(j['text']) for j in b);p=P[b[0]['v']]
+        w,sr=m.generate_voice_clone(text=[j['text'] for j in b],language=['Japanese']*len(b),voice_clone_prompt=p*len(b) if isinstance(p,list) else p,max_new_tokens=int(50+L*5))
+        for j,x in zip(b,w):
+            if len(x)/sr>len(j['text'])*.36+1.8 and j.get('_r',0)<3:j['_r']=j.get('_r',0)+1;continue   # 止まらずに伸びたものは作り直す
+            sf.write(j['out']+'.t.wav',x,sr);os.rename(j['out']+'.t.wav',j['out'])
+        J=todo();print(f"声 {tot-len(J)}/{tot} {sum(map(len,w))/sr:.0f}秒ぶんを{time.time()-t:.0f}秒で",flush=True);gc.collect();lc.malloc_trim(0)
