@@ -54,7 +54,7 @@ void fog(float*I,const float*Z,int W,int H,float dens,float start,const float*c,
 // 仕上げ: 周辺減光・粒子・8bit
 void finish(const float*I,int W,int H,float vig,float grain,uint32_t seed,const float*lift,const float*gain,float sat,uint8_t*o){
   #pragma omp parallel for
-  for(int y=0;y<H;y++){uint32_t s=seed*7919u+y*104729u+1;for(int x=0;x<W;x++){float dx=(x-W*.5f)/(W*.5f),dy=(y-H*.5f)/(W*.5f);float v=1-vig*(dx*dx+dy*dy)*(dx*dx+dy*dy)*.9f;const float*p=I+(y*W+x)*3;float r[3];
+  for(int y=0;y<H;y++){uint32_t s=seed*7919u+y*104729u+1;for(int x=0;x<W;x++){float dx=(x-W*.5f)/((W>H?W:H)*.5f),dy=(y-H*.5f)/((W>H?W:H)*.5f);float v=1-vig*(dx*dx+dy*dy)*(dx*dx+dy*dy)*.9f;const float*p=I+(y*W+x)*3;float r[3];
     float l=.2126f*p[0]+.7152f*p[1]+.0722f*p[2];s^=s<<13;s^=s>>17;s^=s<<5;float g=((s&0xffff)+((s>>16)&0xffff))/65535.f-1;g*=grain*(1.1f-.7f*l);
     for(int n=0;n<3;n++){r[n]=l+(p[n]-l)*sat;r[n]=(r[n]*gain[n]+lift[n]*(1-r[n]))*v+g;r[n]=cl(r[n],0,1);o[(y*W+x)*3+n]=(uint8_t)(r[n]*255+.5f);}}}
 }

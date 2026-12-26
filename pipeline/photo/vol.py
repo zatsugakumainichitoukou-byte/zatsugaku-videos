@@ -1,5 +1,7 @@
 import ctypes as ct,numpy as np,cv2,sys,os,math,time
 L=ct.CDLL(os.path.dirname(os.path.abspath(__file__))+'/fx.so');F=ct.POINTER(ct.c_float);p=lambda a:a.ctypes.data_as(F)
+def holes(g): # 円盤のふちに出る黒い点を、まわりの色でうめる
+    y=g.mean(2);c=cv2.morphologyEx(y,cv2.MORPH_CLOSE,np.ones((7,7),np.uint8));m=((c-y)>.018*c+.004).astype(np.float32);m=cv2.dilate(m,np.ones((3,3),np.uint8));w=1-m;k=(0,0);G=cv2.GaussianBlur(cv2.morphologyEx(cv2.medianBlur(g.astype(np.float32),5),cv2.MORPH_CLOSE,np.ones((5,5),np.uint8)),k,2.5);b=(cv2.GaussianBlur(g*w[...,None],k,2.2)+.06*G)/(cv2.GaussianBlur(w,k,2.2)+.06)[...,None];m=cv2.GaussianBlur(m,k,.6)[...,None];return g*(1-m)+b*m
 def look(loc,to,roll=0):
     f=np.array(to,float)-loc;f/=np.linalg.norm(f);r=np.cross(f,(0,0,1));r/=np.linalg.norm(r);u=np.cross(r,f);c,s=math.cos(roll),math.sin(roll);r,u=r*c+u*s,u*c-r*s;return np.stack([r,u,-f],1).astype(np.float32)
 def aces(x):x=x*.62;return np.clip((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0,1)**(1/2.2)
@@ -27,6 +29,7 @@ if __name__=='__main__':
                 b=cv2.GaussianBlur(np.minimum(o,12),(0,0),W/160);o+=b*(.10 if m==1 else .22)
             g=aces(o*ex).astype(np.float32);g=(g*65535).astype(np.uint16)
             q=cv2.bilateralFilter((g/65535).astype(np.float32),5,.05,1.4) if m==0 else (g/65535).astype(np.float32)
+            if m==2:q=holes(q)
             im=(np.clip(q,0,1)*255+.5).astype(np.uint8)[:,:,::-1]
             if T:cv2.imwrite(f'{PROJ}t/{n}_{k}.jpg',im);print(n,k,round(time.time()-t0,1),flush=True)
             else:
