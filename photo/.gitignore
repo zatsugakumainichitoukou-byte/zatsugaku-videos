@@ -1,0 +1,10 @@
+*/key
+*/voice
+*/t/
+*/out/
+*/seg_*
+*/bus_*
+*/audio_*
+*/*.mp4
+*/*.log
+__pycache__/

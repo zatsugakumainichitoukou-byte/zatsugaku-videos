@@ -1,0 +1,39 @@
+# 本編（上から順に描く。描けた物は飛ばす）
+run sc/a.py x
+run sc/sky.py
+run sc/sky2.py
+run sc/leaf.py
+run sc/forest.py
+run sc/soil.py
+run sc/cave.py
+run sc/mine.py
+run sc/water.py river
+run sc/water.py bath
+run sc/water.py six
+run sc/water.py ocean
+run sc/water.py salt
+run sc/water.py city
+run sc/water.py berg
+run sc/water.py berg split
+run sc/water.py ice
+run sc/water.py lake
+run sc/a.py ice
+run sc/a.py end
+run sc/space.py earth
+run sc/space.py dry
+run sc/space.py cres
+run sc/space.py grain
+run sc/a.py end -one -c l3 -u .45
+run sc/water.py ice -one
+vol b1,b6,k4,k6
+# 縦
+run sc/a.py end -v -c l1,l3,l5
+run sc/space.py earth -v -c j1
+run sc/space.py cres -v -c k8
+run sc/space.py grain -v -c k7,k5
+run sc/water.py bath -v -c g3,g4
+run sc/water.py six -v -c g5
+run sc/forest.py -v -c c1,d1,t2
+run sc/soil.py -v -c d3,d2
+run sc/water.py river -v -c g1
+vol k6,k4 -v
