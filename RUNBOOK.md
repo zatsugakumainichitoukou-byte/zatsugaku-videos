@@ -106,14 +106,20 @@ Metricoolは予約時に動画を自社サーバーへコピーするので、Gi
 - 最後に、タイトル4本・動画URL4本・扱った雑学の一覧を短く報告する。
 
 ## 7. Instagramリール・TikTokへの投稿予約（Metricool、毎日）
-有料プラン（Starter）なので投稿数の上限はない。**毎日**両方に出す。
+有料プラン（Starter）なので投稿数の上限はない。**毎日、Instagram・TikTok にそれぞれ2本ずつ出す**（毛糸さんの決定・2026-12-26から）。
 1. `getBrandSettings` で instagram と tiktok が接続済みか確認。未接続のネットワークは飛ばす。
-2. 使う動画は、**Instagramは今日のショート**（`YYYYMMDD_short.mp4`）、**TikTokは今日のTikTok版**（`YYYYMMDD_tiktok.mp4`、雑学1つの縦型・1分ちょっと）。どちらも `upload-YYYYMMDD` ブランチの raw URL。
-3. `createScheduledPost` を**ネットワークごとに1件ずつ**作る。公開日時は今日の **19:10**（YouTubeのショートの直後。timezone `Asia/Tokyo`。すでに過ぎていたら今から5分後）。
+2. 使う動画（どれも `upload-YYYYMMDD` ブランチの raw URL）。同じSNSに同じ動画を2回出さない。
+   | 時刻 | Instagram リール | TikTok |
+   |---|---|---|
+   | **19:10** | 今日のショート（`YYYYMMDD_short.mp4`） | 今日のTikTok版（`YYYYMMDD_tiktok.mp4`、`short2` の雑学・1分ちょっと） |
+   | **21:05** | 今日のショート2本目（`YYYYMMDD_short2.mp4`） | 今日のショート（`YYYYMMDD_short.mp4`） |
+   - 21:05 の TikTok は、TikTok版と同じ雑学にならないよう `short` を使う（`short` が無い日・同じ雑学の日は `short3`）。
+3. `createScheduledPost` を**ネットワークごと・時刻ごとに1件ずつ**（1日4件）作る。timezone `Asia/Tokyo`。すでに過ぎていたら今から5分後。
    - Instagram: providers `[{"network":"instagram"}]`、`instagramData`: `{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`。キャプションは2〜3行＋改行＋ハッシュタグ5〜8個（#雑学 #豆知識 ほか内容に合うもの）＋「YouTubeで本編公開中」。
    - TikTok: providers `[{"network":"tiktok"}]`、`tiktokData`: `{"privacyOption":"PUBLIC_TO_EVERYONE","isAigc":true,"title":"<短いタイトル>"}`。キャプションは1〜2行（その1つの雑学の答えを言い切る形）＋ハッシュタグ3〜5個。
    - Instagramは `firstCommentText` にYouTubeと同じく意見が分かれそうな問いかけを入れる（あとで毛糸さんが手で固定する）。エラーになったら外して予約し直し、**報告の最後に「Instagramに投稿するコメント」としてその文面を書く**（毛糸さんが手で投稿・固定する）。
-   - TikTokは外部からコメントを付けられないので、**毛糸さんが手で投稿・固定する**。その日のTikTok版に合ったコメント文（意見が分かれそうな問いかけ。1〜2行、絵文字1つ程度、URLは入れない）を作り、**報告の最後に「TikTokに投稿するコメント」としてそのまま貼れる形で書く**。
-   - 文面はYouTubeのコピペにせず、各SNS向けに書き分ける。
+   - TikTokは外部からコメントを付けられないので、**毛糸さんが手で投稿・固定する**。その日のTikTokの**2本それぞれ**に合ったコメント文（意見が分かれそうな問いかけ。1〜2行、絵文字1つ程度、URLは入れない。2本で別の文）を作り、**報告の最後に「TikTokに投稿するコメント（19:10）」「（21:05）」としてそのまま貼れる形で書く**。
+   - 文面はYouTubeのコピペにせず、各SNS向けに書き分ける。同じSNSの19:10と21:05も、キャプション・最初のコメントを別の文にする。
 4. エラーが出たら1回だけ再試行し、それでも失敗したら記録して報告する。
-5. `sns_log.json` に `{"date","instagram":true/false,"tiktok":true/false}` を追記して main に push。
+5. `sns_log.json` に `{"date","instagram":true/false,"tiktok":true/false,"extra":[{"network","time":"21:05","video","uuid"}…]}` を追記して main に push（`instagram`/`tiktok` は19:10の分、21:05の分は `extra`）。
+6. 報告には、Instagram・TikTok の19:10と21:05それぞれの予約の有無を書く。
