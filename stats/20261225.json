@@ -6,7 +6,7 @@
   "last_7d": "2026-12-19〜2026-12-25",
   "prev_week": "2026-12-12〜2026-12-18"
  },
- "note": "動画ごとの数字は取得時点の累計（公開日ベース）。YouTube動画別(YTVV)は前日と同じく12/22公開分まで反映（新規反映なし）。12/23〜12/25の9本は未反映。12/21・12/22の本編は再生0・平均視聴時間null（反映待ちの可能性）。YTEV02は12/22まで（12/22=222は反映途中の可能性）、YTEV03は12/22まで0ドル。YTEV01 12/25=15（+1）。TKEV07 12/25=6（±0）。Instagramフォロワー（IGEV01）は0またはnullで取得できず。TKPO13全件null。YouTube・Instagramのコメントは各動画ほぼ1件で、投稿時の固定コメント（firstCommentText）の可能性。予約投稿5件（12/25 19:00 YT本編dXbvF1EiKZ8、19:05ショート1本目z4ZNn58YNuw、21:00ショート2本目Sh3MHkYPnSQ、19:10 IG・TikTok）はすべてPUBLISHED。12/25は映画版の初日（anime=\"film\"、voice_preset w1）。土曜のため自動チューニング・競合チェックはなし。取得範囲外（11/26以前公開）の古い動画は前回の値を保持。",
+ "note": "動画ごとの数字は取得時点の累計（公開日ベース）。YouTube動画別(YTVV)は前日と同じく12/22公開分まで反映（新規反映なし）。12/23〜12/25の9本は未反映。12/21・12/22の本編は再生0・平均視聴時間null（反映待ちの可能性）。YTEV02は12/22まで（12/22=222は反映途中の可能性）、YTEV03は12/22まで0ドル。YTEV01 12/25=15（+1）。TKEV07 12/25=6（±0）。Instagramフォロワーは0人（IGEV01の0をアプリのプロフィールで確認）。TKPO13全件null。YouTube・Instagramのコメントは各動画ほぼ1件で、投稿時の固定コメント（firstCommentText）の可能性。予約投稿5件（12/25 19:00 YT本編dXbvF1EiKZ8、19:05ショート1本目z4ZNn58YNuw、21:00ショート2本目Sh3MHkYPnSQ、19:10 IG・TikTok）はすべてPUBLISHED。12/25は映画版の初日（anime=\"film\"、voice_preset w1）。土曜のため自動チューニング・競合チェックはなし。取得範囲外（11/26以前公開）の古い動画は前回の値を保持。",
  "totals": {
   "youtube": {
    "yesterday": {
@@ -151,7 +151,7 @@
     "saves": 0,
     "videos": 1,
     "videos_published": 1,
-    "followers_change": "取得できず"
+    "followers_change": "±0（アプリで0人を確認）"
    },
    "last_7d": {
     "views": 833,
@@ -161,7 +161,7 @@
     "saves": 0,
     "videos": 7,
     "videos_published": 7,
-    "followers_change": "取得できず"
+    "followers_change": "±0（アプリで0人を確認）"
    },
    "prev_week": {
     "views": 744,
@@ -172,7 +172,8 @@
     "videos": 7,
     "videos_published": 7
    },
-   "followers": "取得できず"
+   "followers": 0,
+   "followers_note": "アプリのプロフィールで0人を確認（12/26 9:34）。MetricoolのIGEV01の0は実際の値だった"
   }
  },
  "goal": {

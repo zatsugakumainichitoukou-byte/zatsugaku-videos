@@ -11,7 +11,7 @@ GitHubリポジトリ zatsugakumainichitoukou-byte/zatsugaku-videos を追加し
 - TikTok（connector: posts）: `TKPO02` 公開日時, `TKPO03` URL, `TKPO07` 再生数, `TKPO08` いいね, `TKPO09` コメント, `TKPO10` シェア, `TKPO13` 完全視聴率
 - Instagramリール（connector: reels）: `IGRE02` 公開日時, `IGRE06` URL, `IGRE23` 再生数, `IGRE10` いいね, `IGRE07` コメント, `IGRE21` シェア, `IGRE12` 保存
 - YouTubeチャンネル全体（connector: evolution）: `YTEV01` 登録者数, `YTEV02` 総再生数, `YTEV05` 登録者増, `YTEV06` 登録者減
-- InstagramとTikTokのフォロワー数・増減も取る。使えるIDが分からなければ `getAnalyticsAvailableMetrics` で各ネットワークの connector `evolution` などを調べる（"Deprecated" と書かれた項目は使わない）。
+- InstagramとTikTokのフォロワー数・増減も取る。使えるIDが分からなければ `getAnalyticsAvailableMetrics` で各ネットワークの connector `evolution` などを調べる（"Deprecated" と書かれた項目は使わない）。Instagramのフォロワーは `IGEV01` を使う。`0` は本当の0人として扱い（2026-12-26にアプリで0人と確認済み）、「取得できず」と書くのは値が null のときだけにする。
 - TikTok・Instagramのアカウント全体の日別再生数（evolution）は空になることがあるため、再生・いいね・コメントは**動画ごとのデータ（posts / reels）の合計**を使う。公開日時はUTCの14桁（YYYYMMDDhhmmss）なので日本時間に直す。
 - YouTubeの数字はMetricool側への反映が2〜3日遅れることがある。直近の動画の数字が0や空のときは「反映待ちの可能性」と書く。
 - 取得に失敗した項目は推測で埋めず「取得できず」と書く。
