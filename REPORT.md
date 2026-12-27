@@ -13,8 +13,14 @@ GitHubリポジトリ zatsugakumainichitoukou-byte/zatsugaku-videos を追加し
 - YouTubeチャンネル全体（connector: evolution）: `YTEV01` 登録者数, `YTEV02` 総再生数, `YTEV05` 登録者増, `YTEV06` 登録者減
 - InstagramとTikTokのフォロワー数・増減も取る。使えるIDが分からなければ `getAnalyticsAvailableMetrics` で各ネットワークの connector `evolution` などを調べる（"Deprecated" と書かれた項目は使わない）。Instagramのフォロワーは `IGEV01` を使う。`0` は本当の0人として扱い（2026-12-26にアプリで0人と確認済み）、「取得できず」と書くのは値が null のときだけにする。
 - TikTok・Instagramのアカウント全体の日別再生数（evolution）は空になることがあるため、再生・いいね・コメントは**動画ごとのデータ（posts / reels）の合計**を使う。公開日時はUTCの14桁（YYYYMMDDhhmmss）なので日本時間に直す。
-- YouTubeの数字はMetricool側への反映が2〜3日遅れることがある。直近の動画の数字が0や空のときは「反映待ちの可能性」と書く。
+- YouTubeの数字はMetricool側への反映が2〜3日遅れることがある。再生数などはYouTube本体から取る（下の項目）。それでも空の項目（共有・平均視聴時間など）は「反映待ちの可能性」と書く。
 - 取得に失敗した項目は推測で埋めず「取得できず」と書く。
+- **YouTubeは毎回、YouTube本体からも直接取る（2026-12-27 毛糸さんの決定）**。Metricoolは反映が数日止まることがある（12/24〜12/27に12/22公開分で止まった）ため。
+  - Zapier の `youtube_make_api_get_request` で `https://www.googleapis.com/youtube/v3/videos`（querystring: `part=statistics,snippet,status`、`id=` に動画IDをカンマ区切りで最大50個）を呼ぶ。対象は直近30日に公開した動画すべて。動画IDは前日の `stats/` と、`getScheduledPosts`（前日分）の `providers[].id` から集める。
+  - チャンネル全体は `https://www.googleapis.com/youtube/v3/channels`（`part=statistics`、`mine=true`）で登録者数と総再生数を取る。
+  - **再生数・高評価・コメント・登録者数はYouTube本体の値を使う**（取得時点の累計）。共有数・平均視聴時間・推定収益（YTEV03）・日別の総再生（YTEV02）はYouTube本体のこの呼び方では取れないので、Metricoolの値を使い、Metricoolが空なら「取得できず」と書く。
+  - `stats/` の各動画に `source`（`youtube_api` か `metricool`）を付ける。Zapierが使えなかったときは、Metricoolの値だけで集計し、報告に「YouTube本体から取得できず」と書く。
+  - 2026-12-25以前の `stats/` はMetricoolの値なので、前週比などで差が出たら、取り方が変わったことも頭に置く（12/20のショートで787回（Metricool）と788回（YouTube本体）のように、反映が済んでいる分はほぼ同じ）。
 
 - YouTubeショートは2026-12-08から1日2本（19:05と21:00、同じ本編の別の雑学）。2026-12-27からは12:00も足して1日3本。動画ごとの記録では `short_slot`（19:05=1／21:00=2／12:00=3、公開時刻で判定）を付け、7日間の数字ではショートの本数が増えた点に注意して前週と比べる（1本あたりの平均も添える）。2本目を始めてから1〜2週間は、1本目と2本目の再生数の差と、本数を増やしたことによるショート合計の変化を報告に1行入れる。
 - **全アニメ版の効果（2026-12-24から）**：`topics.json` の `anime` で、どの枠がアニメかがわかる。動画ごとの記録に付ける。**2027-01-10の朝の報告**で、12/24〜1/6のアニメ版の再生数・平均視聴時間・高評価の中央値を、12/8〜12/23の同じ枠（本編・19:05・21:00・リール・TikTok）と比べ、続ける・やめる・直すの提案を1つ書く（年末年始で条件が違うことも添える）。自動チューニングでは、アニメ版の動画を style と voice_preset の判断に入れない（見た目も声の速さも別物のため）。format と genre は今までどおり。
