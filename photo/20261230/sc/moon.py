@@ -40,7 +40,7 @@ if which=='tele':   # 森のむこうの満月（望遠）
     grid('h',900,300,200,60,snowmat(3,.0),lambda x,y:hl(x)-6+4*nf(y*.02,x*.02,5,3),(0,1500,0))
     for i in range(170):x=random.uniform(-130,130);y=random.uniform(1380,1560);put(random.choice(T),(x,y,hl(x)-7+4*nf(y*.02,x*.02,5,3)),random.random()*6.28,random.uniform(1.6,2.7),center=True)
     light('SUN',(-3,5,3),(0,0,0),.05,1,(.7,.8,1))
-    shoot('m',dict(m1=dict(exp=.2,cam=move(dict(loc=(0,0,0),to=(14,9000,-24),lens=1250),dict(loc=(9,0,3),to=(-8,9000,-12),lens=1340)),vcam=move(dict(loc=(0,0,0),to=(4,9000,-22),lens=1900),dict(loc=(5,0,3),to=(-2,9000,-14),lens=1990)),keys=4)),spp=40)
+    shoot('m',dict(m1=dict(exp=.2,cam=move(dict(loc=(0,0,0),to=(14,9000,-24),lens=1250),dict(loc=(9,0,3),to=(-8,9000,-12),lens=1340)),vcam=move(dict(loc=(0,0,0),to=(6,9000,-34),lens=1560),dict(loc=(5,0,3),to=(-4,9000,-26),lens=1640)),keys=4)),spp=40)
 elif which=='orbit':
     black();import numpy as np,cv2;h=cv2.imread(S+'moon_h.png',-1).astype(np.float32);h=(h-h.mean())*.0005*2.2
     def Hh(la,lo):
