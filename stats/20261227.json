@@ -39,12 +39,13 @@
      "avg_per_video": 22.0,
      "median": 22
     },
-    "subscribers_change": "+6（YouTube本体 12/27朝15→12/28朝21。Metricool YTEV01 12/26=15→12/27=20）",
+    "subscribers_change": "+9（YouTube Studio アプリの日別グラフ 12/27=9、毛糸さんのスクショで確認。日本時間の1日分の純増）",
     "short_slots": {
      "2": 1129,
      "1": 1056,
      "3": 943
-    }
+    },
+    "subscribers_change_api_note": "YouTube本体の公開登録者数の差（12/27朝15→12/28朝21）は+6。取得時刻の差（朝→朝）で、日付区切りとずれるため参考値"
    },
    "last_7d": {
     "views": 10557,
@@ -116,7 +117,19 @@
     "2026-12-24": 986
    },
    "channel_views_YTEV02_note": "12/25以降はnull（Metricool未反映）",
-   "revenue_YTEV03_usd": "12/24まで0（12/25以降は未反映）"
+   "revenue_YTEV03_usd": "12/24まで0（12/25以降は未反映）",
+   "subscribers_daily_analytics": {
+    "source": "YouTube Analytics API（Zapier経由、12/28取得。12/26以降は未反映）",
+    "2026-12-24": {
+     "gained": 2,
+     "lost": 0
+    },
+    "2026-12-25": {
+     "gained": 1,
+     "lost": 1
+    },
+    "studio_28d_net": 16
+   }
   },
   "tiktok": {
    "yesterday": {
