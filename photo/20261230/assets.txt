@@ -65,3 +65,5 @@ tex dry_ground_01 2k
 tex pine_bark 2k
 tex wood_floor_deck 2k
 tex decrepit_wallpaper 2k
+tex japanese_cedar_bark 2k
+tex bark_brown_02 2k

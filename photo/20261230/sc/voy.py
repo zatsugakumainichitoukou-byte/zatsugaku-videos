@@ -17,7 +17,7 @@ for i in range(3):   # 副鏡の支え
     a=2*math.pi*i/3+.3;cy((1.0*math.cos(a),1.0*math.sin(a),.27),(.20*math.cos(a),.20*math.sin(a),1.02),.018,wh,10)
 P.append(lathe('sub',[(0,.98),(.26,1.02),(.27,1.05),(.20,1.13),(.08,1.18),(0,1.19)],wh,48));cy((0,0,0),(0,0,.34),.11,wh);P.append(lathe('horn',[(0,.33),(.12,.33),(.17,.46),(.15,.46),(.10,.36),(0,.36)],al,32))
 for i in range(20):   # 皿の裏の骨
-    a=2*math.pi*i/20;cy((.55*math.cos(a),.55*math.sin(a),-.02),(1.7*math.cos(a),1.7*math.sin(a),.66),.012,wh,6)
+    a=2*math.pi*i/20;[cy((q*math.cos(a),q*math.sin(a),q*q/4-.055),((q+.24)*math.cos(a),(q+.24)*math.sin(a),(q+.24)**2/4-.055),.012,wh,6) for q in(.55,.79,1.03,1.27,1.51)]
 for i in range(10):   # 十角形の本体
     a=2*math.pi*(i+.5)/10;o=bx((.52,.10,.44),(.80*math.cos(a),.80*math.sin(a),-.42),(blk if i not in(2,7) else dk),a+math.pi/2,bev=.02)
     if i in(1,4,6,9):
@@ -46,8 +46,8 @@ for sx in(-1,1):cy((.3*sx,-.75,-.6),(4.6*sx,-6.5,-2.2),.007,al,6)   # アンテ�
 RT=Matrix.Rotation(math.radians(128),4,'X')@Matrix.Rotation(math.radians(25),4,'Z')
 C.view_layer.update()
 for o in P:o.matrix_world=RT@o.matrix_world
-light('SUN',(3.5,-6,3.2),(0,0,0),5.5,.3,(1,.97,.92));light('AREA',(-7,2,-3),(0,0,0),70,5,(.45,.6,1))
+light('SUN',(3.5,-6,3.2),(0,0,0),5.5,.3,(1,.97,.92));light('AREA',(-7,2,-3),(0,0,0),160,5,(.45,.6,1))
 shoot('v',dict(
  v1=dict(cam=move(dict(loc=(3.4,-6.6,1.5),to=(.35,0,.1),lens=36,fstop=8,focus=7),dict(loc=(.8,-7.0,2.2),to=(.2,0,.0),lens=36,fstop=8,focus=7)),vcam=move(dict(loc=(3.0,-8.4,1.8),to=(.2,0,.1),lens=36),dict(loc=(1.0,-8.8,2.4),to=(.1,0,.1),lens=36)),keys=5),
- v2=dict(cam=move(dict(loc=(2.6,-3.0,-.4),to=(.0,-.2,-.25),lens=40,fstop=5.6,focus=3.4),dict(loc=(1.5,-3.5,.2),to=(.0,-.2,-.15),lens=40,fstop=5.6,focus=3.4)),keys=5),
+ v2=dict(exp=.35,cam=move(dict(loc=(1.9,.5,3.7),to=(.05,.1,-.05),lens=36),dict(loc=(.7,1.4,4.0),to=(.05,.1,-.05),lens=36)),keys=5),
  v3=dict(cam=move(dict(loc=(-9,-13,4),to=(2.5,3,-1),lens=40),dict(loc=(-15,-22,7),to=(3.5,3,-1.5),lens=40)),keys=5)),spp=40)

@@ -1,5 +1,5 @@
 from common import *
-which=sys.argv[1];s=reset();random.seed(2)
+which=sys.argv[1];s=reset();s.view_settings.view_transform='Standard';s.view_settings.look='None';random.seed(2)
 w=C.scene.world.node_tree;w.nodes.clear();o=w.nodes.new('ShaderNodeOutputWorld');b=N(w,'Background');b.inputs[0].default_value=(0,0,0,1);w.links.new(b.outputs[0],o.inputs[0])
 def math_(t,op,a,b=None):
     n=N(t,'Math',operation=op)
@@ -25,23 +25,23 @@ def face(o,cam):o.rotation_euler=(Vector(cam)-o.location).to_track_quat('Z','Y')
 def arc(c,h,wd,tw,th,col,st):   # 紅炎（プロミネンス）
     m,t,o=nt('pr');g=N(t,'TexCoord');n=N(t,'TexNoise',Scale=26,Detail=10,Roughness=.7);t.links.new(g.outputs['Object'],n.inputs['Vector']);r=ramp(t,(.42,(0,0,0)),(.62,(1,1,1)));t.links.new(n.outputs[0],r.inputs[0]);lw=N(t,'LayerWeight');lw.inputs[0].default_value=.5;f=math_(t,'SUBTRACT',1.,lw.outputs['Facing']);e=N(t,'Emission');e.inputs[0].default_value=(*col,1);t.links.new(math_(t,'MULTIPLY',math_(t,'MULTIPLY',r.outputs[0],math_(t,'POWER',f,1.6)),st),e.inputs[1]);tr=N(t,'BsdfTransparent');a=N(t,'AddShader');t.links.new(e.outputs[0],a.inputs[0]);t.links.new(tr.outputs[0],a.inputs[1]);t.links.new(a.outputs[0],o.inputs[0])
     c=Vector(c).normalized();u=c.cross(Vector((0,0,1))).normalized();v=c.cross(u);u=u*math.cos(tw)+v*math.sin(tw)
-    for k in range(9):
-        V=[];F=[];S=72;dk=random.gauss(0,.022);hk=h*random.uniform(.7,1.15);wk=wd*random.uniform(.8,1.2);q=random.uniform(.5,1)*th
+    for k in range(26):
+        V=[];F=[];S=72;dk=random.gauss(0,.030);hk=h*random.uniform(.45,1.2);wk=wd*random.uniform(.8,1.2);q=random.uniform(.15,.5)*th
         for i in range(S+1):
             a_=math.pi*i/S;P=c*(.995+hk*math.sin(a_)**.8)+u*(wk*math.cos(a_))+c.cross(u)*(dk+.012*math.sin(a_*5+k));rr=q*(.6+.6*abs(nf(i*.2,k,1,3)))
             for j in range(10):b_=2*math.pi*j/10;V.append(tuple(P+(c*math.sin(b_)+c.cross(u)*math.cos(b_))*rr))
         for i in range(S):
             for j in range(10):F.append((i*10+j,i*10+(j+1)%10,(i+1)*10+(j+1)%10,(i+1)*10+j))
         mesh('pr',V,F,m)
-SC=((.10,(.10,.006,.0)),(.36,(.62,.085,.004)),(.58,(1.,.30,.022)),(.80,(1.,.60,.12)),(1.,(1,.88,.45)))
+SC=((.12,(.06,.003,.0)),(.40,(.46,.050,.002)),(.62,(.95,.20,.010)),(.84,(1.,.46,.06)),(1.,(1,.80,.32)))
 if which=='sun':
-    o=ico('sun',1,7,star('sun',46,3.4,SC,3.1,.5,.05,spots=2.1));c0=(1.02,-1.62,.42);h=halo(.985,1.5,(1,.24,.03),1.7,4.);face(h,(.9,-1.7,.45))
-    for a in(((.05,-.16,1.),.085,.085,.4,.012),((-.52,-.28,.82),.05,.06,1.1,.010),((.62,.10,.78),.11,.06,.2,.012),((-.93,-.1,.38),.07,.09,.9,.012)):arc(*a,(1,.25,.04),2.6)
+    o=ico('sun',1,7,star('sun',46,3.4,SC,1.15,.62,.05,spots=2.1));c0=(1.02,-1.62,.42);h=halo(.985,1.5,(1,.20,.02),.42,5.5);face(h,(.9,-1.7,.45))
+    for a in(((.05,-.16,1.),.085,.085,.4,.012),((-.52,-.28,.82),.05,.06,1.1,.010),((.62,.10,.78),.11,.06,.2,.012),((-.93,-.1,.38),.07,.09,.9,.012)):arc(*a,(1,.20,.025),.50)
     shoot('u',dict(u1=dict(cam=move(dict(loc=(.35,-1.62,.95),to=(-.05,-.25,.72),lens=35),dict(loc=(.02,-1.55,1.05),to=(-.12,-.25,.76),lens=35)),vcam=move(dict(loc=(.35,-1.9,.95),to=(0,-.2,.62),lens=35),dict(loc=(.1,-1.8,1.0),to=(0,-.2,.66),lens=35)),keys=4),
       u2=dict(cam=move(dict(loc=(.25,-1.19,.12),to=(-.12,-.9,.28),lens=30,fstop=0),dict(loc=(.05,-1.12,.17),to=(-.25,-.85,.36),lens=30,fstop=0)),keys=5)),spp=24)
 else:   # ベテルギウスと、その横の太陽
     BC=((.12,(.10,.004,.001)),(.38,(.52,.030,.004)),(.60,(.95,.13,.014)),(.82,(1.,.36,.06)),(1.,(1,.66,.26)))
     def lump(v):d=v.normalized();return d*(1+.035*nf(d.x*1.6,d.y*1.6,d.z*1.6,4))
-    ico('bet',1,7,star('bet',3.4,1.5,BC,2.3,.62,.42),lump);h=halo(.97,1.7,(1,.13,.02),1.1,3.0);face(h,(.5,-3.4,.3))
-    k=ico('sn',.014,5,star('sn',9,2,((0,(1,.75,.4)),(1,(1,.92,.75))),7,.4),None,(1.02,-1.55,.20));h2=halo(.013,.075,(1,.8,.5),1.4,5);h2.location=(1.02,-1.55,.20);face(h2,(.4,-3.4,.3))
-    shoot('u',dict(u4=dict(cam=move(dict(loc=(.15,-3.2,.25),to=(.35,0,.05),lens=40),dict(loc=(.75,-2.75,.30),to=(.45,0,.08),lens=40)),keys=5)),spp=24)
+    ico('bet',1,7,star('bet',3.4,1.5,BC,1.0,.72,.42),lump);h=halo(.97,1.45,(1,.10,.012),.30,4.5);face(h,(.5,-3.4,.3))
+    k=ico('sn',.0016,4,star('sn',9,2,((0,(1,.75,.4)),(1,(1,.92,.75))),5,.4),None,(1.42,-.02,.18));h2=halo(.0016,.020,(1,.75,.42),.55,6);h2.location=(1.42,-.02,.18);face(h2,(.4,-3.4,.3))
+    shoot('u',dict(u4=dict(cam=move(dict(loc=(.15,-3.2,.25),to=(.42,0,.05),lens=40),dict(loc=(.65,-2.85,.30),to=(.50,0,.08),lens=40)),keys=5)),spp=24)

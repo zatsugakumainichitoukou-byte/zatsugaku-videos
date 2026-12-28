@@ -49,8 +49,8 @@ class Sky:
         if not s.flat:m=m+s.ext*(np.minimum(1/alt,8)-1)*.6;c=c*np.stack([np.ones_like(alt),1-.04*np.minimum(1/alt-1,5),1-.09*np.minimum(1/alt-1,5)],1)
         fl=10**(-.4*(m-(L+zoom)))   # 限界等級で1
         if s.tw:
-            A_=s.tw*(.5+.5*np.minimum(1/alt,3));q=(np.sin(t*9.1+ph[:,0])+np.sin(t*13.7+ph[:,1])+np.sin(t*21.3+ph[:,2]))/3;fl=fl*np.maximum(.15,1+A_*q);c=c*(1+A_[:,None]*.28*np.stack([np.sin(t*11+ph[:,3]),np.sin(t*15+ph[:,1]+2),np.sin(t*12+ph[:,2]+4)],1))
-        O=np.zeros((H,W,3),np.float32);I=.17*fl**.52;sg=(.70+.16*np.maximum(0,np.log10(fl)))*s.size*(W*H/2073600)**.5
+            A_=s.tw*(.5+.5*np.minimum(1/alt,3));q=(np.sin(t*9.1+ph[:,0])+np.sin(t*13.7+ph[:,1])+np.sin(t*21.3+ph[:,2]))/3;fl=fl*np.maximum(.15,1+A_*q);c=c*(1+np.minimum(A_,.9)[:,None]*.28*np.stack([np.sin(t*11+ph[:,3]),np.sin(t*15+ph[:,1]+2),np.sin(t*12+ph[:,2]+4)],1))
+        O=np.zeros((H,W,3),np.float32);I=.24*fl**.50;sg=(.70+.16*np.maximum(0,np.log10(fl)))*s.size*(W*H/2073600)**.5
         r=5;xi=np.floor(x).astype(int);yi=np.floor(y).astype(int);g=np.arange(-r,r+1);dx=(xi[:,None]+g+.5)-x[:,None];dy=(yi[:,None]+g+.5)-y[:,None];gx=np.exp(-dx**2/(2*sg[:,None]**2));gy=np.exp(-dy**2/(2*sg[:,None]**2))
         a=(gy[:,:,None]*gx[:,None,:])*I[:,None,None];X=xi[:,None,None]+g[None,None,:];Y=yi[:,None,None]+g[None,:,None];X=np.broadcast_to(X,a.shape);Y=np.broadcast_to(Y,a.shape);z=(X>=0)&(X<W)&(Y>=0)&(Y<H);id_=(Y[z]*W+X[z])
         for j in range(3):O[:,:,j]=np.bincount(id_,(a*c[:,j][:,None,None])[z],W*H).reshape(H,W)
@@ -66,7 +66,7 @@ class Sky:
             w,h=W//3,H//3;i,j=np.meshgrid((np.arange(w)+.5)*3-W/2,H/2-(np.arange(h)+.5)*3);d=np.stack([i,j,np.full_like(i,-f)],-1);d/=np.linalg.norm(d,axis=-1,keepdims=True);d=d@R.T;al=d[...,2];e=d@s.R;ra=np.arctan2(e[...,1],e[...,0]);de=np.arcsin(np.clip(e[...,2],-1,1));T=s.mwmap();u=(.5-ra/(2*np.pi))%1*T.shape[1];v_=(.5-de/np.pi)*T.shape[0]
             G=cv2.remap(T,u.astype(np.float32),v_.astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_WRAP);
             if not s.flat:G=G*np.clip(al*3.2,0,1)[...,None]
-            G=cv2.resize(G,(W,H),interpolation=cv2.INTER_CUBIC).clip(0);O+=np.maximum(G-.05,0)*1.25*s.mw
+            G=cv2.resize(G,(W,H),interpolation=cv2.INTER_CUBIC).clip(0);O+=np.maximum(G-.05,0)*1.25*s.mw*min(1,(34/lens)**1.3)
         return O*s.gain
 def lookM(az,alt,roll=0,az0=0):
     """方角と高さ（度）からカメラ行列。az0=場面の +y の方角"""

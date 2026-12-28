@@ -1,0 +1,31 @@
+# PHOTO_W=1.0 PHOTO_SPP=22 で描く（フル解像度）
+run sc/snow.py wide
+run sc/tv.py
+run sc/mount.py lake
+run sc/moon.py tele
+run sc/moon.py orbit
+run sc/moon.py ground
+run sc/moon.py road
+run sc/sun.py sun
+run sc/sun.py bet
+run sc/room.py
+run sc/voy.py
+run sc/snow.py cab
+run sc/iron.py
+run sc/prism.py prism
+run sc/prism.py spec
+run sc/prism.py bal
+run sc/earth.py foot
+run sc/earth.py tool
+run sc/earth.py wood
+run sc/mount.py peak
+# 縦
+run sc/tv.py -v
+run sc/moon.py tele -v
+run sc/moon.py orbit -v -c m2
+run sc/moon.py ground -v
+run sc/moon.py road -v
+run sc/earth.py foot -v
+run sc/snow.py wide -v -c s1
+run sc/snow.py cab -v
+run sc/mount.py lake -v

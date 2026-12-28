@@ -4,7 +4,7 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from lines import L,X
 import numpy as np,cv2
 E=[('0','s1',{}),('a2-.6','sk1',{}),('a3-.4','s2',{}),('a4-.4','sk8',{}),
-('b1-1.3','s4',{}),('b3-.4','sk2',{}),('b4-.4','p1',{}),('b5-.3','sk11',{}),
+('b1-1.3','p1',{}),('b3-.4','sk2',{}),('b4-.4','sk12',{}),('b5-.3','sk11',{}),
 ('c1-1.3','m1',{}),('c3-.2','m2',{}),('c4-.4','m4',{}),('c5-.4','m3',{}),('c6-.3','m5',{}),
 ('d1-1.3','u1',{}),('d3-.4','u2',{}),('d4-.4','u1',dict(rev=1)),('d5-.4','d1',dict(motes=.8)),
 ('e1-1.3','v3',dict(rev=1)),('e2-.4','v1',{}),('e3-.4','v2',{}),('e4-.6','v3',{}),('e5-.4','v1',dict(rev=1)),
@@ -21,7 +21,7 @@ TI=[('a4+.4','a4$+1.6','いちばん古い光','今夜の空の、どこにあ�
 ('c2+1.2','c2$+.8','約1.3秒前','月','r'),('c5+.3','c5$+1.0','アスファルト','月の表面と、同じくらいの暗さ','l'),
 ('d1+1.0','d1$+.8','約8分前','太陽','l'),('d4+1.2','d4$+.9','数万年〜数十万年','中心から表面まで（推定の幅があります）','l'),
 ('e2+.4','e2$+.6','ボイジャー1号','1977年 打ち上げ','r'),('e4+.2','e4$+1.2','光で 1日','2026年11月 到達（約259億km）','l'),
-('f2+2.6','f3$+.6','約8.6年前','シリウス','r'),('g2+1.2','g2$+.8','約700年前','ベテルギウス（鎌倉時代）','l'),('g3+1.0','g3$+1.0','太陽の 約700倍','右に見える小さな点が、太陽の大きさ','l'),
+('f2+2.6','f3$+.6','約8.6年前','シリウス','r'),('g2+1.2','g2$+.8','約700年前','ベテルギウス（鎌倉時代）','l'),('g3+1.0','g3$+1.0','太陽の 約700倍','右の小さな点が、太陽の大きさ','l'),
 ('g6+.6','g6$+1.0','約3300度 と 1万度以上','ベテルギウス と リゲル','c'),('h4+.4','h4$+.7','黄色い線','地球で見つかっていなかった元素','r'),('h5+1.8','h5$+.8','ヘリウム','「太陽」を意味するヘリオスから','l'),
 ('i2+1.0','i2$+.7','約440年前','すばる（戦国時代）','l'),('i3+1.8','i3$+.8','約1億歳','星としては、とても若い','l'),('i4+1.0','i4$+.9','2億年以上前','恐竜が現れたころ','r'),
 ('j2+1.0','j2$+.8','約1300年前','オリオン大星雲','l'),('k3+1.0','k3$+1.0','約250万年前','アンドロメダ銀河','l'),
@@ -56,24 +56,25 @@ CUTS=dict(
   music=[(0,'hush'),('t2-.2','mystery'),('t3-.3','wonder'),('t5-.3','grand'),('q2-.3','hush'),('q4-.4','finale')],amb=[('static',0,'t3',.030),('wind','t4-.3','q2',.6),('static','q2-.3','q4-.3',.022),('wind','q4-.4','q4$+1.4',.6)],sfx=[('q1+.2','knock',.4),('t2+1.0','ping',.6),('t6+2.0','bell',.4)]),
 )
 # ---- 星空 ----
-STARS=dict(s1=dict(az=142,mw=.75,amt=1.15),s2=dict(az=142,mw=.75,amt=1.15),s3=dict(az=142,mw=.55,amt=1.),p1=dict(az=135,mw=.6,tw=.75,amt=1.1),l1=dict(az=135,mw=.7,amt=1.15),i2=dict(az=60,ls=250,mw=.7,amt=.95,tw=.2),v1=dict(az=20,flat=True,tw=0,mw=.5,amt=.85),v2=dict(az=20,flat=True,tw=0,mw=.5,amt=.85),v3=dict(az=20,flat=True,tw=0,mw=.5,amt=.85))
+STARS=dict(s1=dict(az=142,mw=.75,amt=1.35,mlim=7.0),s2=dict(az=142,mw=.75,amt=1.35,mlim=7.0),s3=dict(az=142,mw=.55,amt=1.),p1=dict(az=135,mw=.6,tw=.75,amt=1.35,mlim=7.0),l1=dict(az=135,mw=.7,amt=1.35,mlim=7.0),i2=dict(az=60,ls=250,mw=.7,amt=.95,tw=.2),v1=dict(az=20,flat=True,tw=0,mw=.5,amt=.85),v2=dict(az=20,flat=True,tw=0,mw=.5,amt=.85),v3=dict(az=20,flat=True,tw=0,mw=.5,amt=.85))
 e_=lambda u:u*u*(3-2*u);li=lambda a,b,u:a+(b-a)*u
 def tele(p,q,l0,l1,r=0):   # 寄っていく
     return lambda u:(li(p[0],q[0],e_(u)),li(p[1],q[1],e_(u)),l0*(l1/l0)**e_(u),r)
-K=dict(az=150,mw=.8,gain=1.15)
+K=dict(az=150,mw=1.15,gain=1.35,mlim=7.1)
+BG=((.050,.072,.120),(.018,.027,.054))
 SKY=dict(
- sk1=dict(cam=lambda u:(152-8*u,41+5*u,23+2*u,0),vcam=lambda u:(148-6*u,43+3*u,27+2*u,0),sky=K),
- sk2=dict(cam=lambda u:(142-12*u,55+3*u,16.5+1.5*u,0),sky=K),
- sk8=dict(cam=lambda u:(95+16*u,42+4*u,22,0),sky=dict(K,mw=1.)),
- sk3=dict(cam=tele((143,46.5),(129.5,49.6),46,170),sky=K),
- sk9=dict(cam=lambda u:(142.5,46.2,58+8*u,4*u-2),sky=dict(K,size=1.35,gain=1.3)),
- sk4=dict(cam=tele((142,46),(144.9,42.6),52,300),sky=dict(K,size=1.2)),
- sk5=dict(cam=tele((300,48),(293.1,52.7),32,260),sky=dict(K,gain=1.2)),
- sk6=dict(cam=lambda u:(150+8*u,44,22,0),sky=K),
+ sk1=dict(cam=lambda u:(152-8*u,41+5*u,23+2*u,0),vcam=lambda u:(148-6*u,43+3*u,27+2*u,0),sky=K,bg=BG),
+ sk2=dict(cam=lambda u:(142-12*u,55+3*u,16.5+1.5*u,0),sky=K,bg=BG),
+ sk8=dict(cam=lambda u:(95+16*u,42+4*u,22,0),sky=dict(K,mw=1.),bg=BG),
+ sk3=dict(cam=tele((143,46.5),(129.5,49.6),46,170),sky=K,bg=BG),
+ sk9=dict(cam=lambda u:(142.5,46.2,58+8*u,4*u-2),sky=dict(K,size=1.35,gain=1.3),bg=BG),
+ sk4=dict(cam=tele((142,46),(144.9,42.6),52,300),sky=dict(K,size=1.2),bg=BG),
+ sk5=dict(cam=tele((300,48),(293.1,52.7),32,260),sky=dict(K,gain=1.2),bg=BG),
+ sk6=dict(cam=lambda u:(150+8*u,44,22,0),sky=K,bg=BG),
  sk7=dict(cam=tele((168,40),(186,47),30,85),sky=dict(K,mw=.3),bg=((.016,.022,.040),(.006,.008,.018))),
- sk10=dict(cam=tele((184,66),(188.3,77.6),30,230),sky=dict(K,size=1.2)),
- sk11=dict(cam=lambda u:(134.9+.6*(u-.5),23.6+.3*(u-.5),420,0),sky=dict(K,mw=0,tw=2.4,size=3.4,gain=1.25)),
- sk12=dict(cam=tele((141,34),(135.2,25.5),30,62),sky=dict(K,size=1.3,tw=.6)),
+ sk10=dict(cam=tele((184,66),(188.3,77.6),30,230),sky=dict(K,size=1.2),bg=BG),
+ sk11=dict(cam=lambda u:(134.9+.6*(u-.5),23.6+.3*(u-.5),420,0),sky=dict(K,mw=0,tw=1.3,size=3.0,gain=1.25),bg=BG),
+ sk12=dict(cam=tele((141,34),(135.2,25.5),30,62),sky=dict(K,size=1.3,tw=.6),bg=BG),
 )
 def proj(q,az,alt,az0=150):
     a,h=math.radians(az-az0),math.radians(alt);d=np.array([math.sin(a)*math.cos(h),math.cos(a)*math.cos(h),math.sin(h)])@np.asarray(q['M'],float)[:3,:3];f=q['lens']/36*max(q['W'],q['H']);return (q['W']/2-f*d[0]/d[2],q['H']/2+f*d[1]/d[2],f) if d[2]<-.05 else None
@@ -90,10 +91,10 @@ _f={}
 def fill(I,q):   # 星がどんどん増えて、空がうまっていく
     if 'n' not in _f:
         g=np.random.default_rng(3);n=260000;_f['n']=(g.uniform(-.75,.75,n),g.uniform(-.55,.55,n),g.random(n),g.random(n))
-    x,y,k,m=_f['n'];W,H=q['W'],q['H'];t=q['u'];a=max(0,(t-.18)/.72);f=(a**2.6)*1.0;s=k<f;z=1+.10*t;X=((x[s]*z)+.5)*W;Y=((y[s]*z)+.5)*H;o=(X>1)&(X<W-2)&(Y>1)&(Y<H-2);X,Y,b=X[o],Y[o],(.10+.75*m[s][o]**3)*np.clip((f-k[s][o])/.02,0,1)
+    x,y,k,m=_f['n'];W,H=q['W'],q['H'];t=q['u'];a=max(0,(t-.18)/.72);f=(a**2.3)*1.0;s=k<f;z=1+.10*t;X=((x[s]*z)+.5)*W;Y=((y[s]*z)+.5)*H;o=(X>1)&(X<W-2)&(Y>1)&(Y<H-2);X,Y,b=X[o],Y[o],(.10+.75*m[s][o]**3)*np.clip((f-k[s][o])/.02,0,1)
     P=np.zeros((H,W),np.float32);i,j=X.astype(int),Y.astype(int);u,v=X-i,Y-j
     for di,dj,w in((0,0,(1-u)*(1-v)),(1,0,u*(1-v)),(0,1,(1-u)*v),(1,1,u*v)):P+=np.bincount((j+dj)*W+i+di,b*w,W*H).reshape(H,W).astype(np.float32)
-    G=cv2.GaussianBlur(P,(0,0),.85)*2.6+cv2.GaussianBlur(P,(0,0),6)*.5*a;w=max(0,(t-.72)/.28)**2*.55;return 1-(1-np.minimum(I,1))*np.exp(-G)[...,None]*(1-w)
+    G=cv2.GaussianBlur(P,(0,0),.85)*2.6+cv2.GaussianBlur(P,(0,0),6)*.5*a;w=max(0,(t-.66)/.34)**1.6*.75;return 1-(1-np.minimum(I,1))*np.exp(-G)[...,None]*(1-w)
 import json as _j
 _q=os.path.dirname(os.path.abspath(__file__))+'/tvq.json';TVQ=_j.load(open(_q)) if os.path.exists(_q) else None
 def tvscreen(I,q):   # 砂嵐を画面の面にはる（毎コマ変わる）

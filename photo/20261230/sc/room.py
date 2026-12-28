@@ -16,6 +16,6 @@ def cur(x,y0,y1):   # うすいカーテン
         for i in range(n):a=j*(n+1)+i;F.append((a,a+1,a+n+2,a+n+1))
     mesh('cu',V,F,m)
 cur(x0+.22,.12,.52);cur(x0+.22,1.80,2.25)
-ch=imp('WoodenChair_01') if os.path.exists(AS+'WoodenChair_01') else imp('wooden_stool_01');put(ch,(.15,2.5,0),2.2,1);put(imp('potted_plant_01'),(-1.45,2.75,0),.4,1);put(imp('book_encyclopedia_set_01'),(.17,2.48,.46),.9,.8) if 0 else 0
-l=light('SUN',(-6,-.9,3.6),(0,1.2,0),6.5,.6,(1,.86,.66));light('AREA',(x0+.2,1.15,1.3),(0,1.2,.6),14,1.2,(.85,.92,1))
-shoot('d',dict(d1=dict(exp=.1,cam=move(dict(loc=(1.55,-.55,.62),to=(-.55,1.75,.35),lens=30,fstop=4,focus=2.4),dict(loc=(1.05,-.35,.55),to=(-.75,1.75,.35),lens=30,fstop=4,focus=2.2)),keys=4)),spp=60)
+ch=imp('WoodenChair_01') if os.path.exists(AS+'WoodenChair_01') else imp('wooden_stool_01');put(ch,(.75,2.75,0),2.2,1);put(imp('potted_plant_01'),(-1.45,2.75,0),.4,1);put(imp('book_encyclopedia_set_01'),(.17,2.48,.46),.9,.8) if 0 else 0
+l=light('SUN',(-6,-.9,3.6),(0,1.2,0),15,.6,(1,.86,.66));light('AREA',(x0+.2,1.15,1.3),(0,1.2,.6),14,1.2,(.85,.92,1))
+shoot('d',dict(d1=dict(exp=.25,cam=move(dict(loc=(1.55,-.55,.62),to=(-.55,1.75,.35),lens=30,fstop=4,focus=2.4),dict(loc=(1.05,-.35,.55),to=(-.75,1.75,.35),lens=30,fstop=4,focus=2.2)),keys=4)),spp=60)

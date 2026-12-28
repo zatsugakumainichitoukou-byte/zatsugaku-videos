@@ -1,7 +1,7 @@
 import sys,os;sys.path.insert(0,os.environ['PHOTO_LIB'])
 from mz import *
 nf=lambda x,y,z,o=5:noise.fractal(Vector((x,y,z)),1,2.1,o)
-def night(hor=(.030,.045,.080),zen=(.006,.010,.026),amb=.9,stars=None,gl=1.0):
+def night(hor=(.011,.019,.038),zen=(.0028,.0050,.0125),amb=2.6,stars=None,gl=1.0):
     """夜の空。カメラには暗いグラデーションだけ（星は合成で足す）。stars=反射にだけ写す全天図"""
     w=C.scene.world.node_tree;w.nodes.clear();o=w.nodes.new('ShaderNodeOutputWorld');g=N(w,'TexCoord');s=N(w,'SeparateXYZ');w.links.new(g.outputs['Generated'],s.inputs[0]);r=ramp(w,(0,hor),(.18,lp(hor,zen,.45)),(.75,zen));w.links.new(s.outputs[2],r.inputs[0]);b=N(w,'Background');b.inputs['Strength'].default_value=1;w.links.new(r.outputs[0],b.inputs[0]);q=N(w,'Background');q.inputs['Strength'].default_value=amb;w.links.new(r.outputs[0],q.inputs[0])
     l=N(w,'LightPath');m=N(w,'MixShader');w.links.new(l.outputs['Is Camera Ray'],m.inputs[0]);w.links.new(q.outputs[0],m.inputs[1]);w.links.new(b.outputs[0],m.inputs[2]);u=m
