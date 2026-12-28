@@ -29,3 +29,16 @@ run sc/earth.py foot -v
 run sc/snow.py wide -v -c s1
 run sc/snow.py cab -v
 run sc/mount.py lake -v
+
+# 作り直し・1枚だけ高画質（queue2）
+run sc/mount.py lake
+run sc/prism.py prism -one -u .45
+run sc/prism.py spec -one -u .5
+run sc/prism.py bal -one -u .35
+run sc/iron.py -one -u .5
+run sc/snow.py wide
+run sc/moon.py tele
+run sc/snow.py cab
+run sc/moon.py tele -v
+run sc/snow.py wide -v -c s1
+run sc/snow.py cab -v
