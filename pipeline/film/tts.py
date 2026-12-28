@@ -6,7 +6,8 @@ d=json.load(open(sys.argv[1]));lc=ctypes.CDLL('libc.so.6')
 def todo():return sorted([j for j in d['jobs'] if not os.path.exists(j['out'])],key=lambda j:(j['v'],j.get('seed',1)+j.get('_r',0),len(j['text'])))
 J=todo();tot=len(J);T0=time.time()
 if J:
-    m=Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-Base',device_map='cpu',dtype=torch.bfloat16,attn_implementation='sdpa')
+    import glob;LP=sorted(glob.glob(os.path.expanduser('~/.cache/huggingface/hub/models--Qwen--Qwen3-TTS-12Hz-1.7B-Base/snapshots/*/speech_tokenizer/configuration.json')))   # 手元にあればネットに問い合わせない（429よけ）
+    m=Qwen3TTSModel.from_pretrained(os.path.dirname(os.path.dirname(LP[-1])) if LP else 'Qwen/Qwen3-TTS-12Hz-1.7B-Base',device_map='cpu',dtype=torch.bfloat16,attn_implementation='sdpa')
     P={k:m.create_voice_clone_prompt(ref_audio=v[0],ref_text=v[1]) for k,v in d['ref'].items() if any(j['v']==k for j in J)};gc.collect();lc.malloc_trim(0)
     while J:
         s=lambda j:(j['v'],j.get('seed',1)+j.get('_r',0));b=[j for j in J if s(j)==s(J[0])];n=1
