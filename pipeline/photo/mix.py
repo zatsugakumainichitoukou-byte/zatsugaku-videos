@@ -32,7 +32,14 @@ def crack(d):
     for i in range(int(d*9)):
         q=tt(.02);k=int(R.random()*(len(a)-len(q)-1));a[k:k+len(q),int(R.integers(2))]+=F(R.normal(size=len(q)),1800,9000)*np.exp(-q*R.uniform(250,700))*R.uniform(.15,1)
     return nm(a)
-MY=dict(rain=rain,river=river,crack=crack);dr=[]
+def static(d):   # テレビの砂嵐
+    return nm(F(nz(d),500,7500))
+def fire(d):   # おき火
+    a=nm(F(nz(d),60,500))*.35
+    for i in range(int(d*7)):
+        q=tt(.03);k=int(R.random()*(len(a)-len(q)-1));a[k:k+len(q),int(R.integers(2))]+=F(R.normal(size=len(q)),900,7000)*np.exp(-q*R.uniform(200,600))*R.uniform(.2,1.4)
+    return nm(a)
+MY=dict(rain=rain,river=river,crack=crack,static=static,fire=fire);dr=[]
 for n,a,z,g in Q.get('amb',[]):
     a,z=max(0,at(a)),min(END,at(z))
     if n=='drips':dr.append((a,z,g));continue

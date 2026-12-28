@@ -5,6 +5,13 @@ D=os.environ.get('PHOTO_PROJ',os.getcwd()).rstrip('/')+'/';LIB=os.path.dirname(o
 _s=importlib.util.spec_from_file_location('cut',D+'cut.py');cfg=importlib.util.module_from_spec(_s);_s.loader.exec_module(cfg);Q=cfg.CUTS[CUT]
 VERT=CUT!='long';W,H=(1080,1920) if VERT else (1920,1080);FPS=30;LN=Q['lines'];E=Q['edl'];TI=[x for x in Q.get('titles',[]) if x];PA=Q.get('pause',1.);SG=D+f'seg_{CUT}/'
 ER=getattr(cfg,'EDGE',{});SM=getattr(cfg,'SMOOTH',{});CLIP=getattr(cfg,'SKYCLIP',());MAP=getattr(cfg,'TIME',{});ONE=getattr(cfg,'ONE',{})
+# 星空: STARS={素材名:stars.Sky の引数}＝描いた場面の空の所に本物の星を足す。SKY={素材名:dict(cam=u->(方角,高さ,mm,傾き),sky=引数,bg=((地平の色),(天頂の色)))}＝星だけの画
+# OVER={素材名:関数(I,q)}＝毎コマの上がき（q は M,lens,t,u,W,H,Z,mask,X を持つ dict。I を返す）
+STARS=getattr(cfg,'STARS',{});SKYS=getattr(cfg,'SKY',{});OVER=getattr(cfg,'OVER',{});_sk={}
+def sky(n):
+    if n not in _sk:
+        import stars;a=STARS[n] if n in STARS else SKYS[n].get('sky',{});_sk[n]=stars.Sky(**{k:v for k,v in a.items() if k!='amt'})
+    return _sk[n]
 base=lambda n:n[:-1] if VERT and n.endswith('v') else n
 def tl():
     # 行 = (id, 声の台本, 字幕, 間[, 声のファイル名])。timeline_<cut>.json があれば始まりの時刻はそれに合わせる（声だけ差し替えるとき）
@@ -79,18 +86,26 @@ class Still:
         Z=np.minimum(Z,1e5)
         if I.shape[1]!=W:
             I=cv2.resize(I,(W,H),interpolation=cv2.INTER_CUBIC);b=cv2.GaussianBlur(I,(0,0),1.1);I=cv2.addWeighted(I,1.45,b,-.45,0);Z=cv2.resize(Z,(W,H),interpolation=cv2.INTER_NEAREST)
-        n=base(s.n);r=ER.get(n,15);Z=cv2.medianBlur(Z,5);Z=cv2.erode(Z,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(r,r)))
+        n=base(s.n);r=ER.get(n,15);Z0=Z;Z=cv2.medianBlur(Z,5);Z=cv2.erode(Z,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(r,r)))
         if n in CLIP:Z=np.minimum(Z,Z[Z<100].max())
         if n in SM:Z=cv2.resize(cv2.GaussianBlur(cv2.resize(Z,(W//4,H//4),interpolation=cv2.INTER_AREA),(0,0),SM[n]),(W,H))
-        s.c[k]=(np.ascontiguousarray(I),np.ascontiguousarray(Z.astype(np.float32)));return s.c[k]
+        K=None
+        if n in STARS or n in OVER:K=np.ascontiguousarray(np.repeat((cv2.GaussianBlur((Z0>5e3).astype(np.float32),(0,0),.8)*65535).astype(np.uint16)[:,:,None],3,2))
+        s.c[k]=(np.ascontiguousarray(I),np.ascontiguousarray(Z.astype(np.float32)),K);return s.c[k]
     def cam(s,u):
         p=s.m['p'];x=u*(len(p)-1);i=min(len(p)-2,int(x));f=x-i;a=np.array(p[i]['m']);b=np.array(p[i+1]['m']);m=a*(1-f)+b*f;r=m[:3,:3];q,_=np.linalg.qr(r);q*=np.sign((q*r).sum(0));m[:3,:3]=q;return m,p[i]['lens']*(1-f)+p[i+1]['lens']*f
     def get(s,u):
-        nk=s.m['nk'];x=min(max(u,0),1)*(nk-1);k=min(nk-2,int(x));f=x-k;(A,ZA),(Bb,ZB)=s.key(k),s.key(k+1);M,l=s.cam(min(max(u,0),1));ka,kb=s.m['k'][k],s.m['k'][k+1];fo=lambda l:F(l/36*max(W,H));g=f*f*(3-2*f)
+        nk=s.m['nk'];x=min(max(u,0),1)*(nk-1);k=min(nk-2,int(x));f=x-k;(A,ZA,KA),(Bb,ZB,KB)=s.key(k),s.key(k+1);M,l=s.cam(min(max(u,0),1));ka,kb=s.m['k'][k],s.m['k'][k+1];fo=lambda l:F(l/36*max(W,H));g=f*f*(3-2*f)
         a,ai,b,bi=rel(ka['m'],M),rel(M,ka['m']),rel(kb['m'],M),rel(M,kb['m'])
-        def wp(g):X.warp(A.ctypes.data_as(u16),P(ZA),P(a),P(ai),fo(ka['lens']),Bb.ctypes.data_as(u16),P(ZB),P(b),P(bi),fo(kb['lens']),fo(l),F(g),W,H,P(s.tmp),P(s.out),P(s.zo));return s.out.copy()
-        return wp(g),s.zo
+        def wp(g,A=A,Bb=Bb):X.warp(A.ctypes.data_as(u16),P(ZA),P(a),P(ai),fo(ka['lens']),Bb.ctypes.data_as(u16),P(ZB),P(b),P(bi),fo(kb['lens']),fo(l),F(g),W,H,P(s.tmp),P(s.out),P(s.zo));return s.out.copy()
+        s.M,s.l=M,l;I=wp(g);z=s.zo.copy();s.mask=wp(g,KA,KB)[:,:,:1] if KA is not None else None
+        return I,z
 
+class SkyOnly:
+    def __init__(s,n):s.n=n
+    def get(s,u):
+        import stars;c=SKYS[base(s.n)];q=c.get('vcam',c['cam'])(u) if VERT else c['cam'](u);k=sky(base(s.n));s.M=stars.lookM(q[0],q[1],q[3] if len(q)>3 else 0,c.get('sky',{}).get('az',150));s.l=q[2];s.mask=None;f=s.l/36*max(W,H)
+        a,b=c.get('bg',((.030,.042,.075),(.008,.012,.028)));y=(H/2-np.arange(H)-.5)/f;al=np.clip(math.sin(math.radians(q[1]))+y*math.cos(math.radians(q[1])),0,1)/np.sqrt(1+y*y);g=np.exp(-al*3.2)[:,None,None].astype(np.float32);return np.broadcast_to(np.array(a,np.float32)*g+np.array(b,np.float32)*(1-g),(H,W,3)).copy(),None
 class One:
     def __init__(s,n):s.I=cv2.imread(D+f'key/{n}_one.jpg')[:,:,::-1].astype(np.float32)/255;s.n=n
     def get(s,u):
@@ -132,6 +147,7 @@ XF=8 # 重ねるコマ数
 SL=[(at(a),at(b),x,y,p) for a,b,x,y,p in TI];SU=[T[l[0]] for l in LN]
 def src(c):
     n=c['n']
+    if base(n) in SKYS:return SkyOnly(n)
     if os.path.exists(D+f'key/{n}_one.jpg') and base(n) in ONE:return One(n)
     m=D+f'key/{n}/cam.json'
     if os.path.exists(m) and not json.load(open(m))['anim']:return Still(n)
@@ -144,7 +160,13 @@ def frame(c,s,fr):
     t=fr/FPS;I,Z=s.get(min(1,max(0,v)))
     if 'fog' in o and Z is not None:
         d,st,col,mx=o['fog'];al=(1-np.exp(-np.maximum(Z.reshape(H,W)-st,0)*d))*mx;al=cv2.GaussianBlur(cv2.dilate(al,np.ones((7,7),np.uint8)),(0,0),2.2);I+=(np.array(col,np.float32)-I)*al[:,:,None]
-    if 'gain' in o:I=I*o['gain']
+    b=base(c['n'])
+    if b in STARS or b in SKYS:
+        S_=sky(b).render(s.M,s.l,W,H,t)*(ramp(o['stars'],u) if 'stars' in o else 1)*(STARS.get(b,{}).get('amt',1))
+        if s.mask is not None:S_*=s.mask
+        I=1-(1-np.minimum(I,1))*(1-np.minimum(S_,1)) if 1 else I+S_
+    if b in OVER:I=OVER[b](I,dict(M=getattr(s,'M',None),lens=getattr(s,'l',0),t=t,t0=t-c['f0']/FPS,u=u,W=W,H=H,Z=Z,mask=getattr(s,'mask',None),dur=N/FPS))
+    if 'gain' in o:I=I*(ramp(o['gain'],u))
     if 'rain' in o:r=rainlay(t,ramp(o['rain'],u));I+=(np.array((.80,.86,.90),np.float32)-I)*r[:,:,None]
     if 'motes' in o:r=moteslay(t,ramp(o['motes'],u),up=o.get('up',0));I+=np.array((1,.95,.82),np.float32)*r[:,:,None]
     return I
@@ -171,7 +193,7 @@ if __name__=='__main__':
     if '-s' in sys.argv:
         for c in cur:
             if only and c['n'] not in only and str(c['i']) not in only:continue
-            if not os.path.isdir(D+'key/'+c['n']) and not os.path.exists(D+f"key/{c['n']}_one.jpg"):print('まだ無い',c['n']);continue
+            if base(c['n']) not in SKYS and not os.path.isdir(D+'key/'+c['n']) and not os.path.exists(D+f"key/{c['n']}_one.jpg"):print('まだ無い',c['n']);continue
             s=src(c)
             for q in(.25,.75) if '-2' in sys.argv else (.55,):
                 fr=int(c['f0']+(c['f1']-c['f0'])*q);I=texts(grade(frame(c,s,fr),fr),fr);cv2.imwrite(f"{D}t/{CUT}_{c['i']:02d}_{int(q*100)}.jpg",cv2.resize(I,((432,768) if VERT else (768,432)),interpolation=cv2.INTER_AREA)[:,:,::-1])
