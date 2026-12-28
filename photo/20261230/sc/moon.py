@@ -36,7 +36,7 @@ if which=='tele':   # 森のむこうの満月（望遠）
     for x in D.objects:x.select_set(False)
     l=light('SUN',(-2,-9,1.2),(0,0,0),3.0,.5,(1,.97,.90));o.light_linking if 0 else 0
     import bpy as b_;c=D.collections.new('m');c.objects.link(o);l.light_linking.receiver_collection=c
-    T=firs(3);hl=lambda x:-45.5+5*nf(x*.012,3,1,3)
+    T=firs(1);hl=lambda x:-45.5+5*nf(x*.012,3,1,3)
     grid('h',900,300,200,60,snowmat(3,.0),lambda x,y:hl(x)-6+4*nf(y*.02,x*.02,5,3),(0,1500,0))
     for i in range(170):x=random.uniform(-130,130);y=random.uniform(1380,1560);put(random.choice(T),(x,y,hl(x)-7+4*nf(y*.02,x*.02,5,3)),random.random()*6.28,random.uniform(1.6,2.7),center=True)
     light('SUN',(-3,5,3),(0,0,0),.05,1,(.7,.8,1))
@@ -75,7 +75,7 @@ else:   # 古いアスファルトの道（夕暮れ）
     def B(x,y):e=max(0,abs(x)-3.4);return -.12+.30*min(1,e/.7)+.35*min(1,e/3)+.16*nf(x*.5,y*.5,3,4)*min(1,e/.8)
     sm=snowmat(1.7,.05)
     for q in(-1,1):grid('s',18,90,220,900,sm,B,(q*12.3,42,0))
-    T=firs(3)
+    T=firs(1)
     for i in range(110):x=random.choice((-1,1))*random.uniform(8,30);y=random.uniform(6,85);put(random.choice(T),(x,y,B(x,y)-.1),random.random()*6.28,random.uniform(.6,1.2),center=True)
     light('SUN',(9,30,7),(0,0,0),1.2,3,(1,.88,.74))
     shoot('r',dict(m3=dict(exp=1.45,cam=move(dict(loc=(-.7,-.3,.62),to=(.1,4,-.15),lens=30,fstop=4,focus=1.6),dict(loc=(.5,1.2,.52),to=(.3,5.4,-.05),lens=30,fstop=4,focus=1.6)),vcam=move(dict(loc=(-.3,-.3,.55),to=(.0,3.4,.0),lens=36,fstop=3.2,focus=1.9),dict(loc=(.2,.8,.45),to=(.1,4.6,.02),lens=36,fstop=3.2,focus=1.9)),keys=4)),spp=40)

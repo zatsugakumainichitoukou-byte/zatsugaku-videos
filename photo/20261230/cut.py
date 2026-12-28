@@ -56,7 +56,7 @@ CUTS=dict(
   music=[(0,'hush'),('t2-.2','mystery'),('t3-.3','wonder'),('t5-.3','grand'),('q2-.3','hush'),('q4-.4','finale')],amb=[('static',0,'t3',.030),('wind','t4-.3','q2',.6),('static','q2-.3','q4-.3',.022),('wind','q4-.4','q4$+1.4',.6)],sfx=[('q1+.2','knock',.4),('t2+1.0','ping',.6),('t6+2.0','bell',.4)]),
 )
 # ---- 星空 ----
-STARS=dict(s1=dict(az=142,mw=.75,amt=1.35,mlim=7.0),s2=dict(az=142,mw=.75,amt=1.35,mlim=7.0),s3=dict(az=142,mw=.55,amt=1.),p1=dict(az=135,mw=.6,tw=.75,amt=1.35,mlim=7.0),l1=dict(az=135,mw=.7,amt=1.35,mlim=7.0),i2=dict(az=60,ls=250,mw=.7,amt=.95,tw=.2),v1=dict(az=20,flat=True,tw=0,mw=.5,amt=.85),v2=dict(az=20,flat=True,tw=0,mw=.5,amt=.85),v3=dict(az=20,flat=True,tw=0,mw=.5,amt=.85))
+STARS=dict(s1=dict(az=142,mw=.75,amt=1.35,mlim=7.0),s2=dict(az=142,mw=.75,amt=1.35,mlim=7.0),s3=dict(az=142,mw=.55,amt=1.),p1=dict(az=135,mw=.6,tw=.75,amt=1.35,mlim=7.0),l1=dict(az=135,mw=.7,amt=1.35,mlim=7.0),i2=dict(az=60,ls=250,mw=.8,amt=1.6,tw=.2,ext=.10,mlim=7.2),v1=dict(az=20,flat=True,tw=0,mw=.28,amt=1.35),v2=dict(az=20,flat=True,tw=0,mw=.28,amt=1.35),v3=dict(az=20,flat=True,tw=0,mw=.28,amt=1.35))
 e_=lambda u:u*u*(3-2*u);li=lambda a,b,u:a+(b-a)*u
 def tele(p,q,l0,l1,r=0):   # 寄っていく
     return lambda u:(li(p[0],q[0],e_(u)),li(p[1],q[1],e_(u)),l0*(l1/l0)**e_(u),r)
@@ -94,7 +94,7 @@ def fill(I,q):   # 星がどんどん増えて、空がうまっていく
     x,y,k,m=_f['n'];W,H=q['W'],q['H'];t=q['u'];a=max(0,(t-.18)/.72);f=(a**2.3)*1.0;s=k<f;z=1+.10*t;X=((x[s]*z)+.5)*W;Y=((y[s]*z)+.5)*H;o=(X>1)&(X<W-2)&(Y>1)&(Y<H-2);X,Y,b=X[o],Y[o],(.10+.75*m[s][o]**3)*np.clip((f-k[s][o])/.02,0,1)
     P=np.zeros((H,W),np.float32);i,j=X.astype(int),Y.astype(int);u,v=X-i,Y-j
     for di,dj,w in((0,0,(1-u)*(1-v)),(1,0,u*(1-v)),(0,1,(1-u)*v),(1,1,u*v)):P+=np.bincount((j+dj)*W+i+di,b*w,W*H).reshape(H,W).astype(np.float32)
-    G=cv2.GaussianBlur(P,(0,0),.85)*2.6+cv2.GaussianBlur(P,(0,0),6)*.5*a;w=max(0,(t-.66)/.34)**1.6*.75;return 1-(1-np.minimum(I,1))*np.exp(-G)[...,None]*(1-w)
+    G=cv2.GaussianBlur(P,(0,0),.85)*2.6+cv2.GaussianBlur(P,(0,0),6)*.5*a;w=max(0,(t-.66)/.34)**1.25*.93;return 1-(1-np.minimum(I,1))*np.exp(-G)[...,None]*(1-w)
 import json as _j
 _q=os.path.dirname(os.path.abspath(__file__))+'/tvq.json';TVQ=_j.load(open(_q)) if os.path.exists(_q) else None
 def tvscreen(I,q):   # 砂嵐を画面の面にはる（毎コマ変わる）
@@ -108,5 +108,5 @@ OVER=dict(sk4=fuzz(145.05,42.42,((.30,.34,(1,.62,.66),.8,.5),(.09,.45,(.95,.95,1
 EDGE=dict(v1=9,v2=9,v3=7,u4=9,m2=9,m5=9,s1=7,s2=7,h3=9,l3=5)
 SMOOTH={}
 SKYCLIP=('m2','m5','u1','u4')
-ONE=dict(i1=(1.02,1.14,.02),k3=(1.03,1.15,-.02),j2=(1.02,1.14,.02),j3=(1.03,1.18,-.02))
+ONE=dict(h1=(1.02,1.13,.02),h2=(1.02,1.14,-.02),h3=(1.12,1.02,.02),g5=(1.02,1.14,-.015),i1=(1.02,1.14,.02),k3=(1.03,1.15,-.02),j2=(1.02,1.14,.02),j3=(1.03,1.18,-.02))
 TIME={}

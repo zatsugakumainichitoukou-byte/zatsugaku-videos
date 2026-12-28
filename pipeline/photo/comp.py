@@ -87,7 +87,7 @@ class Still:
         if I.shape[1]!=W:
             I=cv2.resize(I,(W,H),interpolation=cv2.INTER_CUBIC);b=cv2.GaussianBlur(I,(0,0),1.1);I=cv2.addWeighted(I,1.45,b,-.45,0);Z=cv2.resize(Z,(W,H),interpolation=cv2.INTER_NEAREST)
         n=base(s.n);r=ER.get(n,15);Z0=Z;Z=cv2.medianBlur(Z,5);Z=cv2.erode(Z,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(r,r)))
-        if n in CLIP:Z=np.minimum(Z,Z[Z<100].max())
+        if n in CLIP:Z=np.minimum(Z,Z[Z<(100 if (Z<100).any() else 9e3)].max())
         if n in SM:Z=cv2.resize(cv2.GaussianBlur(cv2.resize(Z,(W//4,H//4),interpolation=cv2.INTER_AREA),(0,0),SM[n]),(W,H))
         K=None
         if n in STARS or n in OVER:K=np.ascontiguousarray(np.repeat((cv2.GaussianBlur((Z0>5e3).astype(np.float32),(0,0),.8)*65535).astype(np.uint16)[:,:,None],3,2))

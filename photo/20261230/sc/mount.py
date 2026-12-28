@@ -26,4 +26,4 @@ else:
     grid('sh',26,9,420,150,sm,sh,(0,1.5,0));snowtree(R,.95)
     for i in range(15):
         x=random.uniform(-7,7);y=random.uniform(2.6,6.2);q=random.uniform(.28,.75);put(random.choice(R),(x,y,max(sh(x,y),-.12)-.05),random.random()*6.28,q,center=True)
-    shoot('l',dict(l1=dict(exp=1.25,cam=move(dict(loc=(-1.0,-1.0,1.25),to=(-.2,20,4.2),lens=22,fstop=11,focus=9),dict(loc=(.9,.2,1.15),to=(.4,20,4.6),lens=22,fstop=11,focus=9)),vcam=move(dict(loc=(-.4,-1.0,1.25),to=(0,20,5.2),lens=26),dict(loc=(.4,.0,1.15),to=(.2,20,5.6),lens=26)),keys=4)),spp=40)
+    shoot('l',dict(l1=dict(exp=1.25,cam=move(dict(loc=(-1.0,-1.0,1.25),to=(-.2,20,6.9),lens=22,fstop=11,focus=9),dict(loc=(.9,.2,1.15),to=(.4,20,7.4),lens=22,fstop=11,focus=9)),vcam=move(dict(loc=(-.4,-1.0,1.25),to=(0,20,5.2),lens=26),dict(loc=(.4,.0,1.15),to=(.2,20,5.6),lens=26)),keys=4)),spp=40)

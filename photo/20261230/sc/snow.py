@@ -5,7 +5,7 @@ def H(x,y):
     d=math.hypot(x,y);v=.55*nf(x*.05,y*.05,3,3)+.10*nf(x*.32,y*.32,7,3)+.022*nf(x*1.1+.4*y,y*.5,2,4);b=max(0,(y-55)/60)**1.5*9*(1+.5*nf(x*.02,2,2,3));return v*(.35+.65*min(1,d/12))+b
 if which!='macro':grid('g',170,190,680,760,snowmat(2.4,.05),H,(0,75,0))
 grid('g2',14,14,420,420,snowmat(1.6,.018 if which=='macro' else .035,spark=2.5 if which=='macro' else 1.),lambda x,y:H(x,y)+.004+(.014*nf(x*5,y*5,1,4) if which=='macro' else 0),(0,5.5,0))
-T=firs(3);P=[]
+T=firs(2);P=[]
 def tree(x,y,q):put(random.choice(T),(x,y,H(x,y)-.15),random.random()*6.28,q,center=True)
 for i in range(260):   # 奥の森
     x=random.uniform(-70,70);y=random.uniform(46,100)
@@ -15,6 +15,7 @@ for x,y,q in((-13,25,1.15),(-16.5,29,1.3),(-10.5,33,1.),(-20,22,1.2),(16,30,1.2)
 if which=='macro':light('SUN',(-6,26,7),(0,0,0),2.2,.5,(.72,.83,1))
 else:light('SUN',(-30,-22,26),(0,20,0),.62,.6,(.66,.78,1))
 if which=='cab':
+    rs=flat('rs',(.80,.84,.90),.75);t=rs.node_tree;p=t.nodes[rs['p']];g=N(t,'TexCoord');n=N(t,'TexNoise',Scale=2.2,Detail=9,Roughness=.55);t.links.new(g.outputs['Object'],n.inputs['Vector']);b=N(t,'Bump');b.inputs['Strength'].default_value=.45;b.inputs['Distance'].default_value=.10;t.links.new(n.outputs[0],b.inputs['Height']);t.links.new(b.outputs[0],p.inputs['Normal'])
     log=pbr('brown_planks_03',sc=1.6,box=True,tint=(.55,.42,.34));cx,cy=1.2,17;z=H(cx,cy)-.1
     for i in range(12):   # 丸太の壁
         h=z+.11+i*.21
@@ -25,7 +26,7 @@ if which=='cab':
         for x0 in(-2.8,2.8):cyl('l',(cx+x0,cy-2.3,h+.1),(cx+x0,cy+2.3,h+.1),.108,log)
     for sx in(-1,1):   # 屋根と雪
         a=math.radians(38)
-        for nm_,th,of,mt in(('rf',.10,0,log),('sn',.30,.19,snowmat(3.4,.03,tex='snow_03'))):
+        for nm_,th,of,mt in(('rf',.10,0,log),('sn',.30,.19,rs)):
             n_=48;V=[];F=[];W2=3.7;Lr=3.15
             for j in range(n_+1):
                 for i in range(n_+1):
