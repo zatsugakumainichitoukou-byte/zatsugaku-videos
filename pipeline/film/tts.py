@@ -13,7 +13,7 @@ if J:
         s=lambda j:(j['v'],j.get('seed',1)+j.get('_r',0));b=[j for j in J if s(j)==s(J[0])];n=1
         while n<min(6,len(b)) and len(b[n]['text'])*(n+1)<=int(os.environ.get('TTS_BATCH','150')):n+=1   # 長い文を多くまとめるとメモリが足りなくなる
         b=b[:n];t=time.time();torch.manual_seed(s(b[0])[1]);L=max(len(j['text']) for j in b);p=P[b[0]['v']]
-        w,sr=m.generate_voice_clone(text=[j['text'] for j in b],language=['Japanese']*len(b),voice_clone_prompt=p*len(b) if isinstance(p,list) else p,max_new_tokens=int(50+L*5))
+        w,sr=m.generate_voice_clone(text=[j['text'] for j in b],language=[j.get('lang','Japanese') for j in b],voice_clone_prompt=p*len(b) if isinstance(p,list) else p,max_new_tokens=int(50+L*5))
         for j,x in zip(b,w):
             if len(x)/sr>len(j['text'])*.36+1.8 and j.get('_r',0)<3:j['_r']=j.get('_r',0)+1;continue   # 止まらずに伸びたものは作り直す
             sf.write(j['out']+'.t.wav',x,sr);os.rename(j['out']+'.t.wav',j['out'])

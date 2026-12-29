@@ -26,7 +26,7 @@ def alllines(p):
 def voice(p):
     V=json.load(open(HERE+'/voices/voices.json'));J={}
     for l in alllines(p):
-        f=wavname(p,l['who'],l['say']);J[f]=dict(id=l['id'],v=p.j['voices'][l['who']],out=f,text=l['say'],seed=l.get('seed',1))
+        f=wavname(p,l['who'],l['say']);J[f]=dict(id=l['id'],v=p.j['voices'][l['who']],out=f,text=l['say'],seed=l.get('seed',1),lang=V[p.j['voices'][l['who']]].get('lang','Japanese'))
     json.dump(dict(ref={k:[f'{HERE}/voices/{k}.flac',V[k]['text']] for k in V},jobs=list(J.values())),open(p.w+'/jobs.json','w'),ensure_ascii=False)
     subprocess.run([VENV(),HERE+'/tts.py',p.w+'/jobs.json'],check=True)
 def rd(f):
@@ -62,7 +62,7 @@ def timeline(p):
         VT[n]=dict(title=v['title'],lines=O,end=round(t+.25,2),env=[round(float(x),2) for x in e]);print(n,VT[n]['end'],'秒')
     json.dump(VT,open(p.w+'/vt.json','w'),ensure_ascii=False)
 def bundle(p,out='f.b.js'):
-    open(p.w+'/entry.js','w').write(f"import make from '{p.d}/film.js';import tl from '{p.w}/tl.json';import vt from '{p.w}/vt.json';import {{makeFilm}} from '{HERE}/stage.js';makeFilm({{tl,vt,make}});")
+    open(p.w+'/entry.js','w').write(f"globalThis.FILM_LANG='{p.j.get('lang','ja')}';import make from '{p.d}/film.js';import tl from '{p.w}/tl.json';import vt from '{p.w}/vt.json';import {{makeFilm}} from '{HERE}/stage.js';makeFilm({{tl,vt,make}});")
     e=dict(os.environ,NODE_PATH=HERE+'/node_modules');r=subprocess.run([HERE+'/node_modules/.bin/esbuild',p.w+'/entry.js','--bundle','--format=esm','--outfile='+p.w+'/'+out,'--log-level=error','--alias:film='+HERE],capture_output=True,text=True,env=e)
     if r.returncode:raise SystemExit(r.stderr[-3000:])
     open(p.w+'/'+out.replace('.js','.html'),'w').write(f'<meta charset="utf-8"><body style="margin:0"><script type="module" src="{out}"></script>')
