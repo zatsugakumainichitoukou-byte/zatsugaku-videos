@@ -1,0 +1,20 @@
+import {THREE,V3,G,canvas,shoot,shadow,W,H} from 'film/core.js';
+import * as M from 'film/models.js';import {setSky} from 'film/stage.js';
+import {person} from 'film/taro.js';import * as P from 'film/props.js';
+const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,W/H,.1,4000),bd=M.backdrop();sc.add(bd);
+setSky('day');
+const add=(o,x=0,y=0,z=0,ry=0,s=1)=>{const g=o.g||o;g.position.set(x,y,z);g.rotation.y=ry;g.scale.setScalar(s);sc.add(g);return o};
+add(P.ground(300));
+add(P.mountain(80,55),-200,0,-95);add(P.mountain(60,30),-150,0,40);
+const t1=add(P.torii(5.5),-7,0,-1.5,-.35);
+for(const [x,z,s] of [[-3,6,1],[4,-7,1.2],[-12,9,1.4]])add(P.pine(5,s*3|0),x,0,z,0,s);
+for(const [x,y,z,s] of [[-60,26,-30,3],[-90,34,60,4],[-40,30,90,3]])add(P.cloud(s,s),x,y,z);
+const taro=person();add(taro.g,0,0,0,0,1);
+window.shot=(view,ai=0,up=2.4,out=.4)=>{let t=1.3;
+ taro.set(t,{arm:ai==0?[{up,out,bend:.7},{up:.15}]:[{up:.15},{up,out,bend:.7}],happy:.0,talk:.0,look:view=='icon'?0:.15,lean:.03});
+ taro.g.rotation.y=view=='icon'?-.62:-.5;
+ if(view=='icon'){cam.fov=20;cam.position.set(6.6,2.45,6.4);cam.lookAt(0,2.15,.1)}else{cam.fov=28;cam.position.set(9,2.1,5.2);cam.lookAt(-4.5,2.3,-0.6)}
+ cam.updateProjectionMatrix();cam.updateMatrixWorld();
+ bd.material.uniforms.iv.value.copy(cam.matrixWorld).multiply(cam.projectionMatrixInverse);sc.updateMatrixWorld();
+ shadow(sc,V3(0,0,0),10);shoot(sc,cam);return canvas.toDataURL('image/png')};
+window.ready=1;
