@@ -1,0 +1,1138 @@
+{
+"lang": "en",
+"voices": {
+"N": "en_w",
+"T": "t2en"
+},
+"start": 0.6,
+"tail": 3.5,
+"tune": 1,
+"lines": [
+{
+"id": "o1",
+"who": "N",
+"say": "In old Japan, a baby born on New Year's Eve was two years old the next morning.",
+"after": 0.4
+},
+{
+"id": "o2",
+"who": "T",
+"say": "Wait, two? That baby is only one day old!",
+"after": 0.4
+},
+{
+"id": "o3",
+"who": "N",
+"say": "It sounds impossible. But it's true, and it is the key to a much bigger question."
+},
+{
+"id": "o4",
+"who": "N",
+"say": "Why is New Year's Day the most important day of the year in Japan?",
+"after": 0.5
+},
+{
+"id": "o5",
+"who": "T",
+"say": "More important than Christmas? More important than my birthday?",
+"after": 0.4
+},
+{
+"id": "o6",
+"who": "N",
+"say": "Tonight, we'll walk through one Japanese New Year, from the last days of December to the first morning of January."
+},
+{
+"id": "o7",
+"who": "N",
+"say": "Every stop has a clue. And the answer about that two-year-old baby comes at the very end."
+},
+{
+"id": "o8",
+"who": "T",
+"say": "Okay, I'm ready. Let's go!",
+"after": 1.0
+},
+{
+"id": "a1",
+"who": "N",
+"say": "Our first clue is the date itself. Japan has not always celebrated New Year on January first."
+},
+{
+"id": "a2",
+"who": "N",
+"say": "For centuries, Japan followed an old lunar calendar, so its New Year did not match the Western one."
+},
+{
+"id": "a3",
+"who": "N",
+"say": "Then, in November eighteen seventy-two, the new Meiji government made a sudden decision.",
+"cap": "Then, in November 1872, the new Meiji government made a sudden decision."
+},
+{
+"id": "a4",
+"who": "N",
+"say": "Japan would switch to the Western solar calendar. And it would happen in just a few weeks."
+},
+{
+"id": "a5",
+"who": "N",
+"say": "So the third day of the twelfth month became January first, eighteen seventy-three.",
+"cap": "So the 3rd day of the 12th month became January 1, 1873.",
+"after": 0.5
+},
+{
+"id": "a6",
+"who": "T",
+"say": "Wait, so that December was only two days long?",
+"after": 0.4
+},
+{
+"id": "a7",
+"who": "N",
+"say": "That year, yes. The last month lasted just two days, and then it was suddenly New Year."
+},
+{
+"id": "a8",
+"who": "N",
+"say": "The change was so sudden that it had not spread across the whole country by the end of that year."
+},
+{
+"id": "a9",
+"who": "N",
+"say": "But moving the date did not change what New Year means. To see that, let's go to someone's front door.",
+"after": 1.0
+},
+{
+"id": "b1",
+"who": "N",
+"say": "Look at this house. On each side of the entrance stands a kadomatsu, a pine-and-bamboo decoration."
+},
+{
+"id": "b2",
+"who": "T",
+"say": "I see these everywhere in winter. Are they just for decoration?",
+"after": 0.4
+},
+{
+"id": "b3",
+"who": "N",
+"say": "Not at all. They're a signal. In Japanese tradition, a god visits every home at New Year."
+},
+{
+"id": "b4",
+"who": "N",
+"say": "This god is called Toshigami, the god of the new year. And the kadomatsu shows it where to come."
+},
+{
+"id": "b5",
+"who": "N",
+"say": "Kado means gate. The pine at the gate is a landing place, where the god can come down and stay."
+},
+{
+"id": "b6",
+"who": "N",
+"say": "Long ago, people used many kinds of evergreen trees. Over time, pine became the standard choice."
+},
+{
+"id": "b7",
+"who": "N",
+"say": "There's even an old saying: pine promises a thousand years, and bamboo promises ten thousand."
+},
+{
+"id": "b8",
+"who": "T",
+"say": "So it's like a welcome sign for a god!",
+"after": 0.4
+},
+{
+"id": "b9",
+"who": "N",
+"say": "Exactly. And the god doesn't just pass by. The days from January first to the seventh are called matsu no uchi.",
+"cap": "Exactly. And the god doesn't just pass by. January 1 to 7 is called matsu no uchi."
+},
+{
+"id": "b10",
+"who": "N",
+"say": "It means 'within the pines', the time when the god is staying in the house.",
+"after": 1.0
+},
+{
+"id": "c1",
+"who": "N",
+"say": "So if a god is coming to stay, what do you give it? Let's step inside."
+},
+{
+"id": "c2",
+"who": "N",
+"say": "This is kagami mochi. Two round rice cakes, stacked one on top of the other, with a small orange on top."
+},
+{
+"id": "c3",
+"who": "N",
+"say": "It's an offering for the Toshigami. The custom is said to go back to the Muromachi period, over four hundred and fifty years ago.",
+"cap": "It's an offering for the Toshigami, said to go back to the Muromachi period, over 450 years ago."
+},
+{
+"id": "c4",
+"who": "N",
+"say": "Every part has a meaning. The two round cakes stand for the sun and the moon."
+},
+{
+"id": "c5",
+"who": "N",
+"say": "Stacking them is a wish for happiness to pile up, and for the years to add up peacefully."
+},
+{
+"id": "c6",
+"who": "N",
+"say": "The little orange is called daidai. It sounds like 'generation after generation', a wish for the family to keep going."
+},
+{
+"id": "c7",
+"who": "T",
+"say": "Can we eat it?",
+"after": 0.4
+},
+{
+"id": "c8",
+"who": "N",
+"say": "Yes, but not yet. On January eleventh comes kagami biraki, 'opening the mirror'. The family breaks the mochi and eats it.",
+"cap": "Yes, but not yet. On January 11 comes kagami biraki, \"opening the mirror\". The family breaks the mochi and eats it."
+},
+{
+"id": "c9",
+"who": "N",
+"say": "The rice cake now holds the power of the god. So it's important to eat it, not throw it away."
+},
+{
+"id": "c10",
+"who": "T",
+"say": "Food with god power. Got it!",
+"after": 1.0
+},
+{
+"id": "d1",
+"who": "N",
+"say": "Now it's December thirty-first. Night falls, and across Japan, temple bells begin to ring.",
+"cap": "Now it's December 31. Night falls, and across Japan, temple bells begin to ring."
+},
+{
+"id": "d2",
+"who": "N",
+"say": "This is joya no kane, the New Year's Eve bell. A monk swings a heavy wooden log into a huge bronze bell."
+},
+{
+"id": "d3",
+"who": "N",
+"say": "The bell is struck one hundred and eight times.",
+"cap": "The bell is struck 108 times.",
+"after": 0.5
+},
+{
+"id": "d4",
+"who": "T",
+"say": "One hundred and eight? Why such a strange number?",
+"cap": "108? Why such a strange number?",
+"after": 0.4
+},
+{
+"id": "d5",
+"who": "N",
+"say": "In Buddhism, people are said to have one hundred and eight worldly desires, called bonno.",
+"cap": "In Buddhism, people are said to have 108 worldly desires, called bonno."
+},
+{
+"id": "d6",
+"who": "N",
+"say": "So the number of strikes matches them, one for each."
+},
+{
+"id": "d7",
+"who": "N",
+"say": "There's another theory too. Twelve months, plus twenty-four seasons, plus seventy-two mini seasons, also makes one hundred and eight.",
+"cap": "Another theory: 12 months + 24 seasons + 72 mini seasons = 108."
+},
+{
+"id": "d8",
+"who": "T",
+"say": "Twelve, plus twenty-four, plus seventy-two. Whoa, it really works!",
+"cap": "12 + 24 + 72... Whoa, it really works!",
+"after": 0.4
+},
+{
+"id": "d9",
+"who": "N",
+"say": "But here's the best part. One hundred and seven strikes ring out in the old year.",
+"cap": "But here's the best part. 107 strikes ring out in the old year."
+},
+{
+"id": "d10",
+"who": "N",
+"say": "And the last one, number one hundred and eight? It rings after midnight, in the new year.",
+"cap": "And the last one, number 108? It rings after midnight, in the new year.",
+"after": 0.5
+},
+{
+"id": "d11",
+"who": "N",
+"say": "But that's not the strangest thing about this night. Something happened to everyone at midnight. We'll come back to it.",
+"after": 1.2
+},
+{
+"id": "e1",
+"who": "N",
+"say": "January first. Morning light. And on the table, a stack of lacquered boxes.",
+"cap": "January 1. Morning light. And on the table, a stack of lacquered boxes."
+},
+{
+"id": "e2",
+"who": "N",
+"say": "This is osechi, the special New Year food. And it began as another gift for the god."
+},
+{
+"id": "e3",
+"who": "N",
+"say": "Japan's farm ministry explains that osechi, like kagami mochi, was first made as an offering to the Toshigami."
+},
+{
+"id": "e4",
+"who": "N",
+"say": "So when a family eats osechi, they are sharing a meal with the god who came to visit."
+},
+{
+"id": "e5",
+"who": "T",
+"say": "We're eating breakfast with a god? Cool!",
+"after": 0.4
+},
+{
+"id": "e6",
+"who": "N",
+"say": "The food is packed into stacked boxes called jubako. Stacking them means stacking up good fortune."
+},
+{
+"id": "e7",
+"who": "N",
+"say": "And every dish is a wish. These are kuromame, sweet black beans."
+},
+{
+"id": "e8",
+"who": "N",
+"say": "Mame sounds like a word for hard-working. So they're a wish to stay strong and work earnestly all year."
+},
+{
+"id": "e9",
+"who": "N",
+"say": "This shrimp has a bent back, like an old person. It's a wish to live until your own back bends with age."
+},
+{
+"id": "e10",
+"who": "N",
+"say": "And kazunoko, herring roe, holds countless tiny eggs. It's a wish for many children and grandchildren."
+},
+{
+"id": "e11",
+"who": "T",
+"say": "Every bite is a wish. I'll take all of them!",
+"after": 1.0
+},
+{
+"id": "f1",
+"who": "N",
+"say": "After breakfast comes the moment every child in Japan waits for. Otoshidama."
+},
+{
+"id": "f2",
+"who": "N",
+"say": "Today, otoshidama is money in a small decorated envelope, given to children by the adults in the family."
+},
+{
+"id": "f3",
+"who": "T",
+"say": "My favorite part of the whole year!",
+"after": 0.4
+},
+{
+"id": "f4",
+"who": "N",
+"say": "But originally, it wasn't money at all. It was rice cake.",
+"after": 0.5
+},
+{
+"id": "f5",
+"who": "N",
+"say": "Japan's farm ministry says the mochi offered to the Toshigami was shared with the children, as a gift from the god."
+},
+{
+"id": "f6",
+"who": "N",
+"say": "And the word toshidama means the spirit of the year god. Children were receiving a piece of the new year itself."
+},
+{
+"id": "f7",
+"who": "T",
+"say": "So a piece of mochi turned into a piece of money!",
+"after": 1.0
+},
+{
+"id": "g1",
+"who": "N",
+"say": "Meanwhile, outside, the mail is arriving. New Year's cards, called nengajo."
+},
+{
+"id": "g2",
+"who": "N",
+"say": "People send them to friends, family and coworkers, and many arrive right on New Year's Day."
+},
+{
+"id": "g3",
+"who": "N",
+"say": "Japan Post prints special New Year postcards. At the peak, for the year two thousand four, it issued about four point four billion.",
+"cap": "Japan Post prints special New Year postcards. At the peak, for 2004, it issued about 4.4 billion.",
+"after": 0.5
+},
+{
+"id": "g4",
+"who": "T",
+"say": "Four point four billion cards? For one holiday?",
+"cap": "4.4 billion cards? For one holiday?",
+"after": 0.4
+},
+{
+"id": "g5",
+"who": "N",
+"say": "Times have changed. For twenty twenty-seven, the first print run is about five hundred and fifty-six million.",
+"cap": "Times have changed. For 2027, the first print run is about 556 million."
+},
+{
+"id": "g6",
+"who": "N",
+"say": "That's far fewer than before. But it's still hundreds of millions of paper cards, all for one day."
+},
+{
+"id": "g7",
+"who": "N",
+"say": "And most of them say the same thing: thank you for last year, and please be kind to me this year too.",
+"after": 1.0
+},
+{
+"id": "h1",
+"who": "N",
+"say": "Next, it's time for hatsumode, the first shrine or temple visit of the year."
+},
+{
+"id": "h2",
+"who": "N",
+"say": "In the first days of January, huge crowds go out to pray for a good year."
+},
+{
+"id": "h3",
+"who": "N",
+"say": "One of the busiest is Meiji Jingu in Tokyo, a shrine founded in nineteen twenty.",
+"cap": "One of the busiest is Meiji Jingu in Tokyo, a shrine founded in 1920."
+},
+{
+"id": "h4",
+"who": "N",
+"say": "In two thousand nine, by a police count, about three point one nine million people visited it in just the first three days.",
+"cap": "In 2009, by a police count, about 3.19 million people visited it in just the first 3 days.",
+"after": 0.5
+},
+{
+"id": "h5",
+"who": "T",
+"say": "Three million people? I can't even see the shrine!",
+"cap": "3 million people? I can't even see the shrine!",
+"after": 0.4
+},
+{
+"id": "h6",
+"who": "N",
+"say": "People pray for the year ahead, and many draw paper fortunes called omikuji."
+},
+{
+"id": "h7",
+"who": "N",
+"say": "And now, we finally come back to that strange question. Remember the baby?",
+"after": 0.4
+},
+{
+"id": "h8",
+"who": "T",
+"say": "The one who turned two in one night! Tell me!",
+"after": 1.0
+},
+{
+"id": "i1",
+"who": "N",
+"say": "In old Japan, people counted age differently. It was called kazoe-doshi, 'counting years'."
+},
+{
+"id": "i2",
+"who": "N",
+"say": "When you were born, you were already one year old.",
+"after": 0.5
+},
+{
+"id": "i3",
+"who": "N",
+"say": "And you didn't get older on your birthday. Everyone got one year older together, on New Year's Day."
+},
+{
+"id": "i4",
+"who": "T",
+"say": "Everyone? On the same day?",
+"after": 0.4
+},
+{
+"id": "i5",
+"who": "N",
+"say": "Everyone. Your grandma, your dad, your baby sister. The whole family aged together at New Year."
+},
+{
+"id": "i6",
+"who": "N",
+"say": "So a baby born on New Year's Eve was one at birth, and turned two when the new year came, just one night later.",
+"after": 0.5
+},
+{
+"id": "i7",
+"who": "T",
+"say": "So that's why! New Year was everybody's birthday!",
+"after": 0.5
+},
+{
+"id": "i8",
+"who": "N",
+"say": "Japan passed a law in nineteen oh two to count age from birth. But the old way stayed in everyday use.",
+"cap": "Japan passed a law in 1902 to count age from birth. But the old way stayed in everyday use."
+},
+{
+"id": "i9",
+"who": "N",
+"say": "So on January first, nineteen fifty, a new law took effect, asking people to use their full age instead.",
+"cap": "So on January 1, 1950, a new law took effect, asking people to use their full age instead."
+},
+{
+"id": "i10",
+"who": "N",
+"say": "Even today, kazoe-doshi is still used at shrines and temples, for example to count unlucky years called yakudoshi.",
+"after": 1.0
+},
+{
+"id": "z1",
+"who": "N",
+"say": "So why is New Year's Day the most important day in Japan?",
+"after": 0.5
+},
+{
+"id": "z2",
+"who": "N",
+"say": "Because for centuries, it was the day a god came to every home, and the day every person grew one year older together."
+},
+{
+"id": "z3",
+"who": "N",
+"say": "The pine at the gate, the mochi, the bell, the boxes of food, the gift for the children. All of it is a welcome."
+},
+{
+"id": "z4",
+"who": "T",
+"say": "Then let's welcome it too! Happy New Year! Akemashite omedetou!",
+"after": 0.5
+},
+{
+"id": "z5",
+"who": "N",
+"say": "Happy New Year from Taro Explains Japan. What does New Year look like where you live? Tell us in the comments."
+}
+],
+"music": [
+[
+0,
+"mystery"
+],
+[
+"o4",
+"hush"
+],
+[
+"o6",
+"playful"
+],
+[
+"a1",
+"wonder"
+],
+[
+"a3",
+"tension"
+],
+[
+"a6",
+"playful"
+],
+[
+"a9",
+"gentle"
+],
+[
+"b1",
+"wa"
+],
+[
+"b8",
+"bright"
+],
+[
+"c1",
+"gentle"
+],
+[
+"c7",
+"playful"
+],
+[
+"d1",
+"mystery"
+],
+[
+"d3",
+"hush"
+],
+[
+"d5",
+"wa"
+],
+[
+"d9",
+"grand"
+],
+[
+"d11",
+"hush"
+],
+[
+"e1",
+"festive"
+],
+[
+"e7",
+"playful"
+],
+[
+"f1",
+"bright"
+],
+[
+"f4",
+"wonder"
+],
+[
+"g1",
+"gentle"
+],
+[
+"g3",
+"grand"
+],
+[
+"h1",
+"festive"
+],
+[
+"h7",
+"hush"
+],
+[
+"i1",
+"mystery"
+],
+[
+"i3",
+"wonder"
+],
+[
+"i7",
+"grand"
+],
+[
+"i10",
+"gentle"
+],
+[
+"z1",
+"hush"
+],
+[
+"z2",
+"finale"
+]
+],
+"sfx": [
+[
+"o2",
+"boing",
+0.6
+],
+[
+"o4+.3",
+"whoosh",
+0.5
+],
+[
+"a5+.5",
+"whoosh",
+0.5
+],
+[
+"a6",
+"boing",
+0.5
+],
+[
+"b3+1",
+"sparkle",
+0.4
+],
+[
+"b8",
+"pop",
+0.5
+],
+[
+"c2+.5",
+"pop",
+0.4
+],
+[
+"c8+3",
+"knock",
+0.5
+],
+[
+"d2+3",
+"bell",
+0.7
+],
+[
+"d3+.2",
+"bell",
+0.6
+],
+[
+"d4",
+"boing",
+0.5
+],
+[
+"d8",
+"correct",
+0.6
+],
+[
+"d10+2",
+"bell",
+0.7
+],
+[
+"e1+.3",
+"whoosh",
+0.5
+],
+[
+"e6+.5",
+"knock",
+0.4
+],
+[
+"e9+.4",
+"pop",
+0.4
+],
+[
+"f3",
+"sparkle",
+0.4
+],
+[
+"f4",
+"wrong",
+0.4
+],
+[
+"g3+3",
+"ping",
+0.5
+],
+[
+"g4",
+"boing",
+0.5
+],
+[
+"h4+3",
+"drum",
+0.5
+],
+[
+"h5",
+"boing",
+0.4
+],
+[
+"i2",
+"pop",
+0.5
+],
+[
+"i3+2",
+"sparkle",
+0.5
+],
+[
+"i7",
+"correct",
+0.6
+],
+[
+"z4",
+"bell",
+0.5
+]
+],
+"ambient": [
+[
+"o1",
+"o8$",
+"wind"
+],
+[
+"b1",
+"b10$",
+"birds"
+],
+[
+"d1",
+"d11$",
+"wind"
+],
+[
+"g1",
+"g7$",
+"birds"
+],
+[
+"h1",
+"h8$",
+"wind"
+],
+[
+"z1",
+"z5$",
+"birds"
+]
+],
+"verticals": {
+"short": {
+"title": [
+"Everyone in Japan",
+"Had One Birthday"
+],
+"music": [
+[
+0,
+"mystery"
+],
+[
+"s3",
+"wonder"
+],
+[
+"s6",
+"grand"
+]
+],
+"sfx": [
+[
+"s2",
+"boing",
+0.5
+],
+[
+"s4+.5",
+"sparkle",
+0.5
+],
+[
+"s6",
+"correct",
+0.6
+]
+],
+"lines": [
+{
+"id": "s1",
+"who": "N",
+"say": "In old Japan, a baby born on New Year's Eve was two years old the next morning.",
+"cap": "In old Japan,|a baby born on|New Year's Eve|was 2 years old|the next morning.",
+"at": "o1",
+"rate": 1,
+"cam0": [
+80,
+6,
+12,
+-6.4,
+2.8,
+-1.2,
+58
+],
+"cam1": [
+72,
+6,
+10.5,
+-6.4,
+2.8,
+-1.2,
+58
+]
+},
+{
+"id": "s2",
+"who": "T",
+"say": "Wait, how?",
+"cap": "Wait, how?",
+"at": "o2",
+"rate": 1,
+"cam0": [
+110,
+6,
+6,
+3.4,
+1.8,
+1.6,
+52
+],
+"cam1": [
+116,
+6,
+5.4,
+3.4,
+1.8,
+1.6,
+52
+]
+},
+{
+"id": "s3",
+"who": "N",
+"say": "Under the old kazoe-doshi system, you were already one year old on the day you were born.",
+"cap": "Under the old|kazoe-doshi system,|you were 1 year old|the day you were born.",
+"at": "i2",
+"rate": 1,
+"cam0": [
+90,
+8,
+7,
+1802.6,
+1.4,
+-1,
+56
+],
+"cam1": [
+98,
+8,
+6.2,
+1802.6,
+1.4,
+-1,
+56
+]
+},
+{
+"id": "s4",
+"who": "N",
+"say": "And nobody got older on their birthday. The whole country got one year older together, on New Year's Day.",
+"cap": "Nobody got older|on their birthday.|The whole country|aged together|on New Year's Day.",
+"at": "i3",
+"rate": 1,
+"cam0": [
+90,
+8,
+16,
+1799.4,
+2.6,
+-1,
+62
+],
+"cam1": [
+95,
+10,
+14.5,
+1799.4,
+2.6,
+-1,
+62
+]
+},
+{
+"id": "s4b",
+"who": "T",
+"say": "Everyone? On the same day?",
+"cap": "Everyone?|On the same day?",
+"at": "i4",
+"rate": 1,
+"cam0": [
+140,
+6,
+6,
+1805.6,
+1.9,
+1.6,
+52
+],
+"cam1": [
+146,
+6,
+5.4,
+1805.6,
+1.9,
+1.6,
+52
+]
+},
+{
+"id": "s4c",
+"who": "N",
+"say": "Everyone. Your grandma, your dad, your baby sister. The whole family aged together at New Year.",
+"cap": "Your grandma,|your dad,|your baby sister.|All aged together.",
+"at": "i5",
+"rate": 1,
+"cam0": [
+88,
+8,
+14,
+1799.6,
+2.6,
+-1,
+62
+],
+"cam1": [
+82,
+8,
+13,
+1799.6,
+2.6,
+-1,
+62
+]
+},
+{
+"id": "s5",
+"who": "N",
+"say": "So a baby born on December thirty-first was one at birth, and two just one night later.",
+"cap": "So a baby born|on December 31|was 1 at birth,|and 2 just|one night later.",
+"at": "i6",
+"rate": 1,
+"cam0": [
+86,
+6,
+9,
+1802,
+2,
+-1,
+56
+],
+"cam1": [
+94,
+6,
+8.2,
+1802,
+2,
+-1,
+56
+]
+},
+{
+"id": "s6",
+"who": "T",
+"say": "So New Year was everybody's birthday!",
+"cap": "So New Year was|everybody's|birthday!",
+"at": "i7",
+"rate": 1,
+"cam0": [
+140,
+6,
+6,
+1805.6,
+1.9,
+1.6,
+52
+],
+"cam1": [
+146,
+6,
+5.4,
+1805.6,
+1.9,
+1.6,
+52
+]
+},
+{
+"id": "s6b",
+"who": "N",
+"say": "Even today, kazoe-doshi is still used at shrines and temples, for example to count unlucky years called yakudoshi.",
+"cap": "Even today,|kazoe-doshi is used|at shrines and temples,|for unlucky years.",
+"at": "i10",
+"rate": 1,
+"cam0": [
+86,
+8,
+16,
+1800,
+2.6,
+-1,
+62
+],
+"cam1": [
+92,
+8,
+15,
+1800,
+2.6,
+-1,
+62
+]
+},
+{
+"id": "s7",
+"who": "N",
+"say": "A law in nineteen fifty asked people to use their full age instead. The full story of Japanese New Year is on our channel.",
+"cap": "A 1950 law asked|people to use|their full age.|The full story|is on our channel.",
+"at": "i9",
+"rate": 1,
+"cam0": [
+90,
+8,
+16,
+1800,
+3.4,
+-2,
+62
+],
+"cam1": [
+97,
+10,
+14.5,
+1800,
+3.4,
+-2,
+62
+]
+}
+]
+}
+}
+}
