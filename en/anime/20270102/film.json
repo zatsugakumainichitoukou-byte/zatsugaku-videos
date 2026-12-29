@@ -1,0 +1,1189 @@
+{
+"lang": "en",
+"voices": {
+"N": "en_m",
+"T": "t2en"
+},
+"start": 0.6,
+"tail": 3.5,
+"tune": 2,
+"lines": [
+{
+"id": "o1",
+"who": "N",
+"say": "In Japan, one of the luckiest dreams you can have is a dream about an eggplant.",
+"after": 0.4
+},
+{
+"id": "o2",
+"who": "T",
+"say": "An eggplant? Like the vegetable?",
+"after": 0.4
+},
+{
+"id": "o3",
+"who": "N",
+"say": "Exactly like the vegetable. And it's not a joke. People have talked about this dream for hundreds of years."
+},
+{
+"id": "o4",
+"who": "N",
+"say": "So why would anyone in Japan hope to dream about an eggplant?",
+"after": 0.5
+},
+{
+"id": "o5",
+"who": "T",
+"say": "I usually dream about being late for school.",
+"after": 0.4
+},
+{
+"id": "o6",
+"who": "N",
+"say": "To find out, we'll spend one whole day with Taro. January second, the day Japan starts doing things for the first time.",
+"cap": "To find out, we'll spend one whole day with Taro. January 2, the day Japan starts doing things for the first time."
+},
+{
+"id": "o7",
+"who": "N",
+"say": "There are clues all day long. And the eggplant is waiting for us tonight, in the very last dream."
+},
+{
+"id": "o8",
+"who": "T",
+"say": "A day of firsts? Okay, let's go!",
+"after": 1.0
+},
+{
+"id": "a1",
+"who": "N",
+"say": "Here's our first clue. On New Year's Day, many families in Japan rest, eat special food, and visit shrines."
+},
+{
+"id": "a2",
+"who": "N",
+"say": "But January second has its own job. In old Japan, it was known as a day for starting things.",
+"cap": "But January 2 has its own job. In old Japan, it was known as a day for starting things."
+},
+{
+"id": "a3",
+"who": "N",
+"say": "It's called koto hajime, which means the beginning of things."
+},
+{
+"id": "a4",
+"who": "N",
+"say": "Starting a lesson on this day was said to help you get better at it all year.",
+"after": 0.4
+},
+{
+"id": "a5",
+"who": "T",
+"say": "So it's like a New Year's resolution, but you actually do it?",
+"after": 0.4
+},
+{
+"id": "a6",
+"who": "N",
+"say": "Pretty much. And one of the most famous firsts starts with water from a well.",
+"after": 1.0
+},
+{
+"id": "b1",
+"who": "N",
+"say": "Long ago, on the morning of New Year's Day, people drew the very first water of the year from the well."
+},
+{
+"id": "b2",
+"who": "N",
+"say": "This first water had a special name. Wakamizu, which means young water.",
+"after": 0.4
+},
+{
+"id": "b3",
+"who": "T",
+"say": "Young water? Is old water a thing?",
+"after": 0.4
+},
+{
+"id": "b4",
+"who": "N",
+"say": "Not really. But in the Edo period, people used this young water for something important."
+},
+{
+"id": "b5",
+"who": "N",
+"say": "They used it to grind their ink for the first writing of the year."
+},
+{
+"id": "b6",
+"who": "N",
+"say": "That first writing is called kakizome. And today, it is usually done on January second.",
+"cap": "That first writing is called kakizome. And today, it is usually done on January 2.",
+"after": 1.0
+},
+{
+"id": "c1",
+"who": "N",
+"say": "Inside, Taro gets ready. A brush, an ink stone, and a long sheet of white paper."
+},
+{
+"id": "c2",
+"who": "N",
+"say": "To make ink, you rub a solid ink stick on the stone with a little water, round and round.",
+"after": 0.4
+},
+{
+"id": "c3",
+"who": "T",
+"say": "This is harder than it looks!",
+"after": 0.4
+},
+{
+"id": "c4",
+"who": "N",
+"say": "People often write words full of good luck, like long life, spring, or forever young."
+},
+{
+"id": "c5",
+"who": "N",
+"say": "In old times, some people even sat facing a lucky direction while they wrote."
+},
+{
+"id": "c6",
+"who": "N",
+"say": "Even today, school children in Japan often get kakizome as winter vacation homework.",
+"after": 0.4
+},
+{
+"id": "c7",
+"who": "T",
+"say": "Homework? At New Year?",
+"after": 0.4
+},
+{
+"id": "c8",
+"who": "N",
+"say": "And every January, thousands of people gather at the Nippon Budokan in Tokyo to write together."
+},
+{
+"id": "c9",
+"who": "N",
+"say": "But this custom is much older than school. Its story starts at the emperor's court.",
+"after": 1.0
+},
+{
+"id": "d1",
+"who": "N",
+"say": "More than a thousand years ago, in the Heian period, papers with lucky words were presented to the emperor at New Year."
+},
+{
+"id": "d2",
+"who": "N",
+"say": "Later, in the Kamakura and Muromachi periods, it became kissho hajime, the first lucky writing."
+},
+{
+"id": "d3",
+"who": "N",
+"say": "In the Edo period, the custom spread to ordinary people."
+},
+{
+"id": "d4",
+"who": "N",
+"say": "And in the Meiji period, it became part of school education. That's where the homework comes from.",
+"after": 0.4
+},
+{
+"id": "d5",
+"who": "T",
+"say": "So I can blame the Meiji period for my homework!",
+"after": 0.4
+},
+{
+"id": "d6",
+"who": "N",
+"say": "You can. But here's the strange part. After all that careful writing, many people burn it.",
+"after": 0.4
+},
+{
+"id": "d7",
+"who": "T",
+"say": "Burn it? After all that work?",
+"after": 0.4
+},
+{
+"id": "d8",
+"who": "N",
+"say": "Yes. And the higher it flies, the better. Let's jump ahead to the middle of January.",
+"after": 1.0
+},
+{
+"id": "e1",
+"who": "N",
+"say": "In mid January, many towns hold a big fire festival called sagicho, also known as dondo yaki.",
+"cap": "In mid-January, many towns hold a big fire festival called sagicho, also known as dondo-yaki."
+},
+{
+"id": "e2",
+"who": "N",
+"say": "People bring their New Year decorations, like pine and straw ropes, and burn them together."
+},
+{
+"id": "e3",
+"who": "N",
+"say": "Their kakizome goes into the fire too."
+},
+{
+"id": "e4",
+"who": "N",
+"say": "There's a saying. The higher the burning paper rises, the better your handwriting will become.",
+"after": 0.4
+},
+{
+"id": "e5",
+"who": "T",
+"say": "Go higher! Higher! My handwriting needs it!",
+"after": 0.4
+},
+{
+"id": "e6",
+"who": "N",
+"say": "Some people also say a high fire means you will do well in your studies."
+},
+{
+"id": "e7",
+"who": "N",
+"say": "Now, back to January second. Because this day has another famous first, and it happens on the road.",
+"cap": "Now, back to January 2. Because this day has another famous first, and it happens on the road.",
+"after": 1.0
+},
+{
+"id": "f1",
+"who": "N",
+"say": "On January second and third, people all over Japan watch a long relay race called the Hakone Ekiden.",
+"cap": "On January 2 and 3, people all over Japan watch a long relay race called the Hakone Ekiden."
+},
+{
+"id": "f2",
+"who": "N",
+"say": "University runners carry a cloth sash from Tokyo to the mountains of Hakone, and back again."
+},
+{
+"id": "f3",
+"who": "N",
+"say": "The race has ten sections and covers more than two hundred kilometers in two days.",
+"cap": "The race has 10 sections and covers more than 200 kilometers in two days.",
+"after": 0.4
+},
+{
+"id": "f4",
+"who": "T",
+"say": "Two hundred kilometers? My legs hurt just hearing that.",
+"after": 0.4,
+"cap": "200 kilometers? My legs hurt just hearing that."
+},
+{
+"id": "f5",
+"who": "N",
+"say": "The first race was held in February, nineteen twenty, with just four schools.",
+"cap": "The first race was held in February 1920, with just four schools."
+},
+{
+"id": "f6",
+"who": "N",
+"say": "A runner named Kanakuri Shiso helped start it, after racing at the Stockholm Olympics in nineteen twelve.",
+"cap": "A runner named Kanakuri Shiso helped start it, after racing at the Stockholm Olympics in 1912."
+},
+{
+"id": "f7",
+"who": "N",
+"say": "The goal was to train runners who could compete with the world."
+},
+{
+"id": "f8",
+"who": "N",
+"say": "The race moved to January second and third in the nineteen fifties, and it has been a New Year tradition ever since.",
+"cap": "The race moved to January 2 and 3 in the 1950s, and it has been a New Year tradition ever since."
+},
+{
+"id": "f9",
+"who": "N",
+"say": "But the most important first of January second doesn't happen on the road. It happens tonight, while you sleep.",
+"cap": "But the most important first of January 2 doesn't happen on the road. It happens tonight, while you sleep.",
+"after": 1.0
+},
+{
+"id": "g1",
+"who": "N",
+"say": "It's evening, and Taro has a special picture. Let's go back to the Edo period to see where it came from."
+},
+{
+"id": "g2",
+"who": "N",
+"say": "At the end of the year, street sellers walked around town calling out, otakara, otakara. Treasure, treasure!",
+"cap": "At the end of the year, street sellers walked around town calling out, \"Otakara, otakara!\" Treasure, treasure!",
+"after": 0.4
+},
+{
+"id": "g3",
+"who": "T",
+"say": "Treasure? What were they selling?",
+"after": 0.4
+},
+{
+"id": "g4",
+"who": "N",
+"say": "Printed pictures of a treasure ship, called takarabune. They were cheap, and you used each one only once."
+},
+{
+"id": "g5",
+"who": "N",
+"say": "Prints like these became very popular in the Edo period.",
+"after": 1.0
+},
+{
+"id": "h1",
+"who": "N",
+"say": "Let's take a closer look. The ship is loaded with bales of rice and piles of treasure."
+},
+{
+"id": "h2",
+"who": "N",
+"say": "Later pictures added seven lucky gods, the Shichifukujin, riding on board."
+},
+{
+"id": "h3",
+"who": "N",
+"say": "Their names include Ebisu, Daikokuten, and Benzaiten."
+},
+{
+"id": "h4",
+"who": "N",
+"say": "Cranes fly above the ship, and turtles swim around it. Both are old symbols of long life.",
+"after": 0.4
+},
+{
+"id": "h5",
+"who": "T",
+"say": "It's a party boat full of gods!",
+"after": 0.4
+},
+{
+"id": "h6",
+"who": "N",
+"say": "And here's how you use it. On the night of January second, you put the picture under your pillow.",
+"cap": "And here's how you use it. On the night of January 2, you put the picture under your pillow."
+},
+{
+"id": "h7",
+"who": "N",
+"say": "People believed it could bring a lucky first dream of the year."
+},
+{
+"id": "h8",
+"who": "N",
+"say": "But the picture often has a short poem on it. And that poem hides a secret.",
+"after": 1.0
+},
+{
+"id": "i1",
+"who": "N",
+"say": "Here is the poem, written in Japanese letters called hiragana."
+},
+{
+"id": "i2",
+"who": "N",
+"say": "Nagaki yo no, too no nefuri no, mina mezame, nami nori fune no, oto no yoki kana.",
+"cap": "Nagaki yo no / too no nefuri no / mina mezame / naminori fune no / oto no yoki kana"
+},
+{
+"id": "i3",
+"who": "N",
+"say": "Roughly, it means: on a long night, everyone wakes from a deep sleep, and the sound of the sailing ship is lovely."
+},
+{
+"id": "i4",
+"who": "N",
+"say": "Now watch what happens when we read it backwards.",
+"after": 0.5
+},
+{
+"id": "i5",
+"who": "T",
+"say": "Wait. It's exactly the same!",
+"after": 0.4
+},
+{
+"id": "i6",
+"who": "N",
+"say": "Right. It's a palindrome. It reads the same from the front and from the back."
+},
+{
+"id": "i7",
+"who": "N",
+"say": "People said that if you read it three times before going to sleep, you would have a good dream.",
+"after": 0.4
+},
+{
+"id": "i8",
+"who": "T",
+"say": "It's like a magic spell for dreams!",
+"after": 1.0
+},
+{
+"id": "j1",
+"who": "N",
+"say": "So which night is the first dream? You might think it's the night of New Year's Eve."
+},
+{
+"id": "j2",
+"who": "N",
+"say": "But many people stayed up all night on New Year's Eve. So the first dream moved to the night of January first.",
+"cap": "But many people stayed up all night on New Year's Eve. So the first dream moved to the night of January 1."
+},
+{
+"id": "j3",
+"who": "N",
+"say": "Then, because January second was the day for starting things, many people moved it to the night of the second.",
+"cap": "Then, because January 2 was the day for starting things, many people moved it to the night of the 2nd."
+},
+{
+"id": "j4",
+"who": "N",
+"say": "Today, many people think of the night of January second as the night of hatsuyume, the first dream.",
+"cap": "Today, many people think of the night of January 2 as the night of hatsuyume, the first dream.",
+"after": 0.4
+},
+{
+"id": "j5",
+"who": "T",
+"say": "So I have to wait one more night?",
+"after": 0.4
+},
+{
+"id": "j6",
+"who": "N",
+"say": "And if you have a bad dream? Don't worry. People said you could float the picture away down a river."
+},
+{
+"id": "j7",
+"who": "N",
+"say": "Long ago, people even read their luck for the whole year from what they saw in this first dream."
+},
+{
+"id": "j8",
+"who": "N",
+"say": "So what is the luckiest first dream of all? Taro is falling asleep. Let's find out.",
+"after": 1.2
+},
+{
+"id": "k1",
+"who": "N",
+"say": "The answer is a famous saying. Ichi Fuji, ni taka, san nasubi."
+},
+{
+"id": "k2",
+"who": "N",
+"say": "Number one, Mount Fuji. Number two, a hawk. Number three, an eggplant.",
+"after": 0.4
+},
+{
+"id": "k3",
+"who": "T",
+"say": "There it is! The eggplant!",
+"after": 0.4
+},
+{
+"id": "k4",
+"who": "N",
+"say": "But why these three? There are several ideas, and nobody knows for sure."
+},
+{
+"id": "k5",
+"who": "N",
+"say": "One idea is that they were famous things of Suruga, the old province below Mount Fuji."
+},
+{
+"id": "k6",
+"who": "N",
+"say": "Another story is about the shogun Tokugawa Ieyasu, who retired to Suruga after handing power to his son."
+},
+{
+"id": "k7",
+"who": "N",
+"say": "He is said to have been surprised by how expensive the eggplants were there."
+},
+{
+"id": "k8",
+"who": "N",
+"say": "Supposedly he said: the highest is Mount Fuji, next is Mount Ashitaka, and then the price of the first eggplants."
+},
+{
+"id": "k9",
+"who": "N",
+"say": "Over time, Ashitaka, the mountain, may have turned into taka, the hawk.",
+"after": 0.4
+},
+{
+"id": "k10",
+"who": "T",
+"say": "So the hawk was a mountain all along?",
+"after": 0.4
+},
+{
+"id": "k11",
+"who": "N",
+"say": "Maybe! Ieyasu also loved hunting with hawks. And there's a word game, too."
+},
+{
+"id": "k12",
+"who": "N",
+"say": "Fuji is tall and great. A hawk grabs what it wants. And nasu sounds like a word that means to achieve."
+},
+{
+"id": "k13",
+"who": "N",
+"say": "So the dream says: aim high, grab your chance, and make it happen."
+},
+{
+"id": "k14",
+"who": "N",
+"say": "And the list didn't stop at three. Number four was a folding fan, and number five was tobacco.",
+"after": 0.4
+},
+{
+"id": "k15",
+"who": "T",
+"say": "Tobacco? I'll stick with the eggplant.",
+"after": 1.0
+},
+{
+"id": "z1",
+"who": "N",
+"say": "So that's why someone in Japan might hope to dream about an eggplant."
+},
+{
+"id": "z2",
+"who": "N",
+"say": "January second is a day of firsts. The first writing, the first race, and the first dream of the year.",
+"cap": "January 2 is a day of firsts. The first writing, the first race, and the first dream of the year."
+},
+{
+"id": "z3",
+"who": "N",
+"say": "Each one is a small wish that the new year will go well, right from the very beginning.",
+"after": 0.4
+},
+{
+"id": "z4",
+"who": "T",
+"say": "Tonight, I'm putting a treasure ship under my pillow!",
+"after": 0.4
+},
+{
+"id": "z5",
+"who": "N",
+"say": "What would you like to see in your first dream? Sweet dreams, and happy New Year."
+}
+],
+"music": [
+[
+0,
+"mystery"
+],
+[
+"o4",
+"hush"
+],
+[
+"o6",
+"playful"
+],
+[
+"a1",
+"gentle"
+],
+[
+"a5",
+"playful"
+],
+[
+"b1",
+"wa"
+],
+[
+"b3",
+"playful"
+],
+[
+"c1",
+"gentle"
+],
+[
+"c7",
+"playful"
+],
+[
+"d1",
+"wonder"
+],
+[
+"d6",
+"mystery"
+],
+[
+"e1",
+"festive"
+],
+[
+"e5",
+"drive"
+],
+[
+"f1",
+"drive"
+],
+[
+"f5",
+"grand"
+],
+[
+"f9",
+"hush"
+],
+[
+"g1",
+"wa"
+],
+[
+"h1",
+"wonder"
+],
+[
+"h5",
+"festive"
+],
+[
+"h8",
+"mystery"
+],
+[
+"i4",
+"hush"
+],
+[
+"i5",
+"wonder"
+],
+[
+"j1",
+"gentle"
+],
+[
+"j8",
+"hush"
+],
+[
+"k1",
+"grand"
+],
+[
+"k3",
+"playful"
+],
+[
+"k4",
+"mystery"
+],
+[
+"k11",
+"bright"
+],
+[
+"k15",
+"playful"
+],
+[
+"z1",
+"gentle"
+],
+[
+"z2",
+"finale"
+]
+],
+"sfx": [
+[
+"o2",
+"boing",
+0.6
+],
+[
+"o4+.3",
+"whoosh",
+0.5
+],
+[
+"a5",
+"pop",
+0.5
+],
+[
+"b1+3",
+"splash",
+0.5
+],
+[
+"b3",
+"boing",
+0.5
+],
+[
+"c2+1",
+"tick",
+0.3
+],
+[
+"c3",
+"boing",
+0.4
+],
+[
+"c7",
+"wrong",
+0.4
+],
+[
+"d5",
+"pop",
+0.5
+],
+[
+"d7",
+"boing",
+0.5
+],
+[
+"e1+1",
+"whoosh",
+0.5
+],
+[
+"e5",
+"pop",
+0.5
+],
+[
+"f1+1",
+"drum",
+0.5
+],
+[
+"f4",
+"boing",
+0.5
+],
+[
+"g2+1",
+"bell",
+0.4
+],
+[
+"g3",
+"pop",
+0.4
+],
+[
+"h2+1",
+"sparkle",
+0.5
+],
+[
+"h5",
+"pop",
+0.5
+],
+[
+"i5",
+"correct",
+0.6
+],
+[
+"i6+.5",
+"sparkle",
+0.4
+],
+[
+"j6+2",
+"splash",
+0.4
+],
+[
+"k1+.5",
+"sparkle",
+0.6
+],
+[
+"k3",
+"pop",
+0.5
+],
+[
+"k10",
+"boing",
+0.5
+],
+[
+"k15",
+"boing",
+0.4
+],
+[
+"z4",
+"bell",
+0.5
+]
+],
+"ambient": [
+[
+"o1",
+"o8$",
+"room"
+],
+[
+"b1",
+"b6$",
+"birds"
+],
+[
+"e1",
+"e7$",
+"wind"
+],
+[
+"f1",
+"f9$",
+"wind"
+],
+[
+"j6",
+"j8$",
+"waves"
+],
+[
+"z1",
+"z5$",
+"birds"
+]
+],
+"verticals": {
+"short": {
+"title": [
+"Japan's Luckiest Dream",
+"Has an Eggplant"
+],
+"music": [
+[
+0,
+"mystery"
+],
+[
+"s3",
+"grand"
+],
+[
+"s6",
+"playful"
+],
+[
+"s9",
+"bright"
+]
+],
+"sfx": [
+[
+"s2",
+"boing",
+0.5
+],
+[
+"s3+.5",
+"sparkle",
+0.5
+],
+[
+"s5",
+"pop",
+0.5
+],
+[
+"s9",
+"correct",
+0.6
+]
+],
+"lines": [
+{
+"id": "s1",
+"who": "N",
+"say": "In Japan, one of the luckiest dreams of the year is a dream about an eggplant.",
+"cap": "In Japan,|one of the luckiest|dreams of the year|is about|an eggplant.",
+"at": "o1",
+"rate": 1,
+"cam0": [
+80,
+6,
+10,
+-0.5,
+3,
+-0.5,
+58
+],
+"cam1": [
+74,
+6,
+9,
+-0.6,
+3.1,
+-0.6,
+58
+]
+},
+{
+"id": "s2",
+"who": "T",
+"say": "An eggplant? Why?",
+"cap": "An eggplant?|Why?",
+"at": "o2",
+"rate": 1,
+"cam0": [
+117,
+6,
+5.5,
+3,
+2.0,
+1.8,
+52
+],
+"cam1": [
+123,
+6,
+5,
+3,
+2.0,
+1.8,
+52
+]
+},
+{
+"id": "s3",
+"who": "N",
+"say": "There's an old saying about the first dream of the year. Ichi Fuji, ni taka, san nasubi.",
+"cap": "An old saying|about the first dream:|Ichi Fuji,|ni taka,|san nasubi.",
+"at": "k1",
+"rate": 1,
+"cam0": [
+90,
+8,
+20,
+2198,
+4,
+-6,
+62
+],
+"cam1": [
+95,
+8,
+18,
+2198,
+4,
+-6,
+62
+]
+},
+{
+"id": "s4",
+"who": "N",
+"say": "Number one, Mount Fuji. Number two, a hawk. Number three, an eggplant.",
+"cap": "#1 Mount Fuji.|#2 A hawk.|#3 An eggplant.",
+"at": "k2",
+"rate": 1,
+"cam0": [
+92,
+10,
+16,
+2198,
+4,
+-4,
+62
+],
+"cam1": [
+88,
+8,
+14,
+2197.5,
+3,
+-2,
+62
+]
+},
+{
+"id": "s5",
+"who": "T",
+"say": "There it is! The eggplant!",
+"cap": "There it is!|The eggplant!",
+"at": "k3",
+"rate": 1,
+"cam0": [
+117,
+6,
+5.5,
+2204.2,
+2.05,
+1.8,
+52
+],
+"cam1": [
+123,
+6,
+5,
+2204.2,
+2.05,
+1.8,
+52
+]
+},
+{
+"id": "s6",
+"who": "N",
+"say": "One story says the shogun Tokugawa Ieyasu was surprised by how expensive eggplants were in Suruga, near Mount Fuji.",
+"cap": "One story:|the shogun|Tokugawa Ieyasu|was surprised|by pricey eggplants|in Suruga.",
+"at": "k7",
+"rate": 1,
+"cam0": [
+100,
+6,
+8,
+2196.8,
+3,
+-1.5,
+56
+],
+"cam1": [
+92,
+6,
+7,
+2196.8,
+3,
+-1.5,
+56
+]
+},
+{
+"id": "s7",
+"who": "N",
+"say": "He said the highest things were Mount Fuji, Mount Ashitaka, and the price of the first eggplants.",
+"cap": "The highest things:|Mount Fuji,|Mount Ashitaka,|and the price of|the first eggplants.",
+"at": "k8",
+"rate": 1,
+"cam0": [
+88,
+8,
+24,
+2198,
+6,
+-10,
+62
+],
+"cam1": [
+92,
+10,
+20,
+2198,
+6,
+-10,
+62
+]
+},
+{
+"id": "s8",
+"who": "N",
+"say": "Ashitaka may have turned into taka, the hawk. And nasu sounds like a word that means to achieve.",
+"cap": "Ashitaka|may have become|taka, the hawk.|And nasu sounds like|\"to achieve.\"",
+"at": "k9",
+"rate": 1,
+"cam0": [
+92,
+10,
+14,
+2199,
+5.6,
+-4,
+62
+],
+"cam1": [
+98,
+10,
+12.5,
+2199,
+5.6,
+-4,
+62
+]
+},
+{
+"id": "s9",
+"who": "T",
+"say": "So the hawk was a mountain all along?",
+"cap": "So the hawk|was a mountain|all along?",
+"at": "k10",
+"rate": 1,
+"cam0": [
+117,
+6,
+5.5,
+2204.2,
+2.05,
+1.8,
+52
+],
+"cam1": [
+111,
+6,
+5,
+2204.2,
+2.05,
+1.8,
+52
+]
+},
+{
+"id": "s10",
+"who": "N",
+"say": "For this dream, people put a treasure ship picture under their pillow on the night of January second. The full story is on our channel.",
+"cap": "For this dream,|put a treasure ship|under your pillow|on January 2.|Full story|on our channel.",
+"at": "h6",
+"rate": 1,
+"cam0": [
+100,
+10,
+14,
+1600,
+2.6,
+0,
+60
+],
+"cam1": [
+92,
+10,
+12,
+1600,
+2.6,
+0,
+60
+]
+}
+]
+}
+}
+}
