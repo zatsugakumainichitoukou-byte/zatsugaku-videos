@@ -1,0 +1,1235 @@
+{
+ "lang": "en",
+ "voices": {
+  "N": "en_m",
+  "T": "t2en"
+ },
+ "start": 0.6,
+ "tail": 3.5,
+ "tune": 4,
+ "lines": [
+  {
+   "id": "o1",
+   "who": "N",
+   "say": "In Japan, on one January morning, millions of people go back to work on the very same day."
+  },
+  {
+   "id": "o2",
+   "who": "T",
+   "say": "Wait, everybody? On the same day?",
+   "after": 0.4
+  },
+  {
+   "id": "o3",
+   "who": "N",
+   "say": "Almost everybody. Government offices, and a huge number of companies. The New Year break ends, and the trains fill up again."
+  },
+  {
+   "id": "o4",
+   "who": "N",
+   "say": "So why does almost all of Japan go back to work on the same day, January fourth?",
+   "cap": "So why does almost all of Japan go back to work on the same day, January 4?",
+   "after": 0.5
+  },
+  {
+   "id": "o5",
+   "who": "T",
+   "say": "Because the holiday is over? Easy!",
+   "after": 0.4
+  },
+  {
+   "id": "o6",
+   "who": "N",
+   "say": "Not so easy. Who decided that it ends on the fourth? To find out, we'll spend Japan's first working week with Taro.",
+   "cap": "Not so easy. Who decided that it ends on the 4th? To find out, we'll spend Japan's first working week with Taro."
+  },
+  {
+   "id": "o7",
+   "who": "N",
+   "say": "We'll visit a famous shrine, meet firefighters on a bamboo ladder, and eat a bowl of seven green herbs."
+  },
+  {
+   "id": "o8",
+   "who": "T",
+   "say": "Firefighters on a ladder? Okay, I'm coming!",
+   "after": 1.0
+  },
+  {
+   "id": "a1",
+   "who": "N",
+   "say": "First clue. Look at this calendar. For Japan's government offices, December twenty-ninth to January third are days off.",
+   "cap": "First clue. Look at this calendar. For Japan's government offices, December 29 to January 3 are days off."
+  },
+  {
+   "id": "a2",
+   "who": "N",
+   "say": "That's six days in a row, and it's written in a law from nineteen eighty-eight.",
+   "cap": "That's six days in a row, and it's written in a law from 1988."
+  },
+  {
+   "id": "a3",
+   "who": "N",
+   "say": "It's called the Act on Holidays of Administrative Organs. It says that on those days, offices, as a rule, do no work."
+  },
+  {
+   "id": "a4",
+   "who": "T",
+   "say": "There's a law for a holiday? Cool!",
+   "after": 0.4
+  },
+  {
+   "id": "a5",
+   "who": "N",
+   "say": "The last working day of the year is called goyo-osame, and the first working day is called goyo-hajime."
+  },
+  {
+   "id": "a6",
+   "who": "N",
+   "say": "You'll mostly hear goyo-hajime at government offices. Everyone else just says shigoto-hajime, the start of work."
+  },
+  {
+   "id": "a7",
+   "who": "N",
+   "say": "In twenty twenty-seven, January fourth falls on a Monday. So this year, the whole country restarts on Monday morning.",
+   "cap": "In 2027, January 4 falls on a Monday. So this year, the whole country restarts on Monday morning."
+  },
+  {
+   "id": "a8",
+   "who": "N",
+   "say": "And when January fourth falls on a weekend, the start simply moves to the Monday after.",
+   "cap": "And when January 4 falls on a weekend, the start simply moves to the Monday after.",
+   "after": 1.0
+  },
+  {
+   "id": "b1",
+   "who": "N",
+   "say": "Second clue. Here's an office on January fourth. The New Year decorations are still up by the door.",
+   "cap": "Second clue. Here's an office on January 4. The New Year decorations are still up by the door."
+  },
+  {
+   "id": "b2",
+   "who": "N",
+   "say": "In many companies, the first day starts with a ceremony called shigoto-hajime-shiki."
+  },
+  {
+   "id": "b3",
+   "who": "N",
+   "say": "The company president gives a speech, and shares the goals for the new year."
+  },
+  {
+   "id": "b4",
+   "who": "T",
+   "say": "A speech before work? On the very first day?",
+   "after": 0.4
+  },
+  {
+   "id": "b5",
+   "who": "N",
+   "say": "Yes. But these days, more and more companies and towns are dropping the ceremony, as part of changing how people work."
+  },
+  {
+   "id": "b6",
+   "who": "N",
+   "say": "Now here's the strange part. There is no law that tells private companies to close at New Year."
+  },
+  {
+   "id": "b7",
+   "who": "N",
+   "say": "Each company writes its own holidays into its own work rules."
+  },
+  {
+   "id": "b8",
+   "who": "N",
+   "say": "And most of them simply line up with the government offices. It's an old custom."
+  },
+  {
+   "id": "b9",
+   "who": "T",
+   "say": "So they all just copy the government?",
+   "after": 0.4
+  },
+  {
+   "id": "b10",
+   "who": "N",
+   "say": "Pretty much. But that only moves our question. Who gave the government those six days? Keep that in mind. We'll come back to it.",
+   "after": 1.0
+  },
+  {
+   "id": "c1",
+   "who": "N",
+   "say": "Third clue. In the first days of the year, people in Tokyo pray for the year ahead at shrines. One famous shrine is Kanda Myojin."
+  },
+  {
+   "id": "c2",
+   "who": "N",
+   "say": "Kanda Myojin says it was first built in the year seven thirty, near today's Otemachi, and moved here in the Edo period.",
+   "cap": "Kanda Myojin says it was first built in the year 730, near today's Otemachi, and moved here in the Edo period."
+  },
+  {
+   "id": "c3",
+   "who": "N",
+   "say": "It is the guardian shrine of one hundred and eight neighborhoods, like Kanda, Nihonbashi, Akihabara, Otemachi and Marunouchi.",
+   "cap": "It is the guardian shrine of 108 neighborhoods, like Kanda, Nihonbashi, Akihabara, Otemachi and Marunouchi."
+  },
+  {
+   "id": "c4",
+   "who": "T",
+   "say": "Wait, Akihabara? The electronics town?",
+   "after": 0.4
+  },
+  {
+   "id": "c5",
+   "who": "N",
+   "say": "Yes! Today those neighborhoods are full of offices and shops. So people come here to pray for good business."
+  },
+  {
+   "id": "c6",
+   "who": "N",
+   "say": "Three gods are honored here. Daikokuten, a god of good harvests and good matches. Ebisu, a god of fishing and business. And Taira no Masakado."
+  },
+  {
+   "id": "c7",
+   "who": "N",
+   "say": "It is even said that Tokugawa Ieyasu, the first Tokugawa shogun, prayed here."
+  },
+  {
+   "id": "c8",
+   "who": "N",
+   "say": "But Japan's first working week has a much louder ceremony. And it all began with a terrible fire.",
+   "after": 1.0
+  },
+  {
+   "id": "d1",
+   "who": "N",
+   "say": "Fourth clue. Go back to Edo, today's Tokyo, in the year sixteen fifty-seven. A huge fire spreads across the city.",
+   "cap": "Fourth clue. Go back to Edo, today's Tokyo, in the year 1657. A huge fire spreads across the city."
+  },
+  {
+   "id": "d2",
+   "who": "N",
+   "say": "It's remembered as the Great Fire of Meireki. Edo was a city of wooden houses, packed close together."
+  },
+  {
+   "id": "d3",
+   "who": "T",
+   "say": "Wooden houses, and fire... That sounds scary.",
+   "after": 0.4
+  },
+  {
+   "id": "d4",
+   "who": "N",
+   "say": "After the fire, the shogun's government set up its own firefighting units, called jobikeshi."
+  },
+  {
+   "id": "d5",
+   "who": "N",
+   "say": "And two years later, on January fourth, sixteen fifty-nine, they did something new.",
+   "cap": "And two years later, on January 4, 1659, they did something new.",
+   "after": 1.0
+  },
+  {
+   "id": "e1",
+   "who": "N",
+   "say": "A senior official of the shogun, Inaba Masanori, led all four firefighting units to the front of Ueno Toshogu Shrine."
+  },
+  {
+   "id": "e2",
+   "who": "N",
+   "say": "There, they showed their strength and spirit to the people of Edo. It was called dezome, the first turnout of the year."
+  },
+  {
+   "id": "e3",
+   "who": "T",
+   "say": "A firefighter show on January fourth? That's just like going back to work!",
+   "cap": "A firefighter show on January 4? That's just like going back to work!",
+   "after": 0.4
+  },
+  {
+   "id": "e4",
+   "who": "N",
+   "say": "Exactly. A new year, a fresh start, and a promise to protect the city."
+  },
+  {
+   "id": "e5",
+   "who": "N",
+   "say": "Later, the town firefighters copied the idea. They held their own first turnout on January fourth, with work songs and ladder climbing.",
+   "cap": "Later, the town firefighters copied the idea. They held their own first turnout on January 4, with work songs and ladder climbing.",
+   "after": 1.0
+  },
+  {
+   "id": "f1",
+   "who": "N",
+   "say": "Fifth clue. Who were these town firefighters? In seventeen eighteen, a city magistrate named Ooka Tadasuke created the machi-bikeshi.",
+   "cap": "Fifth clue. Who were these town firefighters? In 1718, a city magistrate named Ōoka Tadasuke created the machi-bikeshi."
+  },
+  {
+   "id": "f2",
+   "who": "N",
+   "say": "They were firefighters for ordinary townspeople, and each group looked after its own part of the city."
+  },
+  {
+   "id": "f3",
+   "who": "N",
+   "say": "In seventeen thirty, they were organized into forty-eight groups, each named with one sound of the old iroha syllables.",
+   "cap": "In 1730, they were organized into 48 groups, each named with one sound of the old iroha syllables."
+  },
+  {
+   "id": "f4",
+   "who": "N",
+   "say": "I group, ro group, ha group, and so on. But four sounds were left out."
+  },
+  {
+   "id": "f5",
+   "who": "T",
+   "say": "Left out? Why?",
+   "after": 0.4
+  },
+  {
+   "id": "f6",
+   "who": "N",
+   "say": "He sounded like the word for a fart. Hi sounded like fire. Ra was a slang word. And n just sounded bad."
+  },
+  {
+   "id": "f7",
+   "who": "T",
+   "say": "Ha! No firefighter wants to be in the fart group!",
+   "after": 0.4
+  },
+  {
+   "id": "f8",
+   "who": "N",
+   "say": "So those four were replaced with other words: hyaku, sen, man and hon."
+  },
+  {
+   "id": "f9",
+   "who": "N",
+   "say": "Across the Sumida River, in Honjo and Fukagawa, there were sixteen more groups. Sixty-four groups in all.",
+   "cap": "Across the Sumida River, in Honjo and Fukagawa, there were 16 more groups. 64 groups in all.",
+   "after": 1.0
+  },
+  {
+   "id": "g1",
+   "who": "N",
+   "say": "Sixth clue. Jump to today. Tokyo's fire department still holds a big New Year event, the Tokyo Dezomeshiki."
+  },
+  {
+   "id": "g2",
+   "who": "N",
+   "say": "It's held every year on January sixth. In twenty twenty-seven, that's a Wednesday, by Tokyo Bay in Ariake.",
+   "cap": "It's held every year on January 6. In 2027, that's a Wednesday, by Tokyo Bay in Ariake."
+  },
+  {
+   "id": "g3",
+   "who": "N",
+   "say": "There's a parade of fire engines, rescue shows, and a big water show, with many hoses spraying at once."
+  },
+  {
+   "id": "g4",
+   "who": "N",
+   "say": "But the star of the show is very old. Members of the Edo Firefighting Memorial Society march in, singing kiyari, old work songs."
+  },
+  {
+   "id": "g5",
+   "who": "N",
+   "say": "There are said to be one hundred and ten to one hundred and twenty kiyari songs. In nineteen fifty-six, Tokyo named them an intangible cultural property.",
+   "cap": "There are said to be 110 to 120 kiyari songs. In 1956, Tokyo named them an intangible cultural property."
+  },
+  {
+   "id": "g6",
+   "who": "N",
+   "say": "Then comes hashigo-nori. A ladder of green bamboo, about six meters tall, with fourteen rungs.",
+   "cap": "Then comes hashigo-nori. A ladder of green bamboo, about 6 meters tall, with 14 rungs."
+  },
+  {
+   "id": "g7",
+   "who": "N",
+   "say": "Nobody holds it with their hands. It stands up, held by twelve long fire hooks, called tobiguchi.",
+   "cap": "Nobody holds it with their hands. It stands up, held by 12 long fire hooks, called tobiguchi."
+  },
+  {
+   "id": "g8",
+   "who": "T",
+   "say": "And someone climbs that? All the way to the top?",
+   "after": 0.4
+  },
+  {
+   "id": "g9",
+   "who": "N",
+   "say": "Yes. At the top, they do tricks, like lying flat on their back, or a pose called shachi, named after a fish from old legends."
+  },
+  {
+   "id": "g10",
+   "who": "N",
+   "say": "The climbers are the tool carriers of each group, the people who also carry the matoi, the group's tall standard.",
+   "after": 1.0
+  },
+  {
+   "id": "h1",
+   "who": "N",
+   "say": "Seventh clue. The night of January sixth. In some homes, a little kitchen ritual begins.",
+   "cap": "Seventh clue. The night of January 6. In some homes, a little kitchen ritual begins."
+  },
+  {
+   "id": "h2",
+   "who": "N",
+   "say": "People chop seven spring herbs on a cutting board. And while they chop, they sing."
+  },
+  {
+   "id": "h3",
+   "who": "N",
+   "say": "One version goes like this. Nanakusa nazuna, todo no tori ga, nihon no tochi ni, wataranu saki ni.",
+   "cap": "One version goes: “Nanakusa nazuna, tōdo no tori ga, nihon no tochi ni, wataranu saki ni.”"
+  },
+  {
+   "id": "h4",
+   "who": "T",
+   "say": "Um... what does that mean?",
+   "after": 0.4
+  },
+  {
+   "id": "h5",
+   "who": "N",
+   "say": "Roughly: chop the seven herbs, before the birds from the continent fly over to Japan. Those birds stood for things that harm crops and spread sickness."
+  },
+  {
+   "id": "h6",
+   "who": "N",
+   "say": "The sound of the knife is part of the song, too. One version ends with: sutoton, ton, ton."
+  },
+  {
+   "id": "h7",
+   "who": "T",
+   "say": "Sutoton, ton, ton! That's fun to say.",
+   "after": 0.4
+  },
+  {
+   "id": "h8",
+   "who": "N",
+   "say": "Some people even avoided the word kizamu, to chop, as an unlucky word, and said tataku, to hit, instead.",
+   "after": 1.0
+  },
+  {
+   "id": "k1",
+   "who": "N",
+   "say": "Eighth clue. January seventh. Breakfast is nanakusa-gayu, a soft rice porridge with seven herbs.",
+   "cap": "Eighth clue. January 7. Breakfast is nanakusa-gayu, a soft rice porridge with seven herbs."
+  },
+  {
+   "id": "k2",
+   "who": "N",
+   "say": "January seventh is called jinjitsu, the day of people. It's the first of the five seasonal festival days of the year.",
+   "cap": "January 7 is called jinjitsu, the day of people. It's the first of the five seasonal festival days of the year."
+  },
+  {
+   "id": "k3",
+   "who": "N",
+   "say": "In ancient China, the first days of the year belonged to animals, starting with the chicken. And the seventh day was the day of people."
+  },
+  {
+   "id": "k4",
+   "who": "N",
+   "say": "An old Chinese book says that on that day, people made a soup with seven kinds of greens."
+  },
+  {
+   "id": "k5",
+   "who": "N",
+   "say": "Here are Japan's seven: seri, nazuna, gogyo, hakobera, hotokenoza, suzuna, and suzushiro."
+  },
+  {
+   "id": "k6",
+   "who": "T",
+   "say": "Wait, I know the last two! Turnip and daikon radish!",
+   "after": 0.4
+  },
+  {
+   "id": "k7",
+   "who": "N",
+   "say": "Right! In the Edo period, the shogun ate this porridge on January seventh, and the custom spread to ordinary people.",
+   "cap": "Right! In the Edo period, the shogun ate this porridge on January 7, and the custom spread to ordinary people."
+  },
+  {
+   "id": "k8",
+   "who": "N",
+   "say": "But not everywhere. A survey from eighteen fourteen says many areas didn't make it. In snowy places, you couldn't find all seven herbs.",
+   "cap": "But not everywhere. A survey from 1814 says many areas didn't make it. In snowy places, you couldn't find all seven herbs."
+  },
+  {
+   "id": "k9",
+   "who": "N",
+   "say": "So people used what they had. In Fukuoka, some make a nanakusa soup with seven greens from the kitchen.",
+   "after": 1.0
+  },
+  {
+   "id": "m1",
+   "who": "N",
+   "say": "Now, back to our big question. Why does almost all of Japan go back to work on the same day?"
+  },
+  {
+   "id": "m2",
+   "who": "N",
+   "say": "Remember the six days off for government offices? Their story begins in January, eighteen seventy-three.",
+   "cap": "Remember the six days off for government offices? Their story begins in January 1873."
+  },
+  {
+   "id": "m3",
+   "who": "N",
+   "say": "Japan had just switched to the new calendar. That same month, the government set its holidays by decree."
+  },
+  {
+   "id": "m4",
+   "who": "N",
+   "say": "January first to third, and December twenty-ninth to thirty-first. Six days.",
+   "cap": "January 1 to 3, and December 29 to 31. Six days.",
+   "after": 0.6
+  },
+  {
+   "id": "m5",
+   "who": "T",
+   "say": "The same six days as today!",
+   "after": 0.4
+  },
+  {
+   "id": "m6",
+   "who": "N",
+   "say": "Yes. That old decree ended in nineteen forty-seven. But the very same six days are written in the nineteen eighty-eight law we saw at the start.",
+   "cap": "Yes. That old decree ended in 1947. But the very same six days are written in the 1988 law we saw at the start."
+  },
+  {
+   "id": "m7",
+   "who": "N",
+   "say": "And remember, no law makes companies do this. They just line up with the government offices, year after year."
+  },
+  {
+   "id": "m8",
+   "who": "N",
+   "say": "So here's the answer. The New Year break was set by the Meiji government in eighteen seventy-three, and the whole country has followed it for more than one hundred and fifty years.",
+   "cap": "So here's the answer. The New Year break was set by the Meiji government in 1873, and the whole country has followed it for more than 150 years."
+  },
+  {
+   "id": "m9",
+   "who": "T",
+   "say": "So January fourth is a habit that's over one hundred fifty years old!",
+   "cap": "So January 4 is a habit that's over 150 years old!",
+   "after": 0.4
+  },
+  {
+   "id": "m10",
+   "who": "N",
+   "say": "A very Japanese habit. Everyone starts together: at the shrine, at the fire station, and in the kitchen.",
+   "after": 1.0
+  },
+  {
+   "id": "z1",
+   "who": "N",
+   "say": "So on Monday, January fourth, the trains will be full again, and the offices will open their doors.",
+   "cap": "So on Monday, January 4, the trains will be full again, and the offices will open their doors."
+  },
+  {
+   "id": "z2",
+   "who": "N",
+   "say": "Two days later, the firefighters will climb the ladder. And on the seventh, the porridge will be ready.",
+   "cap": "Two days later, the firefighters will climb the ladder. And on the 7th, the porridge will be ready."
+  },
+  {
+   "id": "z3",
+   "who": "T",
+   "say": "Then I'll start my year with a bowl of herbs. Happy New Year, and good luck at work!",
+   "after": 0.6
+  },
+  {
+   "id": "z4",
+   "who": "N",
+   "say": "Thanks for watching Taro Explains Japan. See you tomorrow!"
+  }
+ ],
+ "music": [
+  [
+   0,
+   "mystery"
+  ],
+  [
+   "o4",
+   "hush"
+  ],
+  [
+   "o6",
+   "playful"
+  ],
+  [
+   "a1",
+   "gentle"
+  ],
+  [
+   "a4",
+   "playful"
+  ],
+  [
+   "a5",
+   "wa"
+  ],
+  [
+   "b1",
+   "bright"
+  ],
+  [
+   "b6",
+   "mystery"
+  ],
+  [
+   "b9",
+   "playful"
+  ],
+  [
+   "c1",
+   "wa"
+  ],
+  [
+   "c4",
+   "playful"
+  ],
+  [
+   "c6",
+   "grand"
+  ],
+  [
+   "c8",
+   "tension"
+  ],
+  [
+   "d1",
+   "dark"
+  ],
+  [
+   "d3",
+   "sad"
+  ],
+  [
+   "d5",
+   "hush"
+  ],
+  [
+   "e1",
+   "grand"
+  ],
+  [
+   "e3",
+   "playful"
+  ],
+  [
+   "e5",
+   "wa"
+  ],
+  [
+   "f1",
+   "gentle"
+  ],
+  [
+   "f5",
+   "playful"
+  ],
+  [
+   "f8",
+   "wa"
+  ],
+  [
+   "g1",
+   "festive"
+  ],
+  [
+   "g4",
+   "wa"
+  ],
+  [
+   "g6",
+   "tension"
+  ],
+  [
+   "g8",
+   "grand"
+  ],
+  [
+   "g10",
+   "drive"
+  ],
+  [
+   "h1",
+   "gentle"
+  ],
+  [
+   "h3",
+   "wa"
+  ],
+  [
+   "h7",
+   "playful"
+  ],
+  [
+   "k1",
+   "bright"
+  ],
+  [
+   "k3",
+   "wonder"
+  ],
+  [
+   "k6",
+   "playful"
+  ],
+  [
+   "k8",
+   "gentle"
+  ],
+  [
+   "m1",
+   "mystery"
+  ],
+  [
+   "m4",
+   "hush"
+  ],
+  [
+   "m5",
+   "grand"
+  ],
+  [
+   "m8",
+   "wonder"
+  ],
+  [
+   "z1",
+   "finale"
+  ]
+ ],
+ "sfx": [
+  [
+   "o2",
+   "boing",
+   0.6
+  ],
+  [
+   "o4+.3",
+   "whoosh",
+   0.5
+  ],
+  [
+   "o8",
+   "pop",
+   0.5
+  ],
+  [
+   "a1+.5",
+   "ping",
+   0.4
+  ],
+  [
+   "a4",
+   "pop",
+   0.5
+  ],
+  [
+   "b4",
+   "boing",
+   0.5
+  ],
+  [
+   "b6",
+   "tick",
+   0.4
+  ],
+  [
+   "c1+1",
+   "bell",
+   0.5
+  ],
+  [
+   "c4",
+   "boing",
+   0.5
+  ],
+  [
+   "d1+1",
+   "hit",
+   0.5
+  ],
+  [
+   "d5",
+   "drum",
+   0.5
+  ],
+  [
+   "e1+1",
+   "drum",
+   0.6
+  ],
+  [
+   "e3",
+   "pop",
+   0.5
+  ],
+  [
+   "f4+1",
+   "wrong",
+   0.4
+  ],
+  [
+   "f7",
+   "boing",
+   0.6
+  ],
+  [
+   "f8",
+   "correct",
+   0.5
+  ],
+  [
+   "g1+1",
+   "whoosh",
+   0.5
+  ],
+  [
+   "g3+1",
+   "splash",
+   0.5
+  ],
+  [
+   "g6",
+   "drum",
+   0.5
+  ],
+  [
+   "g8",
+   "boing",
+   0.5
+  ],
+  [
+   "g9+1",
+   "sparkle",
+   0.5
+  ],
+  [
+   "h2",
+   "knock",
+   0.4
+  ],
+  [
+   "h6+2",
+   "knock",
+   0.5
+  ],
+  [
+   "h7",
+   "pop",
+   0.5
+  ],
+  [
+   "k1",
+   "sparkle",
+   0.4
+  ],
+  [
+   "k6",
+   "correct",
+   0.6
+  ],
+  [
+   "m4",
+   "bell",
+   0.5
+  ],
+  [
+   "m5",
+   "boing",
+   0.6
+  ],
+  [
+   "m8+2",
+   "sparkle",
+   0.6
+  ],
+  [
+   "z3",
+   "pop",
+   0.5
+  ],
+  [
+   "z4",
+   "bell",
+   0.5
+  ]
+ ],
+ "ambient": [
+  [
+   "o1",
+   "o8$",
+   "wind"
+  ],
+  [
+   "b1",
+   "b10$",
+   "room"
+  ],
+  [
+   "c1",
+   "c8$",
+   "birds"
+  ],
+  [
+   "d1",
+   "d5$",
+   "wind"
+  ],
+  [
+   "e1",
+   "e5$",
+   "wind"
+  ],
+  [
+   "f1",
+   "f9$",
+   "birds"
+  ],
+  [
+   "g1",
+   "g10$",
+   "waves"
+  ],
+  [
+   "h1",
+   "h8$",
+   "room"
+  ],
+  [
+   "k1",
+   "k9$",
+   "room"
+  ],
+  [
+   "z1",
+   "z4$",
+   "room"
+  ]
+ ],
+ "verticals": {
+  "short": {
+   "title": [
+    "Edo's Firefighters",
+    "Banned Four Sounds"
+   ],
+   "music": [
+    [
+     0,
+     "mystery"
+    ],
+    [
+     "s2",
+     "playful"
+    ],
+    [
+     "s3",
+     "wa"
+    ],
+    [
+     "s6",
+     "playful"
+    ],
+    [
+     "s8",
+     "festive"
+    ],
+    [
+     "s9",
+     "grand"
+    ]
+   ],
+   "sfx": [
+    [
+     "s1+2",
+     "hit",
+     0.5
+    ],
+    [
+     "s2",
+     "boing",
+     0.6
+    ],
+    [
+     "s5+1",
+     "wrong",
+     0.4
+    ],
+    [
+     "s6",
+     "boing",
+     0.6
+    ],
+    [
+     "s7",
+     "correct",
+     0.5
+    ]
+   ],
+   "lines": [
+    {
+     "id": "s1",
+     "who": "N",
+     "say": "In old Tokyo, no fire brigade was allowed to be called hi. Because hi means fire.",
+     "cap": "In old Tokyo,|no fire brigade|could be called|“hi”.|Hi means fire.",
+     "at": "f6",
+     "rate": 1,
+     "cam0": [
+      88,
+      4,
+      15.5,
+      1200,
+      4.4,
+      -5.6,
+      62
+     ],
+     "cam1": [
+      93,
+      4,
+      14.5,
+      1200,
+      4.4,
+      -5.6,
+      62
+     ]
+    },
+    {
+     "id": "s2",
+     "who": "T",
+     "say": "Wait, really?",
+     "cap": "Wait, really?",
+     "at": "f5",
+     "rate": 1,
+     "cam0": [
+      121,
+      6,
+      5.5,
+      1204,
+      2.05,
+      2.6,
+      52
+     ],
+     "cam1": [
+      129,
+      6,
+      5,
+      1204,
+      2.05,
+      2.6,
+      52
+     ]
+    },
+    {
+     "id": "s3",
+     "who": "N",
+     "say": "In seventeen thirty, Edo's town firefighters were organized into forty-eight groups, named with the sounds of the iroha syllables.",
+     "cap": "1730:|Edo's town|firefighters|became 48 groups,|named with|iroha sounds.",
+     "at": "f3",
+     "rate": 1,
+     "cam0": [
+      80,
+      10,
+      22,
+      1200,
+      3.5,
+      -4,
+      62
+     ],
+     "cam1": [
+      88,
+      4,
+      15.5,
+      1200,
+      4.4,
+      -5.6,
+      62
+     ]
+    },
+    {
+     "id": "s4",
+     "who": "N",
+     "say": "I group, ro group, ha group. But four sounds were left out.",
+     "cap": "I group,|ro group,|ha group…|but four sounds|were left out.",
+     "at": "f4",
+     "rate": 1,
+     "cam0": [
+      93,
+      4,
+      14.5,
+      1200,
+      4.4,
+      -5.6,
+      62
+     ],
+     "cam1": [
+      88,
+      4,
+      15.5,
+      1200,
+      4.4,
+      -5.6,
+      62
+     ]
+    },
+    {
+     "id": "s5",
+     "who": "N",
+     "say": "Hi sounded like fire. He sounded like the word for a fart. Ra was slang. And n just sounded bad.",
+     "cap": "Hi = fire.|He = fart.|Ra = slang.|N = sounded bad.",
+     "at": "f6",
+     "rate": 1,
+     "cam0": [
+      88,
+      4,
+      15.5,
+      1200,
+      4.4,
+      -5.6,
+      62
+     ],
+     "cam1": [
+      92,
+      3,
+      13.5,
+      1200,
+      4.4,
+      -5.6,
+      62
+     ]
+    },
+    {
+     "id": "s6",
+     "who": "T",
+     "say": "Nobody wants to be in the fart group!",
+     "cap": "Nobody wants|the fart group!",
+     "at": "f7",
+     "rate": 1,
+     "cam0": [
+      125,
+      6,
+      5.5,
+      1204,
+      2.05,
+      2.6,
+      52
+     ],
+     "cam1": [
+      117,
+      6,
+      5,
+      1204,
+      2.05,
+      2.6,
+      52
+     ]
+    },
+    {
+     "id": "s7",
+     "who": "N",
+     "say": "So they used four other words instead: hyaku, sen, man and hon.",
+     "cap": "So they used|hyaku, sen,|man and hon|instead.",
+     "at": "f8",
+     "rate": 1,
+     "cam0": [
+      94,
+      4,
+      14.5,
+      1200,
+      4.4,
+      -5.6,
+      62
+     ],
+     "cam1": [
+      88,
+      4,
+      14,
+      1200,
+      4.4,
+      -5.6,
+      62
+     ]
+    },
+    {
+     "id": "s7b",
+     "who": "N",
+     "say": "Across the river, there were sixteen more groups. So Edo had sixty-four fire groups in all.",
+     "cap": "Across the river:|16 more groups.|64 fire groups|in all.",
+     "at": "f9",
+     "rate": 1,
+     "cam0": [
+      100,
+      10,
+      20,
+      1200,
+      3.6,
+      -5,
+      62
+     ],
+     "cam1": [
+      92,
+      8,
+      17,
+      1200,
+      4,
+      -5.6,
+      62
+     ]
+    },
+    {
+     "id": "s8",
+     "who": "N",
+     "say": "And every January sixth, Tokyo's firefighters still climb a bamboo ladder, about six meters tall, to start the year.",
+     "cap": "Every January 6,|Tokyo's firefighters|still climb|a 6-meter|bamboo ladder.",
+     "at": "g6",
+     "rate": 1,
+     "cam0": [
+      92,
+      12,
+      22,
+      1396,
+      5.6,
+      -1,
+      62
+     ],
+     "cam1": [
+      78,
+      18,
+      19,
+      1396,
+      6.2,
+      -1,
+      62
+     ]
+    },
+    {
+     "id": "s9",
+     "who": "N",
+     "say": "Why does all of Japan go back to work on January fourth? The full story is on our channel.",
+     "cap": "Why does Japan|go back to work|on January 4?|Full story|on our channel.",
+     "at": "g9",
+     "rate": 1,
+     "cam0": [
+      92,
+      10,
+      17,
+      1396,
+      8.6,
+      -1,
+      62
+     ],
+     "cam1": [
+      84,
+      8,
+      15,
+      1396,
+      9.4,
+      -1,
+      62
+     ]
+    }
+   ]
+  }
+ }
+}
