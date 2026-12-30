@@ -4,7 +4,7 @@
 
 ## ファイル
 `anime/YYYYMMDD/` に置く。
-- `long.json` 横の本編（8分以上・目標8〜10分）／ `short.json`（19:05とリール）／ `short2.json`（21:00）／ `short3.json`（12:00。3番目の雑学）／ `tiktok.json`（61秒以上。short2の雑学を詳しくしたもの）／ `thumb.json`
+- `long.json` 横の本編（8分以上・目標8〜10分）／ `short.json`（19:05とリール）／ `short2.json`（21:00）／ `short3.json`（17:30。3番目の雑学）／ `tiktok.json`（61秒以上。short2の雑学を詳しくしたもの）／ `thumb.json`
 - `beats.js` 横の場面、`v.js` 縦の場面、`thumb.js` サムネ
 - `meta.json` 題名・説明文・タグ・最初のコメント・各SNSの文・雑学の一覧（形は手本と同じ）
 

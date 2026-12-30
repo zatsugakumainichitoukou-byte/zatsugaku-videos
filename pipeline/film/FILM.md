@@ -27,7 +27,7 @@
 - `voice`・`render`・`finish` は10分を超えるので、裏で走らせて待つ。
 
 ## ファイル（`anime/YYYYMMDD/`）
-- `film.json`：`voices`／`start`／`tail`／`tune`（曲の変化。日付の日を入れる）／`lines`（`id`は英小文字+数字、`who`、`say`、`cap`、`after`=次までの間）／`music`：`[行か0, 雰囲気]`／`sfx`：`[時刻, 音, 音量]`／`ambient`：`[始, 終, 音]`／`verticals`：`short`・`short2`・`short3`・`tiktok`（`short3` は12:00用。3番目の雑学）
+- `film.json`：`voices`／`start`／`tail`／`tune`（曲の変化。日付の日を入れる）／`lines`（`id`は英小文字+数字、`who`、`say`、`cap`、`after`=次までの間）／`music`：`[行か0, 雰囲気]`／`sfx`：`[時刻, 音, 音量]`／`ambient`：`[始, 終, 音]`／`verticals`：`short`・`short2`・`short3`・`tiktok`（`short3` は17:30用。3番目の雑学）
   - 時刻は `"a1"`（行の始まり）、`"a1$"`（終わり）、`"a1+1.5"` のように書く。
   - 縦の行には `at`（本編のどの時刻の世界を映すか）、`rate`（時間の進み。1が普通）、`cam0`→`cam1`（縦用のカメラ。同じ形の7つの数字）が要る。`cap` は `|` で改行、1行10字前後。
   - 雰囲気：open bright playful wonder gentle wa festive mystery tension dark sad grand drive finale hush none ／ 効果音：whoosh dive splash pop ping hit sparkle correct wrong bell knock boing step tick drum ／ 環境音：sea waves wind birds room

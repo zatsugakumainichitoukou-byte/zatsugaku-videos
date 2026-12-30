@@ -44,10 +44,10 @@
 孤立ブランチ `en-upload-YYYYMMDD` に `long.mp4`・`short.mp4`・`thumb.jpg` だけをコミットして push。URL は `https://raw.githubusercontent.com/zatsugakumainichitoukou-byte/zatsugaku-videos/en-upload-YYYYMMDD/<ファイル名>`。
 
 ## 5. 予約（Metricool `createScheduledPost`、blogId **`9384859`**、timezone `Asia/Tokyo`）
-- **本編**：対象日の **09:00**（アメリカ東部の前日19時）。`providers` `[{"network":"youtube"}]`、`media` 本編URL、`videoThumbnailUrl` サムネURL。
+- **本編**：対象日の **22:00**（アメリカ東部の冬時間で同じ日の8時。日本時間17:00より前には予約しない）。`providers` `[{"network":"youtube"}]`、`media` 本編URL、`videoThumbnailUrl` サムネURL。
   - `youtubeData`: `{"title": <英語の題名>, "type": "video", "privacy": "public", "tags": [...], "category": "EDUCATION", "madeForKids": false, "isAiGeneratedContent": false}`
   - `text`（説明文・英語）：2〜3文の紹介 → 空行 → "Chapters" の下に `0:00 Intro` から始まる目次 → 空行 → "Sources:" と主な出典（サイト名）→ 最後に "This video was made with the help of AI tools."
-- **ショート**：対象日の **11:00**（東部の前日21時）。`type` は `"short"`、サムネなし。説明文の1行目に "Full video ▶ https://www.youtube.com/@TaroExplainsJapan/videos"。
+- **ショート**：対象日の **23:00**（東部の同じ日の9時）。`type` は `"short"`、サムネなし。説明文の1行目に "Full video ▶ https://www.youtube.com/@TaroExplainsJapan/videos"。
 - どちらも `firstCommentText` に、意見が分かれる英語の問いかけ（例："Would this work in your country? Yes or no?" "Which surprised you more — #1 or #2?"）。毎回言い方を変える。
 - 題名：答えを言い切るか、強い問い（"Why Japanese Trains Are Never Late (It Started in 1872)"）。ショートの題名は答えを言い切る形、最後に "#shorts"。
 - エラーは1回だけ再試行。だめなら止めて報告。
