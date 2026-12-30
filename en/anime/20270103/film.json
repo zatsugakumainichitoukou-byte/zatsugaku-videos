@@ -1,0 +1,1134 @@
+{
+ "lang": "en",
+ "voices": {
+  "N": "en_w",
+  "T": "t2en"
+ },
+ "start": 0.6,
+ "tail": 3.5,
+ "tune": 3,
+ "lines": [
+  {
+   "id": "o1",
+   "who": "N",
+   "say": "In Japan, at New Year, people line up in the cold to buy bags they can't see inside."
+  },
+  {
+   "id": "o2",
+   "who": "T",
+   "say": "Wait. They buy a bag without knowing what's in it?",
+   "after": 0.4
+  },
+  {
+   "id": "o3",
+   "who": "N",
+   "say": "Yes. Sometimes the line starts before sunrise, outside a big department store."
+  },
+  {
+   "id": "o4",
+   "who": "N",
+   "say": "So why would anyone in Japan line up to buy a bag they can't see inside?",
+   "after": 0.5
+  },
+  {
+   "id": "o5",
+   "who": "T",
+   "say": "Maybe there's treasure in it?",
+   "after": 0.4
+  },
+  {
+   "id": "o6",
+   "who": "N",
+   "say": "Maybe. To find out, we'll follow Taro through the first shopping days of the year."
+  },
+  {
+   "id": "o7",
+   "who": "N",
+   "say": "We'll visit an old kimono shop, a road full of flags, a giant fish, and a festival of lucky bamboo."
+  },
+  {
+   "id": "o8",
+   "who": "T",
+   "say": "A giant fish? Okay, I'm in!",
+   "after": 1.0
+  },
+  {
+   "id": "a1",
+   "who": "N",
+   "say": "First clue. The first sale of the year has a name. Hatsuuri."
+  },
+  {
+   "id": "a2",
+   "who": "N",
+   "say": "And the first shopping you do in the new year is called kaizome."
+  },
+  {
+   "id": "a3",
+   "who": "N",
+   "say": "In Edo, today's Tokyo, shops were closed on New Year's Day and opened on January second.",
+   "cap": "In Edo, today's Tokyo, shops were closed on New Year's Day and opened on January 2."
+  },
+  {
+   "id": "a4",
+   "who": "N",
+   "say": "January second was even known as the day of the first sale in Nihonbashi, an old shopping district.",
+   "cap": "January 2 was even known as the day of the first sale in Nihonbashi, an old shopping district."
+  },
+  {
+   "id": "a5",
+   "who": "T",
+   "say": "So shopping on January second is a tradition?",
+   "cap": "So shopping on January 2 is a tradition?",
+   "after": 0.4
+  },
+  {
+   "id": "a6",
+   "who": "N",
+   "say": "Kind of. Later, until the nineteen eighties, many stores waited until January fourth, when offices opened again.",
+   "cap": "Later, until the 1980s, many stores waited until January 4, when offices opened again."
+  },
+  {
+   "id": "a7",
+   "who": "N",
+   "say": "Today, most stores that close on New Year's Day hold their first sale on January second.",
+   "cap": "Today, most stores that close on New Year's Day hold their first sale on January 2."
+  },
+  {
+   "id": "a8",
+   "who": "N",
+   "say": "And at many of those first sales, you'll find the mystery bags. They're called fukubukuro."
+  },
+  {
+   "id": "a9",
+   "who": "N",
+   "say": "Fuku means good luck, and bukuro means bag. A lucky bag.",
+   "after": 1.0
+  },
+  {
+   "id": "b1",
+   "who": "N",
+   "say": "To find where the lucky bag came from, let's go back more than three hundred years, to the streets of Edo."
+  },
+  {
+   "id": "b2",
+   "who": "N",
+   "say": "In sixteen seventy-three, a man named Mitsui Takatoshi opened a kimono cloth shop in Edo called Echigoya.",
+   "cap": "In 1673, a man named Mitsui Takatoshi opened a kimono cloth shop in Edo called Echigoya."
+  },
+  {
+   "id": "b3",
+   "who": "N",
+   "say": "Back then, shopping for cloth worked very differently."
+  },
+  {
+   "id": "b4",
+   "who": "N",
+   "say": "Rich customers often didn't pay at the shop. They paid their bills only twice a year."
+  },
+  {
+   "id": "b5",
+   "who": "N",
+   "say": "And prices could change depending on who the customer was.",
+   "after": 0.4
+  },
+  {
+   "id": "b6",
+   "who": "T",
+   "say": "So the price depends on who you are? That's not fair!",
+   "after": 0.4
+  },
+  {
+   "id": "b7",
+   "who": "N",
+   "say": "Echigoya tried something new. A sign that said: cash, and no haggling over prices."
+  },
+  {
+   "id": "b8",
+   "who": "N",
+   "say": "In sixteen eighty-three, after a fire, the shop moved next door, to a street called Surugacho.",
+   "cap": "In 1683, after a fire, the shop moved next door, to a street called Surugacho."
+  },
+  {
+   "id": "b9",
+   "who": "N",
+   "say": "Today, that shop is known as one of Japan's oldest department stores."
+  },
+  {
+   "id": "b10",
+   "who": "N",
+   "say": "But a cloth shop has a problem. Every year, there are pieces of cloth left over.",
+   "after": 1.0
+  },
+  {
+   "id": "c1",
+   "who": "N",
+   "say": "Look at all these scraps. Small pieces of silk, too short to make a kimono."
+  },
+  {
+   "id": "c2",
+   "who": "N",
+   "say": "Many people believe the lucky bag started here, with these leftovers."
+  },
+  {
+   "id": "c3",
+   "who": "N",
+   "say": "The shop put the scraps into bags and sold them during the winter sale."
+  },
+  {
+   "id": "c4",
+   "who": "N",
+   "say": "These bags were called ebisu bukuro, named after Ebisu, a god of good business."
+  },
+  {
+   "id": "c5",
+   "who": "N",
+   "say": "They were sold around the Ebisu festival for merchants, held in late autumn.",
+   "after": 0.4
+  },
+  {
+   "id": "c6",
+   "who": "T",
+   "say": "A bag of leftovers? That doesn't sound very lucky.",
+   "after": 0.4
+  },
+  {
+   "id": "c7",
+   "who": "N",
+   "say": "You'd be surprised. Japanese has a saying about leftovers, and we'll get to it at the end."
+  },
+  {
+   "id": "c8",
+   "who": "N",
+   "say": "One honest warning, though. There is no clear record, so this origin is a popular theory."
+  },
+  {
+   "id": "c9",
+   "who": "N",
+   "say": "And in the early Meiji period, the name ebisu bukuro changed to fukubukuro.",
+   "after": 1.0
+  },
+  {
+   "id": "d1",
+   "who": "N",
+   "say": "In the Meiji period, some of the big kimono shops began turning into department stores."
+  },
+  {
+   "id": "d2",
+   "who": "N",
+   "say": "One of them, Tsuruya, which later became a department store in Ginza, sold fukubukuro in nineteen oh seven.",
+   "cap": "One of them, Tsuruya, which later became a department store in Ginza, sold fukubukuro in 1907."
+  },
+  {
+   "id": "d3",
+   "who": "N",
+   "say": "For a long time, many people thought that was the very first lucky bag."
+  },
+  {
+   "id": "d4",
+   "who": "N",
+   "say": "Other old stores, from Osaka and Nagoya, have their own early lucky bag stories too.",
+   "after": 0.4
+  },
+  {
+   "id": "d5",
+   "who": "T",
+   "say": "So everyone says they were first?",
+   "after": 0.4
+  },
+  {
+   "id": "d6",
+   "who": "N",
+   "say": "Pretty much. But the lucky bag is only one part of how Japan starts its year of business."
+  },
+  {
+   "id": "d7",
+   "who": "N",
+   "say": "Because on January second, something else used to fill the streets. Flags.",
+   "cap": "On January 2, something else used to fill the streets. Flags.",
+   "after": 1.0
+  },
+  {
+   "id": "e1",
+   "who": "N",
+   "say": "This is hatsuni, the first cargo of the year."
+  },
+  {
+   "id": "e2",
+   "who": "N",
+   "say": "In the Edo period, the first goods of the year were carried out on January second, just like the first sale.",
+   "cap": "In the Edo period, the first goods of the year were carried out on January 2, just like the first sale."
+  },
+  {
+   "id": "e3",
+   "who": "N",
+   "say": "Horses were dressed up with beautiful saddles and ropes, and the loads carried flags that said hatsuni."
+  },
+  {
+   "id": "e4",
+   "who": "T",
+   "say": "The horses got dressed up for New Year too?",
+   "after": 0.4
+  },
+  {
+   "id": "e5",
+   "who": "N",
+   "say": "They did. Later, trucks took over, still waving hatsuni flags, all the way into the Showa era."
+  },
+  {
+   "id": "e6",
+   "who": "N",
+   "say": "But flags flapping on fast highways were not safe, and they almost disappeared."
+  },
+  {
+   "id": "e7",
+   "who": "N",
+   "say": "Today, the first cargo usually goes out on January fourth, when many companies start work.",
+   "cap": "Today, the first cargo usually goes out on January 4, when many companies start work."
+  },
+  {
+   "id": "e8",
+   "who": "N",
+   "say": "And one day later, in Tokyo, the first business of the year gets very, very expensive.",
+   "after": 1.0
+  },
+  {
+   "id": "f1",
+   "who": "N",
+   "say": "It's January fifth, five ten in the morning, at Toyosu Market in Tokyo.",
+   "cap": "It's January 5, 5:10 a.m., at Toyosu Market in Tokyo."
+  },
+  {
+   "id": "f2",
+   "who": "N",
+   "say": "This is hatsuseri, the first auction of the year for tuna."
+  },
+  {
+   "id": "f3",
+   "who": "N",
+   "say": "In twenty twenty-six, one bluefin tuna from Oma, in Aomori, weighed two hundred forty-three kilograms.",
+   "cap": "In 2026, one bluefin tuna from Oma, in Aomori, weighed 243 kilograms."
+  },
+  {
+   "id": "f4",
+   "who": "N",
+   "say": "It sold for five hundred ten million, three hundred thousand yen.",
+   "cap": "It sold for 510.3 million yen.",
+   "after": 0.4
+  },
+  {
+   "id": "f5",
+   "who": "T",
+   "say": "For one fish?!",
+   "after": 0.4
+  },
+  {
+   "id": "f6",
+   "who": "N",
+   "say": "For one fish. That's two point one million yen for every kilogram.",
+   "cap": "For one fish. That's 2.1 million yen for every kilogram."
+  },
+  {
+   "id": "f7",
+   "who": "N",
+   "say": "The old record was set in twenty nineteen, at the first auction after the market moved from Tsukiji to Toyosu.",
+   "cap": "The old record was set in 2019, at the first auction after the market moved from Tsukiji to Toyosu."
+  },
+  {
+   "id": "f8",
+   "who": "N",
+   "say": "That tuna weighed two hundred seventy-eight kilograms and sold for three hundred thirty-three point six million yen.",
+   "cap": "That tuna weighed 278 kilograms and sold for 333.6 million yen."
+  },
+  {
+   "id": "f9",
+   "who": "N",
+   "say": "On the same morning, another tuna from Oma sold for forty-five thousand yen per kilogram.",
+   "cap": "On the same morning, another tuna from Oma sold for 45,000 yen per kilogram.",
+   "after": 0.4
+  },
+  {
+   "id": "f10",
+   "who": "T",
+   "say": "So why is the first one so expensive?",
+   "after": 0.4
+  },
+  {
+   "id": "f11",
+   "who": "N",
+   "say": "It's a celebration price. Paying a lot for the first tuna is like a New Year gift for luck."
+  },
+  {
+   "id": "f12",
+   "who": "N",
+   "say": "And the winner's name is all over the news. Reporters say that kind of attention is worth more than the price.",
+   "after": 1.0
+  },
+  {
+   "id": "g1",
+   "who": "N",
+   "say": "Next, Osaka. From January ninth to eleventh, there is a festival for the god Ebisu called Toka Ebisu.",
+   "cap": "Next, Osaka. From January 9 to 11, there is a festival for the god Ebisu called Toka Ebisu."
+  },
+  {
+   "id": "g2",
+   "who": "N",
+   "say": "Remember Ebisu? The god of good business, from the very first lucky bags."
+  },
+  {
+   "id": "g3",
+   "who": "N",
+   "say": "At Imamiya Ebisu Shrine, about one million people come in three days.",
+   "cap": "At Imamiya Ebisu Shrine, about 1 million people come in three days."
+  },
+  {
+   "id": "g4",
+   "who": "N",
+   "say": "They come for fukuzasa, lucky bamboo branches decorated with gold coins, rice bales, and other lucky charms."
+  },
+  {
+   "id": "g5",
+   "who": "N",
+   "say": "And everyone hears the same chant. Shobai hanjo de sasa motte koi!",
+   "after": 0.4
+  },
+  {
+   "id": "g6",
+   "who": "T",
+   "say": "What does that mean?",
+   "after": 0.4
+  },
+  {
+   "id": "g7",
+   "who": "N",
+   "say": "For good business, bring your bamboo! Business owners carry it home and pray for a good year."
+  },
+  {
+   "id": "g8",
+   "who": "N",
+   "say": "So all January long, Japan treats business like a lucky charm. Now, back to the line at the store.",
+   "after": 1.0
+  },
+  {
+   "id": "h1",
+   "who": "N",
+   "say": "The doors open, and the line rushes in. Every floor has its own lucky bags."
+  },
+  {
+   "id": "h2",
+   "who": "N",
+   "say": "Clothes, shoes, kitchen things, sweets, and even food."
+  },
+  {
+   "id": "h3",
+   "who": "N",
+   "say": "Usually you can't see what's inside. That's the fun. And the risk."
+  },
+  {
+   "id": "h4",
+   "who": "N",
+   "say": "But the bags often hold goods worth more than the price on the bag."
+  },
+  {
+   "id": "h5",
+   "who": "N",
+   "say": "In recent years, some stores sell see-through bags, or show what's inside online."
+  },
+  {
+   "id": "h6",
+   "who": "N",
+   "say": "And some lucky bags aren't things at all. They're experiences, like a trip or a night at the theater.",
+   "after": 0.4
+  },
+  {
+   "id": "h7",
+   "who": "T",
+   "say": "A trip in a bag? I want that one!",
+   "after": 0.4
+  },
+  {
+   "id": "h8",
+   "who": "N",
+   "say": "And if your bag is full of things you don't want? People joke that it's a fuko bukuro, an unlucky bag.",
+   "after": 0.4
+  },
+  {
+   "id": "h9",
+   "who": "T",
+   "say": "An unlucky bag. Oh no.",
+   "after": 0.4
+  },
+  {
+   "id": "h10",
+   "who": "N",
+   "say": "But here's the strange part. The bag is supposed to be lucky, and it started as something nobody wanted.",
+   "after": 1.0
+  },
+  {
+   "id": "k1",
+   "who": "N",
+   "say": "So, the answer. Remember the saying about leftovers?"
+  },
+  {
+   "id": "k2",
+   "who": "N",
+   "say": "Nokorimono ni wa fuku ga aru. There is luck in what's left over.",
+   "after": 0.4
+  },
+  {
+   "id": "k3",
+   "who": "T",
+   "say": "Luck in leftovers! Like the silk scraps!",
+   "after": 0.4
+  },
+  {
+   "id": "k4",
+   "who": "N",
+   "say": "Exactly. The lucky bag began, many say, as leftover cloth, and leftovers are said to hold luck."
+  },
+  {
+   "id": "k5",
+   "who": "N",
+   "say": "For the store, it's a way to clear old stock and bring shoppers in on the first days of the year."
+  },
+  {
+   "id": "k6",
+   "who": "N",
+   "say": "For shoppers, it's a little game of chance at the start of the year."
+  },
+  {
+   "id": "k7",
+   "who": "N",
+   "say": "You don't know what you'll get. Just like the new year itself."
+  },
+  {
+   "id": "k8",
+   "who": "N",
+   "say": "Opening the bag is a way to ask: how lucky will this year be?",
+   "after": 0.4
+  },
+  {
+   "id": "k9",
+   "who": "T",
+   "say": "So I'm not buying a bag. I'm buying a little bit of luck!",
+   "after": 1.0
+  },
+  {
+   "id": "z1",
+   "who": "N",
+   "say": "So that's why people in Japan line up in the cold for bags they can't see inside."
+  },
+  {
+   "id": "z2",
+   "who": "N",
+   "say": "The first sale, the first cargo, the first tuna, and lucky bamboo. Japan's year of business starts with a wish for luck."
+  },
+  {
+   "id": "z3",
+   "who": "N",
+   "say": "And the lucky bag lets everyone share a little of it.",
+   "after": 0.4
+  },
+  {
+   "id": "z4",
+   "who": "T",
+   "say": "Okay, I'm opening mine. Here we go!",
+   "after": 0.4
+  },
+  {
+   "id": "z5",
+   "who": "N",
+   "say": "What would you hope to find in your lucky bag? Happy New Year, and good luck!"
+  }
+ ],
+ "music": [
+  [
+   0,
+   "mystery"
+  ],
+  [
+   "o4",
+   "hush"
+  ],
+  [
+   "o6",
+   "playful"
+  ],
+  [
+   "a1",
+   "gentle"
+  ],
+  [
+   "a5",
+   "playful"
+  ],
+  [
+   "b1",
+   "wa"
+  ],
+  [
+   "b6",
+   "playful"
+  ],
+  [
+   "b7",
+   "wa"
+  ],
+  [
+   "c1",
+   "gentle"
+  ],
+  [
+   "c6",
+   "playful"
+  ],
+  [
+   "c8",
+   "mystery"
+  ],
+  [
+   "d1",
+   "wonder"
+  ],
+  [
+   "d5",
+   "playful"
+  ],
+  [
+   "d7",
+   "mystery"
+  ],
+  [
+   "e1",
+   "festive"
+  ],
+  [
+   "e4",
+   "playful"
+  ],
+  [
+   "e6",
+   "gentle"
+  ],
+  [
+   "e8",
+   "tension"
+  ],
+  [
+   "f1",
+   "drive"
+  ],
+  [
+   "f4",
+   "hush"
+  ],
+  [
+   "f5",
+   "grand"
+  ],
+  [
+   "f7",
+   "tension"
+  ],
+  [
+   "f10",
+   "mystery"
+  ],
+  [
+   "g1",
+   "festive"
+  ],
+  [
+   "g5",
+   "drive"
+  ],
+  [
+   "g8",
+   "gentle"
+  ],
+  [
+   "h1",
+   "bright"
+  ],
+  [
+   "h7",
+   "playful"
+  ],
+  [
+   "h10",
+   "hush"
+  ],
+  [
+   "k1",
+   "wonder"
+  ],
+  [
+   "k3",
+   "playful"
+  ],
+  [
+   "k5",
+   "gentle"
+  ],
+  [
+   "z1",
+   "finale"
+  ]
+ ],
+ "sfx": [
+  [
+   "o2",
+   "boing",
+   0.6
+  ],
+  [
+   "o4+.3",
+   "whoosh",
+   0.5
+  ],
+  [
+   "o8",
+   "pop",
+   0.5
+  ],
+  [
+   "a5",
+   "pop",
+   0.5
+  ],
+  [
+   "a9",
+   "sparkle",
+   0.4
+  ],
+  [
+   "b6",
+   "wrong",
+   0.4
+  ],
+  [
+   "b7+1",
+   "bell",
+   0.4
+  ],
+  [
+   "c6",
+   "boing",
+   0.5
+  ],
+  [
+   "d5",
+   "boing",
+   0.5
+  ],
+  [
+   "e1+1",
+   "drum",
+   0.5
+  ],
+  [
+   "e4",
+   "pop",
+   0.5
+  ],
+  [
+   "f2+.5",
+   "bell",
+   0.6
+  ],
+  [
+   "f4+.5",
+   "hit",
+   0.5
+  ],
+  [
+   "f5",
+   "boing",
+   0.6
+  ],
+  [
+   "f10",
+   "pop",
+   0.4
+  ],
+  [
+   "g5",
+   "drum",
+   0.5
+  ],
+  [
+   "g6",
+   "pop",
+   0.4
+  ],
+  [
+   "h1",
+   "whoosh",
+   0.5
+  ],
+  [
+   "h7",
+   "pop",
+   0.5
+  ],
+  [
+   "h9",
+   "wrong",
+   0.4
+  ],
+  [
+   "k3",
+   "correct",
+   0.6
+  ],
+  [
+   "k9",
+   "sparkle",
+   0.5
+  ],
+  [
+   "z4+1",
+   "pop",
+   0.6
+  ],
+  [
+   "z4+1.3",
+   "sparkle",
+   0.6
+  ],
+  [
+   "z5",
+   "bell",
+   0.5
+  ]
+ ],
+ "ambient": [
+  [
+   "o1",
+   "o8$",
+   "wind"
+  ],
+  [
+   "b1",
+   "c9$",
+   "room"
+  ],
+  [
+   "e1",
+   "e8$",
+   "birds"
+  ],
+  [
+   "f1",
+   "f12$",
+   "room"
+  ],
+  [
+   "g1",
+   "g8$",
+   "wind"
+  ],
+  [
+   "h1",
+   "h10$",
+   "room"
+  ],
+  [
+   "z1",
+   "z5$",
+   "room"
+  ]
+ ],
+ "verticals": {
+  "short": {
+   "title": [
+    "One Tuna Sold for",
+    "¥510 Million"
+   ],
+   "music": [
+    [
+     0,
+     "tension"
+    ],
+    [
+     "s2",
+     "grand"
+    ],
+    [
+     "s3",
+     "drive"
+    ],
+    [
+     "s7",
+     "mystery"
+    ],
+    [
+     "s8",
+     "bright"
+    ]
+   ],
+   "sfx": [
+    [
+     "s1+3",
+     "hit",
+     0.5
+    ],
+    [
+     "s2",
+     "boing",
+     0.6
+    ],
+    [
+     "s3+.5",
+     "bell",
+     0.6
+    ],
+    [
+     "s7",
+     "pop",
+     0.4
+    ],
+    [
+     "s8",
+     "correct",
+     0.5
+    ]
+   ],
+   "lines": [
+    {
+     "id": "s1",
+     "who": "N",
+     "say": "In Japan, one tuna sold for more than five hundred million yen. Just one fish.",
+     "cap": "In Japan,|one tuna sold|for over|¥500 million.|Just one fish.",
+     "at": "f1",
+     "rate": 1,
+     "cam0": [
+      92,
+      20,
+      16,
+      1200,
+      2,
+      -3,
+      62
+     ],
+     "cam1": [
+      97,
+      17,
+      14,
+      1200,
+      2,
+      -3,
+      62
+     ]
+    },
+    {
+     "id": "s2",
+     "who": "T",
+     "say": "For one fish?!",
+     "cap": "For one fish?!",
+     "at": "f5",
+     "rate": 1,
+     "cam0": [
+      119,
+      6,
+      5.5,
+      1205,
+      2.05,
+      2.4,
+      52
+     ],
+     "cam1": [
+      129,
+      6,
+      5,
+      1205,
+      2.05,
+      2.4,
+      52
+     ]
+    },
+    {
+     "id": "s3",
+     "who": "N",
+     "say": "It happened at hatsuseri, the first tuna auction of the year, at Toyosu Market in Tokyo.",
+     "cap": "Hatsuseri:|the first|tuna auction|of the year|at Toyosu, Tokyo.",
+     "at": "f2",
+     "rate": 1,
+     "cam0": [
+      70,
+      16,
+      12,
+      1197,
+      2.4,
+      -1,
+      58
+     ],
+     "cam1": [
+      78,
+      14,
+      11,
+      1197,
+      2.4,
+      -1,
+      58
+     ]
+    },
+    {
+     "id": "s4",
+     "who": "N",
+     "say": "In twenty twenty-six, a two hundred forty-three kilogram bluefin from Oma sold for five hundred ten point three million yen.",
+     "cap": "2026:|a 243 kg bluefin|from Oma|sold for|¥510.3 million.",
+     "at": "f3",
+     "rate": 1,
+     "cam0": [
+      100,
+      30,
+      9,
+      1200,
+      1,
+      -3,
+      58
+     ],
+     "cam1": [
+      90,
+      26,
+      8,
+      1200,
+      1,
+      -3,
+      58
+     ]
+    },
+    {
+     "id": "s5",
+     "who": "N",
+     "say": "That's two point one million yen per kilogram. The old record, from twenty nineteen, was three hundred thirty-three point six million.",
+     "cap": "¥2.1 million|per kilogram.|The old record|(2019):|¥333.6 million.",
+     "at": "f6",
+     "rate": 1,
+     "cam0": [
+      88,
+      8,
+      12,
+      1200,
+      4.6,
+      -5.5,
+      56
+     ],
+     "cam1": [
+      94,
+      8,
+      11,
+      1200,
+      4.6,
+      -5.5,
+      56
+     ]
+    },
+    {
+     "id": "s6",
+     "who": "N",
+     "say": "On the same morning, another tuna sold for forty-five thousand yen per kilogram.",
+     "cap": "Same morning,|another tuna:|¥45,000|per kilogram.",
+     "at": "f9",
+     "rate": 1,
+     "cam0": [
+      110,
+      26,
+      12,
+      1204,
+      1,
+      -5.4,
+      58
+     ],
+     "cam1": [
+      102,
+      24,
+      11,
+      1204,
+      1,
+      -5.4,
+      58
+     ]
+    },
+    {
+     "id": "s7",
+     "who": "T",
+     "say": "So why is the first one so expensive?",
+     "cap": "So why is|the first one|so expensive?",
+     "at": "f10",
+     "rate": 1,
+     "cam0": [
+      129,
+      6,
+      5.5,
+      1205,
+      2.05,
+      2.4,
+      52
+     ],
+     "cam1": [
+      121,
+      6,
+      5,
+      1205,
+      2.05,
+      2.4,
+      52
+     ]
+    },
+    {
+     "id": "s8",
+     "who": "N",
+     "say": "It's a celebration price for luck at New Year. And the winner's name is all over the news.",
+     "cap": "A celebration price|for New Year luck.|And the winner|is all over|the news.",
+     "at": "f11",
+     "rate": 1,
+     "cam0": [
+      95,
+      14,
+      16,
+      1200,
+      2.4,
+      -2,
+      60
+     ],
+     "cam1": [
+      89,
+      12,
+      14,
+      1200,
+      2.4,
+      -2,
+      60
+     ]
+    },
+    {
+     "id": "s9",
+     "who": "N",
+     "say": "The full story of Japan's lucky New Year shopping is on our channel.",
+     "cap": "The full story|of Japan's|lucky New Year|shopping|is on our channel.",
+     "at": "f12",
+     "rate": 1,
+     "cam0": [
+      80,
+      10,
+      13,
+      1197,
+      2.2,
+      0,
+      58
+     ],
+     "cam1": [
+      88,
+      12,
+      15,
+      1198,
+      2.4,
+      -1,
+      60
+     ]
+    }
+   ]
+  }
+ }
+}
