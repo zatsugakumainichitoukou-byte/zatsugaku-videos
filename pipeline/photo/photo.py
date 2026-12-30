@@ -79,7 +79,7 @@ elif c in('save','load'):
             os.makedirs(W,exist_ok=True);sh('git','init','-q',W);sh('git','-C',W,'remote','add','origin',url);sh('git','-C',W,'checkout','-q','--orphan',br)
         for r in ('key','voice'):
             for f in glob.glob(f'{D}/{r}/**/*',recursive=True):
-                if os.path.isdir(f) or '.t.' in f:continue
+                if os.path.isdir(f) or '.t.' in f or os.path.exists(os.path.dirname(f)+'/.nosave'):continue
                 o=f'{W}/{os.path.relpath(f,D)}';e=os.path.splitext(f)[1];o2={'.png':o[:-4]+'.jpg','.npy':o[:-4]+'.npz','.wav':o[:-4]+'.flac'}.get(e,o)
                 if os.path.exists(o2) and os.path.getmtime(o2)>=os.path.getmtime(f):continue
                 os.makedirs(os.path.dirname(o2),exist_ok=True)

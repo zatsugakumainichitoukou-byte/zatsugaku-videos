@@ -166,6 +166,7 @@ def frame(c,s,fr):
         if s.mask is not None:S_*=s.mask
         I=1-(1-np.minimum(I,1))*(1-np.minimum(S_,1)) if 1 else I+S_
     if b in OVER:I=OVER[b](I,dict(M=getattr(s,'M',None),lens=getattr(s,'l',0),t=t,t0=t-c['f0']/FPS,u=u,W=W,H=H,Z=Z,mask=getattr(s,'mask',None),dur=N/FPS))
+    if 'zoom' in o:z=ramp(o['zoom'],u);zx,zy=o.get('zc',(.5,.5));I=cv2.warpAffine(I.astype(np.float32),np.float32([[z,0,W*zx*(1-z)],[0,z,H*zy*(1-z)]]),(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
     if 'gain' in o:I=I*(ramp(o['gain'],u))
     if 'rain' in o:r=rainlay(t,ramp(o['rain'],u));I+=(np.array((.80,.86,.90),np.float32)-I)*r[:,:,None]
     if 'motes' in o:r=moteslay(t,ramp(o['motes'],u),up=o.get('up',0));I+=np.array((1,.95,.82),np.float32)*r[:,:,None]

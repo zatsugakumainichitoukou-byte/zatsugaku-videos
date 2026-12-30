@@ -1,0 +1,9 @@
+key/
+voice/
+t/
+out/
+seg_*/
+jobs.json
+*.m4a
+*.wav
+__pycache__/
