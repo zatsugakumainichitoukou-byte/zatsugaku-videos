@@ -7,3 +7,4 @@ jobs.json
 *.m4a
 *.wav
 __pycache__/
+asr.json

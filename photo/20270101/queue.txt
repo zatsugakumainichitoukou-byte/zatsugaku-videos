@@ -1,0 +1,19 @@
+run sc/clock.py
+run sc/rail.py
+run sc/cup.py
+run sc/lava.py
+run sc/ice.py
+run shots.py c1,c2,c3,c5
+run shots.py a1,a4,f1,f2,f3
+run shots.py g0,g1,g2,e1,e4
+run shots.py h1,h2,h3
+run shots.py i1,i2,i3,i4
+run shots.py b1,d1,d2,d4,d5,o6
+run shots.py a3,b4,l1,l2,l3,l5
+run shots.py m1,m4,o1,o3,o4,o7
+run shots.py k1,k2
+run sc/cup.py -v
+run sc/rail.py -v
+run shots.py g1,g2,f1,e4 -v
+run shots.py d1,d2,d4,d5 -v
+run shots.py a1,m1,o3,o4,o7 -v

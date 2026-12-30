@@ -50,7 +50,7 @@ def sky(el,alt=0,az=118,warm=1.,sat=1.):   # 太陽の高さ el の空（間は�
     if warm!=1:I=I*np.array((warm,1,1/warm),np.float32)
     if sat!=1:l=I.mean(2,keepdims=True);I=np.maximum(0,l+(I-l)*sat)
     if el<-.2:   # 地球の影の帯（太陽と反対の低い空を、暗い青にしずめる）
-        ed=max(.6,-el*1.25+.4);E=(511.5-np.arange(1024))[:,None]*180/1024;a=np.cos((np.arange(2048)+.5)/2048*2*math.pi-rad(298))[None];q=np.clip((ed+1.3-E)/2.2,0,1);q=q*q*(3-2*q);w=(q*np.clip((a+.15)/.8,0,1))[...,None]*min(1,(-el-.2)/1.2);z=I.mean(2,keepdims=True);t=z*np.array((.40,.60,1.08),np.float32)*.80;I=(I*(1-w)+t*w).astype(np.float32)
+        ed=max(.6,-el*1.25+.4);E=(511.5-np.arange(1024))[:,None]*180/1024;a=np.cos((np.arange(2048)+.5)/2048*2*math.pi-rad(298))[None];q=np.clip((ed+1.6-E)/3.0,0,1);q=q*q*(3-2*q);w=(q*np.clip((a+.15)/.8,0,1))[...,None]*min(1,(-el-.2)/1.2);z=I.mean(2,keepdims=True);t=z*np.array((.40,.60,1.08),np.float32)*.68;I=(I*(1-w)+t*w).astype(np.float32)
     d=int(round((az-118)/360*2048));I=np.roll(I,d,1);I=A32(I);J=cv2.resize(I,(64,32),interpolation=cv2.INTER_AREA);e=(.5-(np.arange(32)+.5)/32)*math.pi;p=(np.arange(64)+.5)/64*2*math.pi;E,Q=np.meshgrid(e,p,indexing='ij');x,y,z=np.sin(Q)*np.cos(E),np.cos(Q)*np.cos(E),np.sin(E);w=np.cos(E)*(math.pi/32)*(2*math.pi/64)
     B=[.282095+0*x,.488603*y,.488603*z,.488603*x,1.092548*x*y,1.092548*y*z,.315392*(3*z*z-1),1.092548*x*z,.546274*(x*x-y*y)];c=[1]+[2/3]*3+[.25]*5;n=[.282095,.488603,.488603,.488603,1.092548,1.092548,.315392,1.092548,.546274];sh=A32([[(J[...,k]*b*w).sum()*q*m for k in range(3)] for b,q,m in zip(B,c,n)]);_e['I']=I;_e['sh']=sh;Z.lenv(P(I),2048,1024,P(sh));_e['k']=key
 def suncol(el,k=1.):   # 太陽の光の色と強さ（低いほど赤く弱い）

@@ -44,7 +44,7 @@ static void ground(const float*p,float t,float px,float*c,float*L,const float*di
   float A[3];for(int n=0;n<3;n++){float a=g[n]*(.6f+.8f*n2);a+=(F[n]*tr-a)*fo;a+=(P[n]*(.6f+.8f*n3)-a)*pl*.7f;A[n]=a;}
   s*=1-.93f*fo*ss(.0f,1.f,1.3f-n3*.5f);
   float W[3]={.86f,.88f,.92f};for(int n=0;n<3;n++)A[n]+=(W[n]-A[n])*s;
-  float b=(.35f+.65f*(1-s));float e=.004f;float q1=(smp(N3,(x+e)*8.3f,y*8.3f,z*.7f)-n3)/e*.012f*f3,q2=(smp(N3,x*8.3f,(y+e)*8.3f,z*.7f)-n3)/e*.012f*f3;gx+=q1*b;gy+=q2*b;
+  float b=(.35f+.65f*(1-s));float e=.004f;float q1=(smp(N3,(x+e)*8.3f,y*8.3f,z*.7f)-n3)/e*.008f*f3,q2=(smp(N3,x*8.3f,(y+e)*8.3f,z*.7f)-n3)/e*.008f*f3;gx+=q1*b;gy+=q2*b;
   float N[3]={-gx,-gy,1};float l=1/sqrtf(gx*gx+gy*gy+1);for(int n=0;n<3;n++)N[n]*=l;
   float nl=N[0]*K.sun[0]+N[1]*K.sun[1]+N[2]*K.sun[2];float li=lit(x,y,z+.004f);*L=li;
   float D_=MAX(0,nl)*(1-s)+s*(MAX(0,nl+.06f)/1.06f);float ao=cl(1-MAX(0,c2)*3.2f-MAX(0,c1)*14,.35f,1);float I[3];irr(N,I);

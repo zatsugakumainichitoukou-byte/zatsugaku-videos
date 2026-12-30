@@ -151,7 +151,7 @@ def shoot(scene,cuts,spp=64,exposure=0):
         if VERT:
             if not only and 'vcam' not in c:continue
             c['cam']=c.get('vcam',c['cam']);x=x+'v'
-        an=bool(c.get('anim'));nk=c.get('nk',48) if an else c.get('keys',4);w=.5 if an else float(os.environ.get('PHOTO_W','.667'));s.cycles.samples=min(c.get('spp',spp),12 if an else int(os.environ.get('PHOTO_SPP','18')));s.render.resolution_percentage=int(100*(T or w));s.view_settings.exposure=c.get('exp',exposure)
+        an=bool(c.get('anim'));nk=c.get('nk',48) if an else c.get('keys',4);w=float(os.environ.get('PHOTO_AW','.5')) if an else float(os.environ.get('PHOTO_W','.667'));s.cycles.samples=min(c.get('spp',spp),12 if an else int(os.environ.get('PHOTO_SPP','18')));s.render.resolution_percentage=int(100*(T or w));s.view_settings.exposure=c.get('exp',exposure)
         if T:
             s.cycles.samples=int(os.environ.get('SPP',s.cycles.samples));s.render.image_settings.quality=98
             for u in us:

@@ -48,7 +48,7 @@ def pour(u,k):
         for v in st.data.vertices:v.co.x+=sx+.0008*math.sin(v.co.z*60+tm*3);v.co.y+=sy
 st=None;light('AREA',(-.35,.35,.45),(0,0,.03),7,.28,(1,.93,.82));light('AREA',(.5,-.1,.35),(0,0,.03),2,.3,(.7,.85,1))
 import mathutils
-el=math.radians(33.2);yb=.0085+cr+.0085   # 手前のふちごしに見える底の点
+el=math.radians(30.05);yb=.028   # 手前のふちごしに見える底の点
 dv=Vector((0,-math.cos(el),math.sin(el)));B_=Vector((0,yb,fz));cp=B_+dv*.42
 pour(1,0)
 shoot('n',dict(n1=dict(exp=.1,cam=move(dict(loc=tuple(cp),to=(0,.004,fz+.030),lens=70,fstop=9,focus=.40),dict(loc=tuple(cp),to=(0,.004,fz+.030),lens=70,fstop=9,focus=.40)),vcam=move(dict(loc=tuple(cp),to=(0,.004,fz+.030),lens=70,fstop=9,focus=.40),dict(loc=tuple(cp),to=(0,.004,fz+.030),lens=70,fstop=9,focus=.40)),nk=48,anim=True,pre=pour)),spp=48)
