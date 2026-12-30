@@ -36,7 +36,7 @@ static inline float cdens(const float*p,float z,int fine){float o=0;
 static float march(const float*o,const float*d,float t0,float tm,float*q){float t=t0,pt=t0;for(int i=0;i<900&&t<tm;i++){float p[3]={o[0]+d[0]*t,o[1]+d[1]*t,o[2]+d[2]*t};float a=alt(p);if(a>3.80f&&d[2]>0)return -1;float h=a>3.79f?3.78f:hg_(p[0],p[1]);if(a<=h){float l=pt,r=t;for(int k=0;k<9;k++){float m=.5f*(l+r);float s[3]={o[0]+d[0]*m,o[1]+d[1]*m,o[2]+d[2]*m};if(alt(s)<=hg_(s[0],s[1]))r=m;else l=m;}t=r;for(int n=0;n<3;n++)q[n]=o[n]+d[n]*t;return t;}pt=t;t+=MAX(.002f+t*.0007f,(a-h)*.62f);}return -1;}
 static void ground(const float*p,float t,float px,float*c,float*L,const float*dir){float x=p[0],y=p[1],z=alt(p);float w=cl((17.8f-MAX(fabsf(x),fabsf(y)))/1.2f,0,1);float gx=MIX(gx),gy=MIX(gy),c1=MIX(c1),c2=MIX(c2);
   float ft=t*px; // 1画素の大きさ km
-  float n1=smp(N3,x*.31f,y*.31f,.3f),n2=smp(N3,x*1.7f,y*1.7f,.6f),n3=smp(N3,x*8.3f,y*8.3f,z*.7f),n4=smp(N4,x*31,y*31,z*9);float f3=ss(.03f,.004f,ft),f4=ss(.009f,.001f,ft);
+  float n1=smp(N3,x*.31f,y*.31f,.3f),n2=smp(N3,x*1.7f,y*1.7f,.6f);float wx=x+(n1-.3f)*2.1f+(n2-.3f)*.45f,wy=y+(n2-.3f)*.5f-(n1-.3f)*1.4f,rx=wx*.83f-wy*.56f,ry=wx*.56f+wy*.83f;float n3=smp(N3,wx*8.3f,wy*8.3f,z*.7f)*.6f+smp(N3,rx*5.1f,ry*5.1f,z*.5f+.3f)*.4f,n4=smp(N4,wx*31,wy*31,z*9)*.55f+smp(N4,rx*19,ry*19,z*7)*.45f;float f3=ss(.03f,.004f,ft),f4=ss(.009f,.001f,ft);
   float sl=sqrtf(gx*gx+gy*gy);float az=atan2f(y,x);float rad=smp(N3,az*3.1f,sqrtf(x*x+y*y)*.05f,.5f)-.45f; // 放射状のすじ
   float s=(z-K.snl)*1.25f+c1*22+c2*4.5f+(n1-.45f)*.9f+(n2-.45f)*.7f+rad*1.4f+(n3-.45f)*.5f*f3+(n4-.5f)*.3f*f4;s-=MAX(0,sl-.70f)*2.2f*K.rock+MAX(0,-c1)*16*K.rock;s=ss(-.12f,.30f,s);
   float fo=ss(2.55f,2.15f,z+(n2-.5f)*.7f+(n1-.5f)*.4f);float tr=.55f+.9f*(n3-.45f)*2*f3+.7f*(n4-.5f)*f4+(n2-.45f)*.6f;tr=cl(tr*1.15f-.1f,.12f,1.9f);
@@ -44,7 +44,7 @@ static void ground(const float*p,float t,float px,float*c,float*L,const float*di
   float A[3];for(int n=0;n<3;n++){float a=g[n]*(.6f+.8f*n2);a+=(F[n]*tr-a)*fo;a+=(P[n]*(.6f+.8f*n3)-a)*pl*.7f;A[n]=a;}
   s*=1-.93f*fo*ss(.0f,1.f,1.3f-n3*.5f);
   float W[3]={.86f,.88f,.92f};for(int n=0;n<3;n++)A[n]+=(W[n]-A[n])*s;
-  float b=(.35f+.65f*(1-s));float e=.004f;float q1=(smp(N3,(x+e)*8.3f,y*8.3f,z*.7f)-n3)/e*.008f*f3,q2=(smp(N3,x*8.3f,(y+e)*8.3f,z*.7f)-n3)/e*.008f*f3;gx+=q1*b;gy+=q2*b;
+  float b=(.35f+.65f*(1-s));float n30=smp(N3,x*8.3f,y*8.3f,z*.7f);float e=.004f;float q1=(smp(N3,(x+e)*8.3f,y*8.3f,z*.7f)-n30)/e*.008f*f3,q2=(smp(N3,x*8.3f,(y+e)*8.3f,z*.7f)-n30)/e*.008f*f3;gx+=q1*b;gy+=q2*b;
   float N[3]={-gx,-gy,1};float l=1/sqrtf(gx*gx+gy*gy+1);for(int n=0;n<3;n++)N[n]*=l;
   float nl=N[0]*K.sun[0]+N[1]*K.sun[1]+N[2]*K.sun[2];float li=lit(x,y,z+.004f);*L=li;
   float D_=MAX(0,nl)*(1-s)+s*(MAX(0,nl+.06f)/1.06f);float ao=cl(1-MAX(0,c2)*3.2f-MAX(0,c1)*14,.35f,1);float I[3];irr(N,I);
