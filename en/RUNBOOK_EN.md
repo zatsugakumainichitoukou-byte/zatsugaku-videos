@@ -40,6 +40,9 @@
 - できた声は faster-whisper（small、language='en'）で文字に戻して台本と照らし、ずれた行は直す。
 - サムネ：英語で4〜6語の大きな文字（例："WHY 1 MINUTE = SORRY?"）。
 
+- **投稿前の検査（必ず。毛糸さんの了承 2026-12-31）**：`python3 pipeline/check_video.py <本編.mp4> <ショート.mp4>`。「要確認」の静止画を Read で見て、RUNBOOK.md 第3.5章の決まりで直すか残すかを決める（この章だけは RUNBOOK.md を読んでよい）。検査が済むまで upload ブランチに置かない。例：2027-01-03 のショートは、書き出した動画で絵が全部消えて背景だけになっていた。
+- 報告に1行「検査：問題なし」または「検査：◯◯を直した／残した（理由）」と書く。
+
 ## 4. 公開用URL
 孤立ブランチ `en-upload-YYYYMMDD` に `long.mp4`・`short.mp4`・`thumb.jpg` だけをコミットして push。URL は `https://raw.githubusercontent.com/zatsugakumainichitoukou-byte/zatsugaku-videos/en-upload-YYYYMMDD/<ファイル名>`。
 
