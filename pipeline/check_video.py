@@ -35,7 +35,8 @@ def check(f):
     if abs(s['video']-s['audio'])>1:bad.append((f"映像{s['video']:.1f}秒と音{s['audio']:.1f}秒の長さがずれている",min(s.values()),max(s.values())))
     L=ff(f,f'[0:v:0]scale=480:-2,split[a][b];[a]blackdetect=d={BLACK}:pix_th=0.01:pic_th=0.94[x];[b]freezedetect=n=-60dB:d={FREEZE}[y];[0:a:0]silencedetect=n=-50dB:d={SILENT}[z]','xyz')
     # 題名と字幕の間だけを見て、物の輪かくがあるかを調べる
-    M=ff(f,f'[0:v:0]scale=480:-2,crop=iw:'trunc(ih*if(gt(iw,ih),0.58,0.36)/2)*2':0:'ih*if(gt(iw,ih),0.18,0.24)',edgedetect=low=0.04:high=0.08,blackdetect=d={EMPTY}:pix_th=0.2:pic_th=0.9995[x]','x')
+    M=ff(f,"[0:v:0]scale=480:-2,crop=iw:'trunc(ih*if(gt(iw,ih),0.58,0.36)/2)*2':0:'ih*if(gt(iw,ih),0.18,0.24)',"
+        f"edgedetect=low=0.04:high=0.08,blackdetect=d={EMPTY}:pix_th=0.2:pic_th=0.9995[x]",'x')
     for k,l in(('黒い画面',L),('絵が空っぽ（背景だけ）',M)):
         for m in re.finditer(r'black_start:([\d.]+) black_end:([\d.]+)',l):bad.append((k,float(m[1]),float(m[2])))
     for a,b in spans(L,'freeze_start','freeze_end',s['video']):bad.append(('固まった画面',a,b))
