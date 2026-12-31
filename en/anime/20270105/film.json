@@ -1,0 +1,1213 @@
+{
+ "lang": "en",
+ "voices": {
+  "N": "en_w",
+  "T": "t2en"
+ },
+ "start": 0.6,
+ "tail": 3.5,
+ "tune": 5,
+ "lines": [
+  {
+   "id": "o1",
+   "who": "N",
+   "say": "On a quiet street in Japan, late at night, one thing is still awake. A glowing box full of drinks."
+  },
+  {
+   "id": "o2",
+   "who": "T",
+   "say": "A vending machine! There's one on every corner!",
+   "after": 0.4
+  },
+  {
+   "id": "o3",
+   "who": "N",
+   "say": "On street corners, in train stations, on mountain roads, even next to rice fields. Day and night, they never close."
+  },
+  {
+   "id": "o4",
+   "who": "N",
+   "say": "So why are there vending machines everywhere in Japan?",
+   "after": 0.5
+  },
+  {
+   "id": "o5",
+   "who": "T",
+   "say": "Because people get thirsty? Easy!",
+   "after": 0.4
+  },
+  {
+   "id": "o6",
+   "who": "N",
+   "say": "Everyone gets thirsty. But few countries have this many machines on the street. To find out why, let's follow the machines back in time."
+  },
+  {
+   "id": "o7",
+   "who": "N",
+   "say": "We'll visit an ancient temple, a sake brewery, a juice fountain, a frozen highway, and a city hall that keeps drinks for a disaster."
+  },
+  {
+   "id": "o8",
+   "who": "T",
+   "say": "Sake? From a machine? Okay, I'm coming!",
+   "after": 1.0
+  },
+  {
+   "id": "a1",
+   "who": "N",
+   "say": "First clue. Let's count. At the end of twenty oh six, Japan had about five point five million machines.",
+   "cap": "First clue. Let's count. At the end of 2006, Japan had about 5.5 million machines."
+  },
+  {
+   "id": "a2",
+   "who": "N",
+   "say": "That number includes other coin machines that sell services, not goods. Vending machines alone were about four point three million.",
+   "cap": "That number includes other coin machines that sell services, not goods. Vending machines alone were about 4.3 million."
+  },
+  {
+   "id": "a3",
+   "who": "N",
+   "say": "That's about one vending machine for every thirty people.",
+   "cap": "That's about one vending machine for every 30 people."
+  },
+  {
+   "id": "a4",
+   "who": "T",
+   "say": "One for every thirty people? That's my whole class!",
+   "cap": "One for every 30 people? That's my whole class!",
+   "after": 0.4
+  },
+  {
+   "id": "a5",
+   "who": "N",
+   "say": "And more than half of them sell drinks."
+  },
+  {
+   "id": "a5b",
+   "who": "N",
+   "say": "In Japanese, a vending machine is called jidohanbaiki. Most people just say jihanki."
+  },
+  {
+   "id": "a6",
+   "who": "N",
+   "say": "The numbers have come down since then. At the end of twenty twenty-three, there were about three point nine million machines in all.",
+   "cap": "The numbers have come down since then. At the end of 2023, there were about 3.9 million machines in all."
+  },
+  {
+   "id": "a7",
+   "who": "N",
+   "say": "About two point two million of them were drink machines. Still a huge number.",
+   "cap": "About 2.2 million of them were drink machines. Still a huge number.",
+   "after": 1.0
+  },
+  {
+   "id": "b1",
+   "who": "N",
+   "say": "Second clue. But Japan didn't invent the vending machine. For that, we go back more than two thousand years, to Alexandria in Egypt."
+  },
+  {
+   "id": "b2",
+   "who": "N",
+   "say": "At a temple there, people could drop in a coin, and get a little holy water."
+  },
+  {
+   "id": "b3",
+   "who": "N",
+   "say": "The coin fell onto a small plate. The plate tipped like a seesaw, and opened a valve. Then the water ran out."
+  },
+  {
+   "id": "b4",
+   "who": "T",
+   "say": "A vending machine for holy water? Two thousand years ago?",
+   "after": 0.4
+  },
+  {
+   "id": "b5",
+   "who": "N",
+   "say": "Yes. The engineer Hero of Alexandria wrote about it in a book. But no one knows if he invented it, or if it came from his teacher."
+  },
+  {
+   "id": "b6",
+   "who": "N",
+   "say": "So how did the vending machine get to Japan? Let's jump to the eighteen eighties.",
+   "cap": "So how did the vending machine get to Japan? Let's jump to the 1880s.",
+   "after": 1.0
+  },
+  {
+   "id": "c1",
+   "who": "N",
+   "say": "Third clue. In eighteen eighty-eight, an inventor named Tawaraya Koshichi applied for a patent for a machine that sold tobacco and other goods.",
+   "cap": "Third clue. In 1888, an inventor named Tawaraya Kōshichi applied for a patent for a machine that sold tobacco and other goods."
+  },
+  {
+   "id": "c2",
+   "who": "N",
+   "say": "It even gave your coin back when it was sold out. But it was never put to use."
+  },
+  {
+   "id": "c3",
+   "who": "T",
+   "say": "Never used? Poor Tawaraya!",
+   "after": 0.4
+  },
+  {
+   "id": "c4",
+   "who": "N",
+   "say": "He didn't give up. In nineteen oh four, he built a machine that sold postage stamps and postcards.",
+   "cap": "He didn't give up. In 1904, he built a machine that sold postage stamps and postcards."
+  },
+  {
+   "id": "c5",
+   "who": "N",
+   "say": "It was a wooden box, about seventy-two centimeters tall, and it was built into a mailbox. A stamp cost three sen, and a postcard, one and a half sen.",
+   "cap": "It was a wooden box, about 72 cm tall, and it was built into a mailbox. A stamp cost 3 sen, and a postcard, 1.5 sen."
+  },
+  {
+   "id": "c5b",
+   "who": "N",
+   "say": "So you could buy a stamp, stick it on, and post your letter, all at the same box."
+  },
+  {
+   "id": "c6",
+   "who": "N",
+   "say": "Today it is known as Japan's oldest vending machine. But the first drink machine in Japan sold something very different.",
+   "after": 1.0
+  },
+  {
+   "id": "d1",
+   "who": "N",
+   "say": "Fourth clue. Go north to Ninohe, in Iwate Prefecture. In nineteen eighty-seven, an old machine was found at a sake brewery.",
+   "cap": "Fourth clue. Go north to Ninohe, in Iwate Prefecture. In 1987, an old machine was found at a sake brewery."
+  },
+  {
+   "id": "d2",
+   "who": "N",
+   "say": "It is thought to be from around the year nineteen twelve. And it sold sake.",
+   "cap": "It is thought to be from around the year 1912. And it sold sake."
+  },
+  {
+   "id": "d3",
+   "who": "T",
+   "say": "Wait. The first drink machine sold sake?",
+   "after": 0.4,
+   "seed": 2
+  },
+  {
+   "id": "d4",
+   "who": "N",
+   "say": "Yes. You put in a five sen coin, and out came one go of sake. That's about one hundred and eighty milliliters.",
+   "cap": "Yes. You put in a 5-sen coin, and out came one gō of sake. That's about 180 milliliters."
+  },
+  {
+   "id": "d5",
+   "who": "N",
+   "say": "But you had to be patient. Filling the cup took about thirty-five seconds.",
+   "cap": "But you had to be patient. Filling the cup took about 35 seconds."
+  },
+  {
+   "id": "d6",
+   "who": "T",
+   "say": "Thirty-five seconds is a long time to wait!",
+   "cap": "35 seconds is a long time to wait!",
+   "after": 0.4
+  },
+  {
+   "id": "d7",
+   "who": "N",
+   "say": "It's now kept at a history museum in Ninohe, as Japan's first drink vending machine.",
+   "after": 1.0
+  },
+  {
+   "id": "e1",
+   "who": "N",
+   "say": "Fifth clue. October nineteen fifty-seven. A company called Hoshizaki starts selling a new kind of juice machine.",
+   "cap": "Fifth clue. October 1957. A company called Hoshizaki starts selling a new kind of juice machine."
+  },
+  {
+   "id": "e2",
+   "who": "N",
+   "say": "On top, there was a little fountain of juice, splashing inside a clear dome, so everyone could see it."
+  },
+  {
+   "id": "e3",
+   "who": "N",
+   "say": "It was the first vending machine in Japan with a cooling system. One cup of juice cost ten yen.",
+   "cap": "It was the first vending machine in Japan with a cooling system. One cup of juice cost 10 yen."
+  },
+  {
+   "id": "e4",
+   "who": "T",
+   "say": "A juice fountain! I'd buy one just to watch it.",
+   "after": 0.4
+  },
+  {
+   "id": "e4b",
+   "who": "N",
+   "say": "And four years later, in nineteen sixty-one, another fountain machine appeared. Its name was Oasis.",
+   "cap": "And four years later, in 1961, another fountain machine appeared. Its name was Oasis."
+  },
+  {
+   "id": "e5",
+   "who": "N",
+   "say": "Japan was also getting the right coins. A one hundred yen coin came out in nineteen fifty-seven, and by nineteen fifty-nine, there were new one hundred, fifty and ten yen coins.",
+   "cap": "Japan was also getting the right coins. A 100-yen coin came out in 1957, and by 1959, there were new 100, 50 and 10-yen coins.",
+   "after": 1.0
+  },
+  {
+   "id": "f1",
+   "who": "N",
+   "say": "Sixth clue. In nineteen sixty-two, Coca-Cola started putting its vending machines across Japan.",
+   "cap": "Sixth clue. In 1962, Coca-Cola started putting its vending machines across Japan."
+  },
+  {
+   "id": "f2",
+   "who": "N",
+   "say": "In that first year, eight hundred and eighty machines were set up around the country, selling cold drinks in glass bottles.",
+   "cap": "In that first year, 880 machines were set up around the country, selling cold drinks in glass bottles."
+  },
+  {
+   "id": "f2b",
+   "who": "N",
+   "say": "They were made in Japan by Mitsubishi Heavy Industries, together with an American maker called Vendo."
+  },
+  {
+   "id": "f3",
+   "who": "N",
+   "say": "Other drink companies followed. And from nineteen sixty-seven to nineteen seventy-three, the number of drink machines grew by about forty-eight percent a year, on average.",
+   "cap": "Other drink companies followed. And from 1967 to 1973, the number of drink machines grew by about 48% a year, on average."
+  },
+  {
+   "id": "f4",
+   "who": "T",
+   "say": "Forty-eight percent every year? That's crazy fast!",
+   "cap": "48% every year? That's crazy fast!",
+   "after": 0.4
+  },
+  {
+   "id": "f4b",
+   "who": "N",
+   "say": "In nineteen seventy, the first machines for cans arrived. At first, there were just thirty-seven of them.",
+   "cap": "In 1970, the first machines for cans arrived. At first, there were just 37 of them."
+  },
+  {
+   "id": "f5",
+   "who": "N",
+   "say": "And soon, the drinks inside began to change. The next one started with a man who couldn't finish his coffee.",
+   "after": 1.0
+  },
+  {
+   "id": "g1",
+   "who": "N",
+   "say": "Seventh clue. Tadao Ueshima, the founder of the coffee company UCC, was at a station kiosk, drinking milk coffee from a glass bottle.",
+   "cap": "Seventh clue. Tadao Ueshima, the founder of the coffee company UCC, was at a station kiosk, drinking milk coffee from a glass bottle."
+  },
+  {
+   "id": "g2",
+   "who": "N",
+   "say": "He had no time to finish it. And in those days, you had to give the bottle back. What a waste, he thought."
+  },
+  {
+   "id": "g3",
+   "who": "T",
+   "say": "So he wanted coffee he could take with him!",
+   "after": 0.4
+  },
+  {
+   "id": "g4",
+   "who": "N",
+   "say": "Exactly. In nineteen sixty-nine, UCC put milk coffee in a can. It's called the world's first canned coffee.",
+   "cap": "Exactly. In 1969, UCC put milk coffee in a can. It's called the world's first canned coffee."
+  },
+  {
+   "id": "g5",
+   "who": "N",
+   "say": "Then, at the Osaka Expo in nineteen seventy, the company sold chilled cans, and they became a huge hit.",
+   "cap": "Then, at the Osaka Expo in 1970, the company sold chilled cans, and they became a huge hit."
+  },
+  {
+   "id": "g5b",
+   "who": "N",
+   "say": "That milk coffee is still sold today. By twenty eighteen, about fifteen billion cans had been sold.",
+   "cap": "That milk coffee is still sold today. By 2018, about 15 billion cans had been sold."
+  },
+  {
+   "id": "g6",
+   "who": "N",
+   "say": "Cold coffee in a can was great in summer. But what about winter?",
+   "after": 1.0
+  },
+  {
+   "id": "h1",
+   "who": "N",
+   "say": "Eighth clue. A cold winter day, at a rest area on a highway. A drinks company called Pokka had an idea."
+  },
+  {
+   "id": "h1b",
+   "who": "N",
+   "say": "Pokka had started selling its own canned coffee in nineteen seventy-two. But in winter, people wanted it hot.",
+   "cap": "Pokka had started selling its own canned coffee in 1972. But in winter, people wanted it hot."
+  },
+  {
+   "id": "h2",
+   "who": "N",
+   "say": "In nineteen seventy-three, Pokka developed vending machines that could sell hot canned drinks. They're said to be the first in the world.",
+   "cap": "In 1973, Pokka developed vending machines that could sell hot canned drinks. They're said to be the first in the world."
+  },
+  {
+   "id": "h3",
+   "who": "N",
+   "say": "The first hot canned coffee machine is said to have stood at the Yoro rest area, on the Meishin Expressway."
+  },
+  {
+   "id": "h4",
+   "who": "T",
+   "say": "Hot coffee, from a machine, in a can? In winter, that's magic!",
+   "after": 0.4
+  },
+  {
+   "id": "h5",
+   "who": "N",
+   "say": "At first, one machine was either hot or cold, switched by the season. Then came machines with two rooms inside. One warm, one cold."
+  },
+  {
+   "id": "h6",
+   "who": "N",
+   "say": "That's why today, one machine sells both. Look at the labels. Red means hot. Blue means cold.",
+   "after": 1.0
+  },
+  {
+   "id": "k1",
+   "who": "N",
+   "say": "Ninth clue. City hall in Ageo, Saitama, in March twenty oh three. A special machine is set up here.",
+   "cap": "Ninth clue. City hall in Ageo, Saitama, in March 2003. A special machine is set up here."
+  },
+  {
+   "id": "k2",
+   "who": "N",
+   "say": "It's called a disaster support vending machine. On a normal day, it sells drinks like any other."
+  },
+  {
+   "id": "k3",
+   "who": "N",
+   "say": "But when a disaster hits, it can be switched to give its drinks away for free."
+  },
+  {
+   "id": "k4",
+   "who": "T",
+   "say": "Free drinks? From a vending machine?",
+   "after": 0.4
+  },
+  {
+   "id": "k5",
+   "who": "N",
+   "say": "By the end of twenty twelve, Coca-Cola alone had about eight thousand of these machines across Japan.",
+   "cap": "By the end of 2012, Coca-Cola alone had about 8,000 of these machines across Japan."
+  },
+  {
+   "id": "k5b",
+   "who": "N",
+   "say": "After the Great East Japan Earthquake in twenty eleven, more than four hundred of them gave away over eighty-eight thousand free drinks.",
+   "cap": "After the Great East Japan Earthquake in 2011, more than 400 of them gave away over 88,000 free drinks.",
+   "after": 1.0
+  },
+  {
+   "id": "p1",
+   "who": "N",
+   "say": "Tenth clue. But all those machines need electricity. Keeping drinks cold on a hot summer afternoon uses a lot of power."
+  },
+  {
+   "id": "p2",
+   "who": "N",
+   "say": "So in twenty thirteen, Coca-Cola in Japan brought in the peak shift vending machine.",
+   "cap": "So in 2013, Coca-Cola in Japan brought in the peak shift vending machine."
+  },
+  {
+   "id": "p3",
+   "who": "N",
+   "say": "In summer, it can stop cooling for up to sixteen hours a day, and still sell cold drinks all day long.",
+   "cap": "In summer, it can stop cooling for up to 16 hours a day, and still sell cold drinks all day long."
+  },
+  {
+   "id": "p4",
+   "who": "T",
+   "say": "How? Does it keep the cold inside, like a cooler box?",
+   "after": 0.4
+  },
+  {
+   "id": "p5",
+   "who": "N",
+   "say": "It cools all the drinks at night, when there's more power to spare. Better insulation keeps them cold through the day."
+  },
+  {
+   "id": "p5b",
+   "who": "N",
+   "say": "Some machines even reuse the heat from cooling, to warm up the hot coffee next to it."
+  },
+  {
+   "id": "p6",
+   "who": "N",
+   "say": "And by twenty fifteen, Japan's machines used about seventy percent less power than twenty years before.",
+   "cap": "And by 2015, Japan's machines used about 70% less power than twenty years before.",
+   "after": 1.0
+  },
+  {
+   "id": "m1",
+   "who": "N",
+   "say": "Now, back to our big question. Why are there vending machines everywhere in Japan?"
+  },
+  {
+   "id": "m2",
+   "who": "N",
+   "say": "Think about what a vending machine really is. It's a box full of drinks and cash, standing alone on the street, all night long."
+  },
+  {
+   "id": "m3",
+   "who": "T",
+   "say": "In some places, wouldn't someone just break it open?",
+   "after": 0.4
+  },
+  {
+   "id": "m4",
+   "who": "N",
+   "say": "In Japan, that rarely happens. The machines are rarely broken into, so they can stand almost anywhere.",
+   "after": 0.6
+  },
+  {
+   "id": "m5",
+   "who": "N",
+   "say": "In fact, some people see them as a symbol of how safe the country is."
+  },
+  {
+   "id": "m5b",
+   "who": "N",
+   "say": "One Japanese history of these machines calls it trust. Trust between the people and the machines."
+  },
+  {
+   "id": "m6",
+   "who": "T",
+   "say": "So the machines are everywhere, because Japan is safe!",
+   "after": 0.4
+  },
+  {
+   "id": "m7",
+   "who": "N",
+   "say": "That's the base. Then, for more than a hundred years, Japan kept giving them new jobs."
+  },
+  {
+   "id": "m8",
+   "who": "N",
+   "say": "Stamps, sake, juice fountains, canned coffee, hot drinks in winter, free drinks in a disaster. Each idea gave people another reason to use them."
+  },
+  {
+   "id": "m9",
+   "who": "N",
+   "say": "So here's the answer. Japan's streets are safe enough to leave a box of cash outside all night, and Japan kept inventing new ways to use that box.",
+   "after": 1.0
+  },
+  {
+   "id": "z1",
+   "who": "N",
+   "say": "So next time you're in Japan, and it's late, and you're cold, look for the glow on the corner."
+  },
+  {
+   "id": "z2",
+   "who": "N",
+   "say": "Press the button with the red label, and you'll get a hot can, from more than a century of good ideas."
+  },
+  {
+   "id": "z3",
+   "who": "T",
+   "say": "I'll take a hot milk coffee, please!",
+   "after": 0.6
+  },
+  {
+   "id": "z4",
+   "who": "N",
+   "say": "Thanks for watching Taro Explains Japan. See you tomorrow!"
+  }
+ ],
+ "music": [
+  [
+   0,
+   "mystery"
+  ],
+  [
+   "o4",
+   "hush"
+  ],
+  [
+   "o6",
+   "playful"
+  ],
+  [
+   "a1",
+   "gentle"
+  ],
+  [
+   "a4",
+   "playful"
+  ],
+  [
+   "a6",
+   "wonder"
+  ],
+  [
+   "b1",
+   "mystery"
+  ],
+  [
+   "b4",
+   "playful"
+  ],
+  [
+   "b6",
+   "drive"
+  ],
+  [
+   "c1",
+   "wa"
+  ],
+  [
+   "c3",
+   "sad"
+  ],
+  [
+   "c4",
+   "gentle"
+  ],
+  [
+   "d1",
+   "wa"
+  ],
+  [
+   "d3",
+   "playful"
+  ],
+  [
+   "d7",
+   "gentle"
+  ],
+  [
+   "e1",
+   "bright"
+  ],
+  [
+   "e4",
+   "playful"
+  ],
+  [
+   "e5",
+   "gentle"
+  ],
+  [
+   "f1",
+   "drive"
+  ],
+  [
+   "f4",
+   "playful"
+  ],
+  [
+   "f5",
+   "mystery"
+  ],
+  [
+   "g1",
+   "gentle"
+  ],
+  [
+   "g3",
+   "playful"
+  ],
+  [
+   "g5",
+   "festive"
+  ],
+  [
+   "g6",
+   "hush"
+  ],
+  [
+   "h1",
+   "wonder"
+  ],
+  [
+   "h4",
+   "playful"
+  ],
+  [
+   "h5",
+   "bright"
+  ],
+  [
+   "k1",
+   "tension"
+  ],
+  [
+   "k4",
+   "playful"
+  ],
+  [
+   "k5",
+   "grand"
+  ],
+  [
+   "p1",
+   "mystery"
+  ],
+  [
+   "p4",
+   "playful"
+  ],
+  [
+   "p6",
+   "gentle"
+  ],
+  [
+   "m1",
+   "mystery"
+  ],
+  [
+   "m4",
+   "hush"
+  ],
+  [
+   "m6",
+   "grand"
+  ],
+  [
+   "m9",
+   "wonder"
+  ],
+  [
+   "z1",
+   "finale"
+  ]
+ ],
+ "sfx": [
+  [
+   "o2",
+   "boing",
+   0.6
+  ],
+  [
+   "o4+.3",
+   "whoosh",
+   0.5
+  ],
+  [
+   "o8",
+   "pop",
+   0.5
+  ],
+  [
+   "a1+.5",
+   "ping",
+   0.4
+  ],
+  [
+   "a4",
+   "boing",
+   0.5
+  ],
+  [
+   "b1+1",
+   "whoosh",
+   0.5
+  ],
+  [
+   "b3+1",
+   "ping",
+   0.5
+  ],
+  [
+   "b4",
+   "boing",
+   0.5
+  ],
+  [
+   "c1+1",
+   "tick",
+   0.4
+  ],
+  [
+   "c3",
+   "wrong",
+   0.4
+  ],
+  [
+   "c4+1",
+   "sparkle",
+   0.5
+  ],
+  [
+   "d1+1",
+   "knock",
+   0.4
+  ],
+  [
+   "d3",
+   "boing",
+   0.6
+  ],
+  [
+   "d4+1",
+   "ping",
+   0.5
+  ],
+  [
+   "d6",
+   "pop",
+   0.5
+  ],
+  [
+   "e2",
+   "splash",
+   0.5
+  ],
+  [
+   "e4",
+   "pop",
+   0.5
+  ],
+  [
+   "f1+1",
+   "whoosh",
+   0.5
+  ],
+  [
+   "f4",
+   "boing",
+   0.6
+  ],
+  [
+   "g2",
+   "wrong",
+   0.4
+  ],
+  [
+   "g3",
+   "pop",
+   0.5
+  ],
+  [
+   "g5+1",
+   "sparkle",
+   0.5
+  ],
+  [
+   "h2+1",
+   "bell",
+   0.5
+  ],
+  [
+   "h4",
+   "boing",
+   0.6
+  ],
+  [
+   "h6",
+   "ping",
+   0.5
+  ],
+  [
+   "k1+1",
+   "drum",
+   0.5
+  ],
+  [
+   "k4",
+   "boing",
+   0.5
+  ],
+  [
+   "p3+1",
+   "tick",
+   0.4
+  ],
+  [
+   "p4",
+   "pop",
+   0.5
+  ],
+  [
+   "m4",
+   "bell",
+   0.5
+  ],
+  [
+   "m6",
+   "correct",
+   0.6
+  ],
+  [
+   "m9+2",
+   "sparkle",
+   0.6
+  ],
+  [
+   "z3",
+   "pop",
+   0.5
+  ],
+  [
+   "z4",
+   "bell",
+   0.5
+  ]
+ ],
+ "ambient": [
+  [
+   "o1",
+   "o8$",
+   "wind"
+  ],
+  [
+   "b1",
+   "b6$",
+   "wind"
+  ],
+  [
+   "c1",
+   "c6$",
+   "birds"
+  ],
+  [
+   "d1",
+   "d7$",
+   "room"
+  ],
+  [
+   "e1",
+   "e5$",
+   "room"
+  ],
+  [
+   "f1",
+   "f5$",
+   "birds"
+  ],
+  [
+   "g1",
+   "g6$",
+   "room"
+  ],
+  [
+   "h1",
+   "h6$",
+   "wind"
+  ],
+  [
+   "k1",
+   "k5b$",
+   "birds"
+  ],
+  [
+   "p1",
+   "p6$",
+   "birds"
+  ],
+  [
+   "z1",
+   "z4$",
+   "wind"
+  ]
+ ],
+ "verticals": {
+  "short": {
+   "title": [
+    "Japan's First Drink",
+    "Machine Sold Sake"
+   ],
+   "music": [
+    [
+     0,
+     "mystery"
+    ],
+    [
+     "s2",
+     "playful"
+    ],
+    [
+     "s3",
+     "wa"
+    ],
+    [
+     "s5",
+     "playful"
+    ],
+    [
+     "s7",
+     "gentle"
+    ],
+    [
+     "s8",
+     "grand"
+    ]
+   ],
+   "sfx": [
+    [
+     "s1+1",
+     "ping",
+     0.5
+    ],
+    [
+     "s2",
+     "boing",
+     0.6
+    ],
+    [
+     "s4+1",
+     "ping",
+     0.5
+    ],
+    [
+     "s5",
+     "pop",
+     0.5
+    ],
+    [
+     "s8",
+     "sparkle",
+     0.5
+    ]
+   ],
+   "lines": [
+    {
+     "id": "s1",
+     "who": "N",
+     "say": "Japan's very first drink vending machine didn't sell water, or juice. It sold sake.",
+     "cap": "Japan's first|drink machine|didn't sell water.|It sold sake.",
+     "at": "d2",
+     "rate": 1,
+     "cam0": [
+      88,
+      6,
+      7,
+      799,
+      1.8,
+      -2.6,
+      58
+     ],
+     "cam1": [
+      94,
+      6,
+      6,
+      799,
+      1.8,
+      -2.6,
+      58
+     ]
+    },
+    {
+     "id": "s2",
+     "who": "T",
+     "say": "Wait, really? Sake?",
+     "cap": "Wait, really?|Sake?",
+     "at": "d3",
+     "rate": 1,
+     "cam0": [
+      121,
+      6,
+      5.5,
+      803.2,
+      2.05,
+      2.2,
+      52
+     ],
+     "cam1": [
+      129,
+      6,
+      5,
+      803.2,
+      2.05,
+      2.2,
+      52
+     ]
+    },
+    {
+     "id": "s3",
+     "who": "N",
+     "say": "It was found in nineteen eighty-seven, at a sake brewery in Ninohe, in northern Japan. It's thought to be from around nineteen twelve.",
+     "cap": "Found in 1987|at a sake brewery|in Ninohe, Iwate.|From around 1912.",
+     "at": "d1",
+     "rate": 1,
+     "cam0": [
+      90,
+      12,
+      20,
+      800,
+      3.6,
+      -5,
+      62
+     ],
+     "cam1": [
+      84,
+      10,
+      16,
+      800,
+      3,
+      -4,
+      62
+     ]
+    },
+    {
+     "id": "s4",
+     "who": "N",
+     "say": "You put in a five sen coin, and out came one go of sake, about one hundred and eighty milliliters.",
+     "cap": "Put in a 5-sen coin,|get one gō of sake:|about 180 ml.",
+     "at": "d4",
+     "rate": 1,
+     "cam0": [
+      95,
+      10,
+      5,
+      799,
+      1.2,
+      -2.4,
+      56
+     ],
+     "cam1": [
+      88,
+      14,
+      4,
+      799,
+      1,
+      -2.3,
+      56
+     ]
+    },
+    {
+     "id": "s5",
+     "who": "N",
+     "say": "But filling the cup took about thirty-five seconds.",
+     "cap": "Filling the cup|took about|35 seconds.",
+     "at": "d5",
+     "rate": 1,
+     "cam0": [
+      80,
+      14,
+      4.2,
+      799,
+      0.8,
+      -2.3,
+      56
+     ],
+     "cam1": [
+      90,
+      12,
+      3.8,
+      799,
+      0.8,
+      -2.3,
+      56
+     ]
+    },
+    {
+     "id": "s6",
+     "who": "T",
+     "say": "Thirty-five seconds is a long time to wait!",
+     "cap": "35 seconds|is a long wait!",
+     "at": "d6",
+     "rate": 1,
+     "cam0": [
+      125,
+      6,
+      5.5,
+      803.2,
+      2.05,
+      2.2,
+      52
+     ],
+     "cam1": [
+      117,
+      6,
+      5,
+      803.2,
+      2.05,
+      2.2,
+      52
+     ]
+    },
+    {
+     "id": "s7",
+     "who": "N",
+     "say": "Today it's kept at a history museum in Ninohe, as Japan's first drink vending machine.",
+     "cap": "Today it's kept|at a museum|in Ninohe.",
+     "at": "d7",
+     "rate": 1,
+     "cam0": [
+      100,
+      10,
+      14,
+      800,
+      2.6,
+      -3,
+      62
+     ],
+     "cam1": [
+      92,
+      8,
+      12,
+      800,
+      2.6,
+      -3,
+      62
+     ]
+    },
+    {
+     "id": "s7b",
+     "who": "N",
+     "say": "And Japan's oldest vending machine of all? It's from nineteen oh four, and it sold stamps and postcards.",
+     "cap": "Japan's oldest|vending machine?|1904.|It sold stamps|and postcards.",
+     "at": "c5",
+     "rate": 1,
+     "cam0": [
+      92,
+      6,
+      8,
+      599,
+      2.8,
+      -3,
+      58
+     ],
+     "cam1": [
+      100,
+      10,
+      9,
+      599,
+      3,
+      -2.4,
+      58
+     ]
+    },
+    {
+     "id": "s8",
+     "who": "N",
+     "say": "Why are there vending machines everywhere in Japan? The full story is on our channel.",
+     "cap": "Why are vending|machines everywhere|in Japan?|Full story|on our channel.",
+     "at": "m4",
+     "rate": 1,
+     "cam0": [
+      88,
+      4,
+      16,
+      2200,
+      3.8,
+      -2.8,
+      62
+     ],
+     "cam1": [
+      94,
+      6,
+      15,
+      2200,
+      3.8,
+      -2.8,
+      62
+     ]
+    }
+   ]
+  }
+ }
+}
