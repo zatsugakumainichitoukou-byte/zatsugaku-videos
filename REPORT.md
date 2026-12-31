@@ -26,6 +26,7 @@ GitHubリポジトリ zatsugakumainichitoukou-byte/zatsugaku-videos を追加し
 - **全アニメ版の効果（2026-12-24から）**：`topics.json` の `anime` で、どの枠がアニメかがわかる。動画ごとの記録に付ける。**2027-01-10の朝の報告**で、12/24〜1/6のアニメ版の再生数・平均視聴時間・高評価の中央値を、12/8〜12/23の同じ枠（本編・19:05・21:00・リール・TikTok）と比べ、続ける・やめる・直すの提案を1つ書く（年末年始で条件が違うことも添える）。自動チューニングでは、アニメ版の動画を style と voice_preset の判断に入れない（見た目も声の速さも別物のため）。format と genre は今までどおり。
 - **映画版（2026-12-25から）**：`topics.json` の `anime` の値が `"film"` の枠は、立体の映画版（声も新しい。`voice_preset` は w1＝落ち着いた女性・w2＝明るい女性・m1＝低めの男性）。2027-01-10の比較は、平らなアニメ版（12/24）と映画版を分けて書く。声3種類の平均視聴率の差も1行で書く。
 - 前日にMetricoolで予約した投稿（YouTube本編・ショート2本・Instagram・TikTok）が公開されたかも確認し、されていなければ報告の冒頭に書く（`getScheduledPosts` に残っている／エラーになっているものがないか）。
+- `stats/live_check.json`（公開後の確認の記録。LIVE_CHECK.md）で、昨日の枠に `NG`・`未確認`・記録なしがあれば、報告の冒頭に書く。
 
 ## 3. 保存
 `stats/YYYYMMDD.json` に、期間・SNS別合計・動画ごとの数字（YouTubeは topics.json と動画ID、または公開日とタイトルで突き合わせ、その日の theme / format / style / voice_preset と、横動画かショートかを付ける）を保存し、main に push。
