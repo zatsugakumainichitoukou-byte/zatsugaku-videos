@@ -50,4 +50,7 @@ if which=='mix':c['b2']=dict(cam=move(dict(loc=(.5,-1.25,.62),to=(.15,.2,.05),le
 if which=='star':
     c['c1']=dict(cam=move(dict(loc=(-.5,-1.75,2.0),to=(-.05,.25,0),lens=58,fstop=1.5,focus=2.75),dict(loc=(.3,-1.55,1.8),to=(.05,.25,0),lens=58,fstop=1.5,focus=2.5)),vcam=move(dict(loc=(-.3,-1.7,2.5),to=(0,.2,0),lens=52,fstop=1.5,focus=3.1),dict(loc=(.2,-1.5,2.2),to=(0,.2,0),lens=52,fstop=1.5,focus=2.75)),keys=4)
     c['c2']=dict(cam=move(dict(loc=(.5,-.75,1.15),to=(.22,.15,.05),lens=64,fstop=1.8,focus=1.30),dict(loc=(.05,-.70,1.05),to=(.10,.15,.05),lens=64,fstop=1.8,focus=1.20)),vcam=move(dict(loc=(.4,-.8,1.5),to=(.2,.15,.05),lens=56,fstop=1.8,focus=1.66),dict(loc=(.05,-.75,1.35),to=(.10,.15,.05),lens=56,fstop=1.8,focus=1.5)),keys=4)
+os.environ['PHOTO_W']='.74';os.environ['PHOTO_SPP']='17'
+if VERT:
+    for q in c.values():q['keys']=3
 shoot('m',c,spp=40,exposure={'star':.35,'green':.35,'mix':.25}.get(which,.1))
