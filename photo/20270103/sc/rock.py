@@ -67,8 +67,8 @@ if which=='cliff':
     W2,H2,px2=4096,2304,.0034;C2,h2,s2=strata(W2,H2,px2*6,seed=9,T_=(9,17),amp=1.4);X,Y=np.meshgrid(np.arange(W2)*px2,np.arange(H2)*px2);X=X.astype(np.float32);Y=Y.astype(np.float32);I=col(C2*1.15,s2*.8,.2+0*C2,0*C2,vnoise(X,Y,6,24,4));cv2.imwrite(P0+'near_c.png',(np.clip(I,0,1)**(1/2.2)*255).astype(np.uint8)[...,::-1]);cv2.imwrite(P0+'near_h.png',(np.clip(.55+.16*h2,0,1)*65535).astype(np.uint16));b2=cv2.GaussianBlur(h2,(0,0),4)
     def pn(X,Z):st=cv2.remap(b2,((X+6.96)/px2).astype(np.float32),(H2-1-Z/px2).astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE);return 1.5*vnoise(X,Z*.5,.16,51,3)+.35*vnoise(X,Z*1.5,.55,52,3)-.10*(Z-2)**1+.055*st
     wall(13.92,7.83,1500,850,pn,smat(px2,.9,.045,'near',28),(13.92,7.83),(3000,6,0));field(lambda X,Y:.12*vnoise(X,Y,.4,61,4)+.30*np.clip(Y-3.6,0,9),2985,3015,-3,9,300,200,sandmat((.66,.36,.20),(.52,.27,.14),rip=.10,ramt=.3))
-    shoot('i',dict(i1=dict(cam=move(dict(loc=(-70,0,22),to=(10,420,165),lens=27),dict(loc=(20,10,30),to=(0,420,172),lens=27)),vcam=move(dict(loc=(-40,0,22),to=(0,420,180),lens=27),dict(loc=(10,10,30),to=(0,420,185),lens=27)),keys=4),
-     i2=dict(cam=move(dict(loc=(2996.6,-1.2,1.7),to=(3000.6,6,3.0),lens=30,fstop=8,focus=6),dict(loc=(2999.4,-.6,1.7),to=(3001.6,6,3.1),lens=30,fstop=8,focus=6)),keys=4),
+    shoot('i',dict(i1=dict(cam=move(dict(loc=(-70,0,22),to=(10,420,165),lens=27),dict(loc=(10,10,30),to=(-6,420,172),lens=27)),vcam=move(dict(loc=(-40,0,22),to=(0,420,180),lens=27),dict(loc=(10,10,30),to=(0,420,185),lens=27)),keys=7),
+     i2=dict(cam=move(dict(loc=(2995.8,-1.2,1.7),to=(2999.4,6,3.0),lens=30,fstop=8,focus=6),dict(loc=(2998.2,-.6,1.7),to=(3000.2,6,3.1),lens=30,fstop=8,focus=6)),keys=7),
      i3=dict(cam=move(dict(loc=(2997,2.4,2.0),to=(3001.0,5.6,2.7),lens=35,fstop=5.6,focus=3.6),dict(loc=(2998.6,2.3,2.2),to=(3002.2,5.6,2.8),lens=35,fstop=5.6,focus=3.5)),keys=4)),spp=36)
 if which=='ful':   # 単位 1=10cm
     sv=Vector((-.7,.55,.42));hdri('brown_photostudio_02','1k',.35)
