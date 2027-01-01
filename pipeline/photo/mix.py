@@ -52,8 +52,16 @@ i=0
 for a,n,g in Q.get('sfx',[]):
     if n=='drip':i+=1;put(drip(700+(i%6)*60),at(a),g)
 fx=keep+fx+S.rev(fx,2.8,250,5200,7)*.8
+def myfx(n):   # 実写版だけの音: squeak=鳴き砂 boom=砂丘のうなり thunder=近い雷 thunderfar=遠い雷
+    st=lambda a:np.stack([a,a],1)
+    if n=='squeak':q=tt(.26);f=620+170*np.sin(np.pi*q/.26);p=2*np.pi*np.cumsum(f)/SR;a=sum(np.sin(p*k)*g for k,g in((1,1),(2,.55),(3,.30),(4.02,.16)));a*=(.75+.25*np.sin(2*np.pi*62*q))*np.sin(np.pi*q/.26)**.7;return st(a)*.10+nm(F(nz(.26),900,6000))*np.sin(np.pi*q/.26)[:,None]*.05
+    if n=='boom':d=4.6;q=tt(d);f=84+2.5*np.sin(2*np.pi*.5*q);p=2*np.pi*np.cumsum(f)/SR;a=sum(np.sin(p*k+k)*g for k,g in((1,1),(2,.6),(3,.28),(4,.12)));e=np.clip(q/1.1,0,1)*np.clip((d-q)/1.6,0,1);return st(a*e*(.85+.15*np.sin(2*np.pi*5.3*q)))*.13+nm(F(nz(d),300,2600))*e[:,None]*.025
+    d=4.5;q=tt(d);a=nm(F(nz(d),35,260))*(np.exp(-q*.9)*(.6+.4*np.sin(2*np.pi*1.7*q+1)**2)*np.clip(q/.05,0,1))[:,None]
+    if n=='thunderfar':return nm(F(nz(d),30,150))*(np.exp(-q*.8)*np.clip(q/.5,0,1))[:,None]*.20
+    c=nm(F(nz(d),500,9000))*(np.exp(-q*16)+.35*np.exp(-np.abs(q-.16)*30)+.2*np.exp(-np.abs(q-.34)*22))[:,None];return a*.55+c*.32
 for a,n,g in Q.get('sfx',[]):
     if n=='drip':continue
+    if n in('squeak','boom','thunder','thunderfar'):put(myfx(n),at(a),g);continue
     if n=='splat':q=tt(.5);tk=np.sin(2*np.pi*(140*q+30*(1-np.exp(-q*30))))*np.exp(-q*16);put(np.stack([tk,tk],1),at(a),g);put(nm(F(nz(.5),1200,7000))*np.exp(-q*11)[:,None],at(a)+.02,g*.25)
     else:put(S.sfx(n),at(a),g)
 fx+=S.rev(fx,1.8,150,3200,3)*.18

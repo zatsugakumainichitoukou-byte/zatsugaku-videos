@@ -1,0 +1,3 @@
+#!/bin/bash
+# 試し描きの一覧: sheet.sh 出力 列 名前...
+o=$1;c=$2;shift 2;F=();for n in "$@";do F+=($(ls t/${n}_*.jpg));done;montage "${F[@]}" -tile ${c}x -geometry 640x+3+3 -label '%f' t/_$o.jpg

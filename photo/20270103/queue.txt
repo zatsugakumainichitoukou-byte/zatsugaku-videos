@@ -1,0 +1,43 @@
+run sc/macro.py mix
+run sc/macro.py star
+run sc/macro.py white
+run sc/macro.py green
+run sc/macro.py desert
+run sc/macro.py ash
+run sc/dune.py day -c f1,f2
+run sc/dune.py crest -c f3,m6
+run sc/dune.py slip
+run sc/dune.py vista -c a3
+run sc/dune.py night -one
+run sc/dune.py night lit -one
+run sc/beach.py white
+run sc/beach.py green
+run sc/beach.py quartz
+run sc/beach.py dawn
+run sc/glassy.py hg -one
+run sc/glassy.py cup -one
+run sc/glassy.py melt -one
+run sc/rock.py crystal -one
+run sc/rock.py peak
+run sc/rock.py cliff
+run sc/rock.py ful
+run sc/tech.py wafer -one
+run sc/tech.py chip
+run sc/tech.py phone
+run sc/tech.py conc
+run sc/tech.py heap
+run sc/forest.py
+run shots.py h1,h2,h3
+run shots.py d1
+run shots.py h1,h2,h3 -v
+run sc/macro.py white -v
+run sc/macro.py star -v
+run sc/macro.py mix -v -c b1
+run sc/macro.py green -v
+run sc/dune.py crest -v -c f3
+run sc/dune.py night -v -one
+run sc/dune.py night lit -v -one
+run sc/beach.py white -v
+run sc/beach.py green -v
+run sc/rock.py ful -v
+run sc/forest.py -v -c h4
