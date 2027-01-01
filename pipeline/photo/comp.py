@@ -6,8 +6,9 @@ _s=importlib.util.spec_from_file_location('cut',D+'cut.py');cfg=importlib.util.m
 VERT=CUT!='long';W,H=(1080,1920) if VERT else (1920,1080);FPS=30;LN=Q['lines'];E=Q['edl'];TI=[x for x in Q.get('titles',[]) if x];PA=Q.get('pause',1.);SG=D+f'seg_{CUT}/'
 ER=getattr(cfg,'EDGE',{});SM=getattr(cfg,'SMOOTH',{});CLIP=getattr(cfg,'SKYCLIP',());MAP=getattr(cfg,'TIME',{});ONE=getattr(cfg,'ONE',{})
 # 星空: STARS={素材名:stars.Sky の引数}＝描いた場面の空の所に本物の星を足す。SKY={素材名:dict(cam=u->(方角,高さ,mm,傾き),sky=引数,bg=((地平の色),(天頂の色)))}＝星だけの画
+# LOOK={素材名:(明るさ,コントラスト,あざやかさ)}＝描き直さずに色を整える
 # OVER={素材名:関数(I,q)}＝毎コマの上がき（q は M,lens,t,u,W,H,Z,mask,X を持つ dict。I を返す）
-STARS=getattr(cfg,'STARS',{});SKYS=getattr(cfg,'SKY',{});OVER=getattr(cfg,'OVER',{});_sk={}
+STARS=getattr(cfg,'STARS',{});SKYS=getattr(cfg,'SKY',{});OVER=getattr(cfg,'OVER',{});LOOK=getattr(cfg,'LOOK',{});_sk={}
 def sky(n):
     if n not in _sk:
         import stars;a=STARS[n] if n in STARS else SKYS[n].get('sky',{});_sk[n]=stars.Sky(**{k:v for k,v in a.items() if k!='amt'})
@@ -165,6 +166,8 @@ def frame(c,s,fr):
         S_=sky(b).render(s.M,s.l,W,H,t)*(ramp(o['stars'],u) if 'stars' in o else 1)*(STARS.get(b,{}).get('amt',1))
         if s.mask is not None:S_*=s.mask
         I=1-(1-np.minimum(I,1))*(1-np.minimum(S_,1)) if 1 else I+S_
+    if b in LOOK:
+        g_,c_,s_=LOOK[b];I=np.maximum(I,0)*g_;l_=I.mean(2,keepdims=True);I=l_+(I-l_)*s_;I=np.clip(I,0,None);I=np.where(I<1,I+(c_-1)*2.2*(I-.42)*I*(1-I)*2,I)
     if b in OVER:I=OVER[b](I,dict(M=getattr(s,'M',None),lens=getattr(s,'l',0),t=t,t0=t-c['f0']/FPS,u=u,W=W,H=H,Z=Z,mask=getattr(s,'mask',None),dur=N/FPS))
     if 'zoom' in o:z=ramp(o['zoom'],u);zx,zy=o.get('zc',(.5,.5));I=cv2.warpAffine(I.astype(np.float32),np.float32([[z,0,W*zx*(1-z)],[0,z,H*zy*(1-z)]]),(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
     if 'gain' in o:I=I*(ramp(o['gain'],u))
@@ -182,7 +185,7 @@ def texts(I,fr):
     for a,d,x in SU:
         e=d+.35
         if a-.05<=t<a+e:q=min(1,(t-a+.05)/.14,(a+e-t)/.16);over(I,sub(x),max(0,q))
-    k=min(1,t/1.2,(END-t)/2.2)
+    k=min(1,t/(.3 if VERT else 1.2)+.02,(END-t)/2.2)
     if k<1:I=(I*max(0,k)).astype(np.uint8)
     return I
 if __name__=='__main__':
