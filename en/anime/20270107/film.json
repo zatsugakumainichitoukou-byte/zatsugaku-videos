@@ -1,0 +1,1207 @@
+{
+ "lang": "en",
+ "voices": {
+  "N": "en_w",
+  "T": "t2en"
+ },
+ "start": 0.6,
+ "tail": 3.5,
+ "tune": 7,
+ "lines": [
+  {
+   "id": "o1",
+   "who": "N",
+   "say": "Why do people in Japan take off their shoes before they step into a house?"
+  },
+  {
+   "id": "o2",
+   "who": "T",
+   "say": "Because my mom says so! Shoes off, Taro!",
+   "after": 0.4
+  },
+  {
+   "id": "o3",
+   "who": "N",
+   "say": "It's not just homes. At an old inn, a ryokan, you leave your shoes at the door."
+  },
+  {
+   "id": "o4",
+   "who": "N",
+   "say": "At many temples, a sign tells you to take your shoes off. And at school, children change their shoes every single morning."
+  },
+  {
+   "id": "o5",
+   "who": "T",
+   "say": "Wait. Even at school?",
+   "after": 0.4
+  },
+  {
+   "id": "o6",
+   "who": "N",
+   "say": "Yes. To people from many other countries, this looks strange. Why not just wipe your feet on a mat?"
+  },
+  {
+   "id": "o7",
+   "who": "N",
+   "say": "To find the answer, we'll open a door, step into an old rainy village, sit on a nobleman's mat, and meet a Russian writer in Nagasaki.",
+   "cap": "To find the answer, we'll open a door, step into a rainy old village, sit on a nobleman's mat, and meet a Russian writer in Nagasaki."
+  },
+  {
+   "id": "o8",
+   "who": "N",
+   "say": "We'll watch a tailor invent the slipper, and see a department store make a very brave choice."
+  },
+  {
+   "id": "o9",
+   "who": "T",
+   "say": "Okay! Shoes off, let's go!",
+   "after": 1.0
+  },
+  {
+   "id": "a1",
+   "who": "N",
+   "say": "First clue. Look closely at the entrance of a Japanese home. It's called the genkan.",
+   "cap": "First clue. Look closely at the entrance of a Japanese home. It's called the genkan (玄関)."
+  },
+  {
+   "id": "a2",
+   "who": "N",
+   "say": "Near the door, the floor is low. This part is called the tataki. This is where your shoes stay.",
+   "cap": "Near the door, the floor is low. This part is called the tataki. This is where your shoes stay."
+  },
+  {
+   "id": "a3",
+   "who": "N",
+   "say": "Then there is a step up, called the agarikamachi. Above the step, the clean floor of the house begins."
+  },
+  {
+   "id": "a4",
+   "who": "N",
+   "say": "That step is so important that it shaped the language. In Japanese, to enter someone's house is ie ni agaru. It means to go up into a house.",
+   "cap": "That step shaped the language. In Japanese, to enter someone's house is \"ie ni agaru\" (家に上がる): to go up into a house."
+  },
+  {
+   "id": "a5",
+   "who": "T",
+   "say": "So I don't go in. I go up!",
+   "after": 0.4
+  },
+  {
+   "id": "a6",
+   "who": "N",
+   "say": "And here's the strange part. Even in a modern apartment, where nobody needs a raised floor, there is still a little step at the door."
+  },
+  {
+   "id": "a7",
+   "who": "N",
+   "say": "So the step isn't just about building. It's about something else. But first, why were Japanese floors raised at all?",
+   "after": 1.0
+  },
+  {
+   "id": "b1",
+   "who": "N",
+   "say": "Second clue. Let's go back to a village long ago, on a rainy summer day."
+  },
+  {
+   "id": "b2",
+   "who": "N",
+   "say": "Japan's summers are hot and very humid. Its winters are dry. So people built houses of wood, with the floor raised off the ground."
+  },
+  {
+   "id": "b3",
+   "who": "N",
+   "say": "Air could flow under the floor. That kept the wood dry, and the house cool."
+  },
+  {
+   "id": "b4",
+   "who": "N",
+   "say": "Now look at the road. There's no pavement. When it rains, it turns into mud."
+  },
+  {
+   "id": "b5",
+   "who": "T",
+   "say": "Ew, my feet are all muddy!",
+   "after": 0.4
+  },
+  {
+   "id": "b6",
+   "who": "N",
+   "say": "Nobody wanted that mud on a clean wooden floor. So the shoes stayed down below, on the dirt."
+  },
+  {
+   "id": "b8",
+   "who": "N",
+   "say": "And in old times, a guest might even wash their feet in the earth-floored entrance, or change into clean tabi socks, before stepping up."
+  },
+  {
+   "id": "b7",
+   "who": "N",
+   "say": "But there's a second reason. And it's what people sat on.",
+   "after": 1.0
+  },
+  {
+   "id": "c1",
+   "who": "N",
+   "say": "Third clue. These are tatami, mats made of woven rush grass.",
+   "cap": "Third clue. These are tatami (畳), mats made of woven rush grass."
+  },
+  {
+   "id": "c2",
+   "who": "N",
+   "say": "Long ago, in the Nara period, tatami were thin mats, a bit like a straw rug. When you weren't using one, you folded it up."
+  },
+  {
+   "id": "c3",
+   "who": "N",
+   "say": "The Japanese word for folding is tatamu. That's where many say the name tatami comes from.",
+   "cap": "The Japanese word for folding is tatamu (畳む). That's where many say the name tatami comes from."
+  },
+  {
+   "id": "c4",
+   "who": "T",
+   "say": "Tatami means folding? So it's a folding mat!",
+   "after": 0.4
+  },
+  {
+   "id": "c5",
+   "who": "N",
+   "say": "In the Heian period, a thousand years ago, tatami were a luxury. Nobles placed them only where they sat or slept."
+  },
+  {
+   "id": "c6",
+   "who": "N",
+   "say": "An old book of rules, the Engishiki, even set the size of a tatami and the color of its edge by a person's rank.",
+   "cap": "An old book of rules, the Engishiki (延喜式), even set the size of a tatami and the color of its edge by a person's rank."
+  },
+  {
+   "id": "c7",
+   "who": "N",
+   "say": "Then, in the Muromachi period, a new style of building called shoin-zukuri spread. Tatami now covered the whole floor, from wall to wall.",
+   "cap": "Then, in the Muromachi period, a new style of building called shoin-zukuri spread. Tatami now covered the whole floor, wall to wall."
+  },
+  {
+   "id": "c8",
+   "who": "N",
+   "say": "Later, the same idea slowly spread to ordinary homes.",
+   "after": 1.0
+  },
+  {
+   "id": "d1",
+   "who": "N",
+   "say": "Fourth clue. Now the floor is not just a floor. It's where life happens."
+  },
+  {
+   "id": "d2",
+   "who": "N",
+   "say": "In a tatami room, you sit on the floor. You eat at a low table on the floor."
+  },
+  {
+   "id": "d3",
+   "who": "N",
+   "say": "And at night, you roll out a futon and sleep on the floor too."
+  },
+  {
+   "id": "d4",
+   "who": "N",
+   "say": "So walking on tatami in shoes would feel like walking on your bed in shoes."
+  },
+  {
+   "id": "d5",
+   "who": "T",
+   "say": "On my bed? With muddy shoes? No way!",
+   "after": 0.4
+  },
+  {
+   "id": "d6",
+   "who": "N",
+   "say": "The historian Shoichi Inoue tells a funny story about this. Once, at a clinic in Rio de Janeiro, he took off his shoes before lying on a bed."
+  },
+  {
+   "id": "d7",
+   "who": "N",
+   "say": "The doctor shouted at him. Why are you taking off your shoes?",
+   "cap": "The doctor shouted at him: \"Why are you taking off your shoes?!\""
+  },
+  {
+   "id": "d8",
+   "who": "N",
+   "say": "In Japan, that was good manners. In Brazil, it was a surprise. But that's not the strangest part.",
+   "after": 1.0
+  },
+  {
+   "id": "e1",
+   "who": "N",
+   "say": "Fifth clue. Nagasaki, in eighteen fifty-three. A Russian ship has come to talk with Japan.",
+   "cap": "Fifth clue. Nagasaki, 1853. A Russian ship has come to talk with Japan."
+  },
+  {
+   "id": "e2",
+   "who": "N",
+   "say": "The Japanese side said, inside a house, take off your shoes. The Western visitors said, we can't do something so uncivilized.",
+   "cap": "The Japanese side said: \"Inside a house, take off your shoes.\" The visitors said: \"We can't do something so uncivilized.\""
+  },
+  {
+   "id": "e3",
+   "who": "N",
+   "say": "To many Westerners back then, taking off your shoes in front of others looked embarrassing."
+  },
+  {
+   "id": "e4",
+   "who": "T",
+   "say": "Embarrassing? But bare feet are comfy!",
+   "after": 0.4
+  },
+  {
+   "id": "e5",
+   "who": "N",
+   "say": "The Russian writer Goncharov was there. He wrote that they found a compromise. They put overshoes on top of their shoes, and walked inside."
+  },
+  {
+   "id": "e8",
+   "who": "N",
+   "say": "And the shock went both ways. When Fukuzawa Yukichi sailed to America on the Kanrin Maru, he was amazed to see Americans walking on hotel carpets in their shoes."
+  },
+  {
+   "id": "e6",
+   "who": "N",
+   "say": "Later, in the Meiji era, things got even stranger. Some of Japan's top people started wearing shoes indoors, to look modern and Western."
+  },
+  {
+   "id": "e7",
+   "who": "N",
+   "say": "It's said that when Emperor Meiji visited Iwakura Tomomi, who was sick in bed, he walked on the tatami in his shoes.",
+   "after": 1.0
+  },
+  {
+   "id": "f1",
+   "who": "N",
+   "say": "Sixth clue. After Japan opened up in eighteen fifty-four, foreigners came to live in Yokohama.",
+   "cap": "Sixth clue. After Japan opened up in 1854, foreigners came to live in Yokohama."
+  },
+  {
+   "id": "f2",
+   "who": "N",
+   "say": "They kept walking into Japanese rooms in their shoes. So they asked a tailor in Tokyo, Tokuno Risaburo, for help."
+  },
+  {
+   "id": "f3",
+   "who": "N",
+   "say": "They wanted a cover they could slip on over their shoes. And that, many say, was the first Japanese slipper, around eighteen seventy-six.",
+   "cap": "They wanted a cover to slip on over their shoes. Many say that was the first Japanese slipper, around 1876."
+  },
+  {
+   "id": "f4",
+   "who": "T",
+   "say": "So slippers were made for foreigners?",
+   "after": 0.4
+  },
+  {
+   "id": "f5",
+   "who": "N",
+   "say": "Yes. And look at the shape. No back for the heel. And the left and the right are the same."
+  },
+  {
+   "id": "f6",
+   "who": "N",
+   "say": "Then the Japanese started wearing them too, but on bare feet, not over shoes."
+  },
+  {
+   "id": "f7",
+   "who": "N",
+   "say": "Slippers became common in Japanese homes around nineteen fifty, as Western style rooms spread.",
+   "cap": "Slippers became common in Japanese homes around 1950, as Western-style rooms spread."
+  },
+  {
+   "id": "f8",
+   "who": "N",
+   "say": "Today many visitors are surprised by one more thing. The toilet has its own special slippers.",
+   "after": 1.0
+  },
+  {
+   "id": "g1",
+   "who": "N",
+   "say": "Seventh clue. Tokyo, nineteen twenty-four. In those days, department stores did something you would never expect.",
+   "cap": "Seventh clue. Tokyo, 1924. Back then, department stores did something you'd never expect."
+  },
+  {
+   "id": "g2",
+   "who": "N",
+   "say": "At the entrance, staff took your shoes and kept them for you. In many parts of the store, you shopped without your shoes."
+  },
+  {
+   "id": "g3",
+   "who": "T",
+   "say": "Shopping in socks? In a store?",
+   "after": 0.4
+  },
+  {
+   "id": "g4",
+   "who": "N",
+   "say": "Then a new store in Ginza, later called Matsuzakaya, made a bold choice.",
+   "cap": "Then a new store in Ginza, later called Matsuzakaya, made a bold choice."
+  },
+  {
+   "id": "g7",
+   "who": "N",
+   "say": "On December first, nineteen twenty-four, it let customers walk in with their shoes on, all through the building.",
+   "cap": "On December 1, 1924, it let customers walk in with their shoes on, all through the building."
+  },
+  {
+   "id": "g5",
+   "who": "N",
+   "say": "Some people worried. The dust would make the goods dirty, they said. But the store did it anyway."
+  },
+  {
+   "id": "g6",
+   "who": "N",
+   "say": "Its other stores followed in Nagoya, Ueno and Osaka. So shoes won in the stores, but not at home.",
+   "after": 1.0
+  },
+  {
+   "id": "h1",
+   "who": "N",
+   "say": "Eighth clue. School. At the entrance, there are rows and rows of little shoe boxes."
+  },
+  {
+   "id": "h2",
+   "who": "N",
+   "say": "In old schools, children studied in tatami rooms, so of course they took off their shoes."
+  },
+  {
+   "id": "h3",
+   "who": "N",
+   "say": "Then, around nineteen thirty, school buildings and children's clothes became more Western. So schools began using indoor shoes, called uwabaki.",
+   "cap": "Around 1930, as school buildings and children's clothes became more Western, schools began using indoor shoes, called uwabaki (上履き)."
+  },
+  {
+   "id": "h4",
+   "who": "N",
+   "say": "Today, most children change into uwabaki at the entrance, for twelve years, from the first day of elementary school to the end of high school.",
+   "cap": "Today, most children change into uwabaki at the entrance for 12 years, from the first day of elementary school to high school graduation."
+  },
+  {
+   "id": "h5",
+   "who": "T",
+   "say": "Twelve years of changing shoes? That's a lot of shoes!",
+   "cap": "12 years of changing shoes? That's a lot of shoes!",
+   "after": 0.4
+  },
+  {
+   "id": "h6",
+   "who": "N",
+   "say": "Some schools now let children wear sneakers inside instead. But the shoe boxes are still there.",
+   "after": 1.0
+  },
+  {
+   "id": "k1",
+   "who": "N",
+   "say": "Ninth clue. There's even a right way to take off your shoes when you visit someone."
+  },
+  {
+   "id": "k2",
+   "who": "N",
+   "say": "Step out of your shoes facing forward, into the house. Don't turn your back on your host."
+  },
+  {
+   "id": "k3",
+   "who": "N",
+   "say": "Then kneel down, and turn your shoes around so that the toes point out, toward the door."
+  },
+  {
+   "id": "k4",
+   "who": "T",
+   "say": "Oh! So they're ready to go home!",
+   "after": 0.4
+  },
+  {
+   "id": "k5",
+   "who": "N",
+   "say": "Place them neatly to one side, not in the middle. If there are slippers, put them on. And when you leave, turn the slippers to face the house again."
+  },
+  {
+   "id": "k6",
+   "who": "N",
+   "say": "One more tip. When you visit a home in summer, bring socks. Bare feet on someone else's floor is not polite.",
+   "after": 1.0
+  },
+  {
+   "id": "m1",
+   "who": "N",
+   "say": "So why do people in Japan take off their shoes before they step inside?",
+   "after": 0.8
+  },
+  {
+   "id": "m2",
+   "who": "N",
+   "say": "Part of it is practical. A humid climate, raised wooden floors, muddy roads, and a floor where you sit, eat and sleep."
+  },
+  {
+   "id": "m3",
+   "who": "N",
+   "say": "But that doesn't explain the little step in a brand new apartment. For that, we need one more idea."
+  },
+  {
+   "id": "m4",
+   "who": "N",
+   "say": "The anthropologist Chie Nakane described Japanese life with two words. Uchi, inside, and soto, outside.",
+   "cap": "The anthropologist Chie Nakane described Japanese life with two words: uchi (内), inside, and soto (外), outside."
+  },
+  {
+   "id": "m5",
+   "who": "N",
+   "say": "Outside is where dirt belongs. Inside is clean, and it's yours. The genkan is the border between them."
+  },
+  {
+   "id": "m6",
+   "who": "N",
+   "say": "Some people even compare it to the gate of a shrine, a torii. You step through, and you're in a different place."
+  },
+  {
+   "id": "m7",
+   "who": "N",
+   "say": "So taking off your shoes isn't only about mud. It's how you say, I'm leaving the outside behind. I'm home.",
+   "cap": "So taking off your shoes isn't only about mud. It's how you say: \"I'm leaving the outside behind. I'm home.\""
+  },
+  {
+   "id": "m8",
+   "who": "T",
+   "say": "So when I say I'm home, my shoes say it too!",
+   "cap": "So when I say \"I'm home,\" my shoes say it too!",
+   "after": 0.4
+  },
+  {
+   "id": "m9",
+   "who": "N",
+   "say": "In Japanese, that's tadaima. And the family answers, okaeri. Welcome back.",
+   "cap": "In Japanese, that's \"tadaima\" (ただいま). And the family answers \"okaeri\" (おかえり): welcome back.",
+   "after": 1.0
+  },
+  {
+   "id": "z1",
+   "who": "N",
+   "say": "Next time you visit a Japanese home, look down at the genkan. Find the step, and turn your shoes to face the door."
+  },
+  {
+   "id": "z2",
+   "who": "N",
+   "say": "It's a tiny border, but it has a very long story. Rain, mud, tatami, slippers, and a home that stays clean inside."
+  },
+  {
+   "id": "z3",
+   "who": "T",
+   "say": "Tadaima! Shoes off! Slippers on!",
+   "after": 0.4
+  },
+  {
+   "id": "z4",
+   "who": "N",
+   "say": "Thanks for visiting with Taro Explains Japan. See you next time."
+  }
+ ],
+ "music": [
+  [
+   0,
+   "mystery"
+  ],
+  [
+   "o2",
+   "playful"
+  ],
+  [
+   "o3",
+   "gentle"
+  ],
+  [
+   "o5",
+   "playful"
+  ],
+  [
+   "o6",
+   "hush"
+  ],
+  [
+   "o7",
+   "drive"
+  ],
+  [
+   "a1",
+   "wa"
+  ],
+  [
+   "a5",
+   "playful"
+  ],
+  [
+   "a6",
+   "mystery"
+  ],
+  [
+   "b1",
+   "gentle"
+  ],
+  [
+   "b5",
+   "playful"
+  ],
+  [
+   "b6",
+   "gentle"
+  ],
+  [
+   "c1",
+   "wa"
+  ],
+  [
+   "c4",
+   "playful"
+  ],
+  [
+   "c5",
+   "grand"
+  ],
+  [
+   "d1",
+   "gentle"
+  ],
+  [
+   "d5",
+   "playful"
+  ],
+  [
+   "d6",
+   "mystery"
+  ],
+  [
+   "e1",
+   "tension"
+  ],
+  [
+   "e4",
+   "playful"
+  ],
+  [
+   "e5",
+   "wonder"
+  ],
+  [
+   "e6",
+   "mystery"
+  ],
+  [
+   "f1",
+   "bright"
+  ],
+  [
+   "f4",
+   "playful"
+  ],
+  [
+   "f5",
+   "wonder"
+  ],
+  [
+   "g1",
+   "drive"
+  ],
+  [
+   "g3",
+   "playful"
+  ],
+  [
+   "g4",
+   "tension"
+  ],
+  [
+   "g7",
+   "grand"
+  ],
+  [
+   "h1",
+   "bright"
+  ],
+  [
+   "h5",
+   "playful"
+  ],
+  [
+   "h6",
+   "gentle"
+  ],
+  [
+   "k1",
+   "wa"
+  ],
+  [
+   "k4",
+   "playful"
+  ],
+  [
+   "k5",
+   "gentle"
+  ],
+  [
+   "m1",
+   "hush"
+  ],
+  [
+   "m2",
+   "wonder"
+  ],
+  [
+   "m6",
+   "grand"
+  ],
+  [
+   "m8",
+   "playful"
+  ],
+  [
+   "m9",
+   "sad"
+  ],
+  [
+   "z1",
+   "finale"
+  ]
+ ],
+ "sfx": [
+  [
+   "o1+.3",
+   "whoosh",
+   0.5
+  ],
+  [
+   "o2",
+   "boing",
+   0.6
+  ],
+  [
+   "o5",
+   "boing",
+   0.5
+  ],
+  [
+   "o9",
+   "pop",
+   0.5
+  ],
+  [
+   "a1+1",
+   "knock",
+   0.4
+  ],
+  [
+   "a3+1",
+   "step",
+   0.5
+  ],
+  [
+   "a5",
+   "boing",
+   0.5
+  ],
+  [
+   "b1+1",
+   "whoosh",
+   0.5
+  ],
+  [
+   "b4+1",
+   "splash",
+   0.4
+  ],
+  [
+   "b5",
+   "boing",
+   0.6
+  ],
+  [
+   "c1+1",
+   "whoosh",
+   0.5
+  ],
+  [
+   "c3+1",
+   "sparkle",
+   0.4
+  ],
+  [
+   "c4",
+   "boing",
+   0.5
+  ],
+  [
+   "c7+1",
+   "ping",
+   0.5
+  ],
+  [
+   "d3+1",
+   "pop",
+   0.4
+  ],
+  [
+   "d5",
+   "boing",
+   0.6
+  ],
+  [
+   "d7",
+   "wrong",
+   0.4
+  ],
+  [
+   "e1+1",
+   "whoosh",
+   0.6
+  ],
+  [
+   "e4",
+   "boing",
+   0.5
+  ],
+  [
+   "e5+2",
+   "ping",
+   0.4
+  ],
+  [
+   "f1+1",
+   "whoosh",
+   0.5
+  ],
+  [
+   "f3+2",
+   "sparkle",
+   0.5
+  ],
+  [
+   "f4",
+   "boing",
+   0.5
+  ],
+  [
+   "f8+1",
+   "pop",
+   0.5
+  ],
+  [
+   "g1+1",
+   "whoosh",
+   0.5
+  ],
+  [
+   "g3",
+   "boing",
+   0.5
+  ],
+  [
+   "g7+1",
+   "correct",
+   0.5
+  ],
+  [
+   "h1+1",
+   "bell",
+   0.5
+  ],
+  [
+   "h5",
+   "boing",
+   0.5
+  ],
+  [
+   "k3+1",
+   "tick",
+   0.4
+  ],
+  [
+   "k4",
+   "boing",
+   0.5
+  ],
+  [
+   "m2+1",
+   "ping",
+   0.4
+  ],
+  [
+   "m6+1",
+   "sparkle",
+   0.5
+  ],
+  [
+   "m8",
+   "pop",
+   0.5
+  ],
+  [
+   "z3",
+   "boing",
+   0.5
+  ]
+ ],
+ "ambient": [
+  [
+   "o1",
+   "o9$",
+   "birds"
+  ],
+  [
+   "a1",
+   "a7$",
+   "room"
+  ],
+  [
+   "b1",
+   "b7$",
+   "wind"
+  ],
+  [
+   "c1",
+   "c8$",
+   "room"
+  ],
+  [
+   "d1",
+   "d8$",
+   "room"
+  ],
+  [
+   "e1",
+   "e7$",
+   "waves"
+  ],
+  [
+   "f1",
+   "f8$",
+   "room"
+  ],
+  [
+   "g1",
+   "g6$",
+   "room"
+  ],
+  [
+   "h1",
+   "h6$",
+   "room"
+  ],
+  [
+   "k1",
+   "k6$",
+   "room"
+  ],
+  [
+   "z1",
+   "z4$",
+   "birds"
+  ]
+ ],
+ "verticals": {
+  "short": {
+   "title": [
+    "Slippers Were Made",
+    "for Foreigners"
+   ],
+   "music": [
+    [
+     0,
+     "mystery"
+    ],
+    [
+     "s2",
+     "playful"
+    ],
+    [
+     "s3",
+     "gentle"
+    ],
+    [
+     "s5",
+     "wonder"
+    ],
+    [
+     "s6",
+     "playful"
+    ],
+    [
+     "s7",
+     "gentle"
+    ],
+    [
+     "s9",
+     "grand"
+    ]
+   ],
+   "sfx": [
+    [
+     "s1+1",
+     "sparkle",
+     0.5
+    ],
+    [
+     "s2",
+     "boing",
+     0.6
+    ],
+    [
+     "s5+2",
+     "ping",
+     0.5
+    ],
+    [
+     "s6",
+     "boing",
+     0.5
+    ],
+    [
+     "s8+1",
+     "pop",
+     0.5
+    ],
+    [
+     "s9",
+     "whoosh",
+     0.4
+    ]
+   ],
+   "lines": [
+    {
+     "id": "s1",
+     "who": "N",
+     "say": "Slippers were invented in Japan. But not for Japanese people.",
+     "cap": "Slippers were|invented in Japan.|But not for|Japanese people.",
+     "at": "f5",
+     "rate": 1,
+     "cam0": [
+      92,
+      10,
+      8,
+      1199,
+      2.3,
+      -3,
+      58
+     ],
+     "cam1": [
+      84,
+      10,
+      7,
+      1199,
+      2.3,
+      -3,
+      58
+     ]
+    },
+    {
+     "id": "s2",
+     "who": "T",
+     "say": "Wait, really? Then who were they for?",
+     "cap": "Wait, really?|Then who were|they for?",
+     "at": "f4",
+     "rate": 1,
+     "cam0": [
+      116,
+      6,
+      6,
+      1203.4,
+      2.05,
+      2.4,
+      55
+     ],
+     "cam1": [
+      124,
+      6,
+      5.5,
+      1203.4,
+      2.05,
+      2.4,
+      55
+     ]
+    },
+    {
+     "id": "s3",
+     "who": "N",
+     "say": "After Japan opened up in eighteen fifty-four, foreigners came to live in Yokohama. They kept walking into Japanese rooms in their shoes.",
+     "cap": "After Japan opened|up in 1854,|foreigners came to|live in Yokohama.|They walked into|Japanese rooms|in their shoes.",
+     "at": "f1",
+     "rate": 1,
+     "cam0": [
+      95,
+      8,
+      14,
+      1198,
+      3,
+      -2,
+      60
+     ],
+     "cam1": [
+      85,
+      8,
+      12,
+      1197,
+      2.6,
+      -2,
+      60
+     ]
+    },
+    {
+     "id": "s4",
+     "who": "N",
+     "say": "So they asked a tailor in Tokyo, Tokuno Risaburo, to make a cover they could slip on over their shoes.",
+     "cap": "So they asked|a Tokyo tailor,|Tokuno Risaburo,|for a cover to slip|on over their shoes.",
+     "at": "f2",
+     "rate": 1,
+     "cam0": [
+      78,
+      6,
+      11,
+      1197,
+      2.4,
+      -3.5,
+      60
+     ],
+     "cam1": [
+      88,
+      6,
+      10,
+      1198,
+      2.4,
+      -3.5,
+      60
+     ]
+    },
+    {
+     "id": "s5",
+     "who": "N",
+     "say": "Many say that was the first Japanese slipper, around eighteen seventy-six. No back for the heel. And the left and the right are the same.",
+     "cap": "Many say that was|the first Japanese|slipper, around 1876.|No back for the heel.|Left and right|are the same.",
+     "at": "f3",
+     "rate": 1,
+     "cam0": [
+      95,
+      8,
+      9,
+      1199,
+      2.3,
+      -3,
+      58
+     ],
+     "cam1": [
+      100,
+      12,
+      8,
+      1199,
+      2.3,
+      -3,
+      58
+     ]
+    },
+    {
+     "id": "s6",
+     "who": "T",
+     "say": "So slippers were made for foreigners!",
+     "cap": "So slippers were|made for foreigners!",
+     "at": "f4",
+     "rate": 1,
+     "cam0": [
+      122,
+      6,
+      5.5,
+      1203.4,
+      2.05,
+      2.4,
+      55
+     ],
+     "cam1": [
+      114,
+      6,
+      5.5,
+      1203.4,
+      2.05,
+      2.4,
+      55
+     ]
+    },
+    {
+     "id": "s7",
+     "who": "N",
+     "say": "Then Japanese people started wearing them too, but on bare feet. They became common in homes around nineteen fifty.",
+     "cap": "Then Japanese people|wore them too,|on bare feet.|They became common|around 1950.",
+     "at": "f6",
+     "rate": 1,
+     "cam0": [
+      75,
+      10,
+      9,
+      1199,
+      2.2,
+      -3,
+      58
+     ],
+     "cam1": [
+      90,
+      10,
+      8,
+      1199,
+      2.2,
+      -3,
+      58
+     ]
+    },
+    {
+     "id": "s8",
+     "who": "N",
+     "say": "And today, many homes even keep special slippers just for the toilet.",
+     "cap": "Today, many homes|keep special slippers|just for the toilet.",
+     "at": "f8",
+     "rate": 1,
+     "cam0": [
+      92,
+      6,
+      9,
+      1199,
+      3.2,
+      -3,
+      58
+     ],
+     "cam1": [
+      98,
+      6,
+      8,
+      1199,
+      3.2,
+      -3,
+      58
+     ]
+    },
+    {
+     "id": "s9",
+     "who": "N",
+     "say": "So why does Japan take off its shoes at all? The full story is on Taro Explains Japan.",
+     "cap": "So why does Japan|take off its shoes?|Full story on|Taro Explains Japan.",
+     "at": "m6",
+     "rate": 1,
+     "cam0": [
+      88,
+      4,
+      12,
+      1999,
+      3.2,
+      -3,
+      58
+     ],
+     "cam1": [
+      96,
+      6,
+      13,
+      1999,
+      3.2,
+      -3,
+      58
+     ]
+    }
+   ]
+  }
+ }
+}
