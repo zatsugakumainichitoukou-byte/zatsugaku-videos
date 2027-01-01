@@ -6,3 +6,5 @@ out/
 package-lock.json
 work/
 work_*/
+photo/*/asr.json
+photo/*/jobs.json
