@@ -1,0 +1,1240 @@
+{
+ "lang": "en",
+ "voices": {
+  "N": "en_m",
+  "T": "t2en"
+ },
+ "start": 0.6,
+ "tail": 3.5,
+ "tune": 6,
+ "lines": [
+  {
+   "id": "o1",
+   "who": "N",
+   "say": "Why did a Japanese train company apologize for being twenty seconds early?",
+   "cap": "Why did a Japanese train company apologize for being 20 seconds early?"
+  },
+  {
+   "id": "o2",
+   "who": "T",
+   "say": "Twenty seconds? That's nothing! I'm twenty minutes late every day!",
+   "cap": "20 seconds? That's nothing! I'm 20 minutes late every day!",
+   "after": 0.4
+  },
+  {
+   "id": "o3",
+   "who": "N",
+   "say": "It happened on November fourteenth, twenty seventeen, at Minami-Nagareyama Station near Tokyo, on the Tsukuba Express line.",
+   "cap": "It happened on November 14, 2017, at Minami-Nagareyama Station near Tokyo, on the Tsukuba Express line."
+  },
+  {
+   "id": "o4",
+   "who": "N",
+   "say": "The train was supposed to leave at nine forty-four and forty seconds. It left at nine forty-four and twenty seconds.",
+   "cap": "The train was supposed to leave at 9:44:40. It left at 9:44:20."
+  },
+  {
+   "id": "o5",
+   "who": "N",
+   "say": "No passengers complained. But the company still put out an apology. We sincerely apologize for the inconvenience, it said.",
+   "cap": "No passengers complained. But the company still put out an apology: \"We sincerely apologize for the inconvenience.\""
+  },
+  {
+   "id": "o6",
+   "who": "T",
+   "say": "They said sorry, and nobody was even angry?",
+   "after": 0.4
+  },
+  {
+   "id": "o7",
+   "who": "N",
+   "say": "Japanese trains are famous for being on time. But why? Were people in Japan always like this?",
+   "after": 0.5
+  },
+  {
+   "id": "o8",
+   "who": "N",
+   "say": "To find out, we'll travel back in time. To an old time bell, the very first train, a day for clocks, and a cleaning crew with only seven minutes."
+  },
+  {
+   "id": "o9",
+   "who": "T",
+   "say": "Time travel on a train? All aboard!",
+   "after": 1.0
+  },
+  {
+   "id": "a1",
+   "who": "N",
+   "say": "First clue. Six months later, it happened again. This time at Notogawa Station in Shiga Prefecture, on a JR West line."
+  },
+  {
+   "id": "a2",
+   "who": "N",
+   "say": "The train was supposed to leave at seven twelve in the morning. But the conductor thought it was seven eleven, and closed the doors.",
+   "cap": "The train was supposed to leave at 7:12 a.m. But the conductor thought it was 7:11, and closed the doors."
+  },
+  {
+   "id": "a3",
+   "who": "N",
+   "say": "It left twenty-five seconds early. And some people on the platform were left behind.",
+   "cap": "It left 25 seconds early. And some people on the platform were left behind."
+  },
+  {
+   "id": "a4",
+   "who": "T",
+   "say": "Oh no! They missed it by twenty-five seconds?",
+   "cap": "Oh no! They missed it by 25 seconds?",
+   "after": 0.4
+  },
+  {
+   "id": "a5",
+   "who": "N",
+   "say": "They had to wait six minutes for the next train. The company called it truly inexcusable.",
+   "cap": "They had to wait 6 minutes for the next train. The company called it \"truly inexcusable.\""
+  },
+  {
+   "id": "a6",
+   "who": "N",
+   "say": "Here's the thing. In Japan, leaving early is worse than being late. A late train still comes. An early train leaves people behind."
+  },
+  {
+   "id": "a7",
+   "who": "N",
+   "say": "Japan's railway rules even say so. A train must not leave before the time shown in its timetable."
+  },
+  {
+   "id": "a8",
+   "who": "N",
+   "say": "A timetable is a promise. But where did that promise come from? Let's go back about four hundred years.",
+   "cap": "A timetable is a promise. But where did that promise come from? Let's go back about 400 years.",
+   "after": 1.0
+  },
+  {
+   "id": "b1",
+   "who": "N",
+   "say": "Second clue. Welcome to Edo, the old name of Tokyo. There are no trains here, and almost nobody owns a clock."
+  },
+  {
+   "id": "b2",
+   "who": "N",
+   "say": "People still knew the time. But their hours were very different from ours."
+  },
+  {
+   "id": "b3",
+   "who": "N",
+   "say": "The daytime, from dawn to dusk, was cut into six parts. The night, from dusk to dawn, was cut into six more."
+  },
+  {
+   "id": "b4",
+   "who": "N",
+   "say": "In summer the days are long, so a daytime hour was long too. In winter, a daytime hour was short."
+  },
+  {
+   "id": "b5",
+   "who": "T",
+   "say": "Wait. An hour changed its size? Every season?",
+   "after": 0.4
+  },
+  {
+   "id": "b6",
+   "who": "N",
+   "say": "Yes. The hours stretched and shrank with the sun. That worked fine for farmers and shops. But it would be a nightmare for a train."
+  },
+  {
+   "id": "b7",
+   "who": "N",
+   "say": "So how did people in Edo know which hour it was? Listen.",
+   "after": 1.0
+  },
+  {
+   "id": "c1",
+   "who": "N",
+   "say": "Third clue. In the time of the second shogun, Tokugawa Hidetada, a time bell was set up in Honkokucho, in the heart of Edo.",
+   "cap": "Third clue. In the time of the second shogun, Tokugawa Hidetada, a time bell was set up in Honkokuchō, in the heart of Edo."
+  },
+  {
+   "id": "c2",
+   "who": "N",
+   "say": "It's said to be the first time bell in Edo. Day and night, it rang about every two hours, to tell the whole town the time."
+  },
+  {
+   "id": "c3",
+   "who": "N",
+   "say": "People even made a funny poem about it. The bell of Kokucho puts Edo to sleep, and wakes it up again.",
+   "cap": "People even made a funny poem about it: \"The bell of Kokuchō puts Edo to sleep, and wakes it up again.\""
+  },
+  {
+   "id": "c4",
+   "who": "T",
+   "say": "A bell that tells a whole city when to sleep? That's one bossy bell!",
+   "after": 0.4
+  },
+  {
+   "id": "c5",
+   "who": "N",
+   "say": "The bell you can see today seems to have been made in seventeen eleven. It's about one point seven meters tall, and it still hangs in Jisshi Park, in Tokyo.",
+   "cap": "The bell you can see today seems to have been made in 1711. It's about 1.7 m tall, and it still hangs in Jisshi Park, in Tokyo."
+  },
+  {
+   "id": "c6",
+   "who": "N",
+   "say": "But early in the Meiji era, the bell stopped telling the time. Something new was coming. Something made of iron.",
+   "after": 1.0
+  },
+  {
+   "id": "d1",
+   "who": "N",
+   "say": "Fourth clue. October fourteenth, eighteen seventy-two. Japan's very first railway opens, between Shimbashi in Tokyo and Yokohama.",
+   "cap": "Fourth clue. October 14, 1872. Japan's very first railway opens, between Shimbashi in Tokyo and Yokohama."
+  },
+  {
+   "id": "d2",
+   "who": "N",
+   "say": "The line was twenty-nine kilometers long. Without stopping, the trip took fifty-three minutes.",
+   "cap": "The line was 29 km long. Without stopping, the trip took 53 minutes."
+  },
+  {
+   "id": "d3",
+   "who": "T",
+   "say": "Fifty-three minutes? Walking would take all day!",
+   "cap": "53 minutes? Walking would take all day!",
+   "after": 0.4
+  },
+  {
+   "id": "d4",
+   "who": "N",
+   "say": "But think about it. A train leaves at one fixed time, for everyone. If the hours keep stretching and shrinking, how do you write a timetable?"
+  },
+  {
+   "id": "d5",
+   "who": "N",
+   "say": "It's not easy. And less than three months later, Japan changed its clocks.",
+   "after": 1.0
+  },
+  {
+   "id": "e1",
+   "who": "N",
+   "say": "Fifth clue. In late eighteen seventy-two, the government made a big announcement. Japan would switch to the same calendar as the West.",
+   "cap": "Fifth clue. In late 1872, the government made a big announcement. Japan would switch to the same calendar as the West."
+  },
+  {
+   "id": "e2",
+   "who": "N",
+   "say": "And every day would have twenty-four equal hours, in summer and in winter.",
+   "cap": "And every day would have 24 equal hours, in summer and in winter."
+  },
+  {
+   "id": "e3",
+   "who": "N",
+   "say": "It was so sudden that December third became January first, eighteen seventy-three. Most of December simply disappeared.",
+   "cap": "It was so sudden that December 3 became January 1, 1873. Most of December simply disappeared."
+  },
+  {
+   "id": "e4",
+   "who": "T",
+   "say": "December disappeared? What about the parties?",
+   "after": 0.4
+  },
+  {
+   "id": "e5",
+   "who": "N",
+   "say": "Then, in eighteen eighty-six, Japan picked one standard time for the whole country, based on the line of one hundred thirty-five degrees east.",
+   "cap": "Then, in 1886, Japan picked one standard time for the whole country, based on the line of 135° east."
+  },
+  {
+   "id": "e6",
+   "who": "N",
+   "say": "That line runs through the city of Akashi, near Kobe. Today, a clock tower stands right on top of it."
+  },
+  {
+   "id": "e7",
+   "who": "N",
+   "say": "One calendar, equal hours, one time for the country. The clocks were ready. But were the people?",
+   "after": 1.0
+  },
+  {
+   "id": "f1",
+   "who": "N",
+   "say": "Sixth clue. In nineteen twenty, the Tokyo Astronomical Observatory and a group for better everyday life created a new day. Time Day.",
+   "cap": "Sixth clue. In 1920, the Tokyo Astronomical Observatory and a group for better everyday life created a new day: Time Day."
+  },
+  {
+   "id": "f2",
+   "who": "N",
+   "say": "Its message was simple. Keep your time, and make daily life more efficient, like in Europe and America."
+  },
+  {
+   "id": "f3",
+   "who": "N",
+   "say": "They chose June tenth. The old history book Nihon Shoki says that on that day in six seventy-one, a water clock first told the time at the palace.",
+   "cap": "They chose June 10. The old history book Nihon Shoki says that on that day in 671, a water clock first told the time at the palace."
+  },
+  {
+   "id": "f4",
+   "who": "T",
+   "say": "A water clock? Like a leaky bucket?",
+   "after": 0.4
+  },
+  {
+   "id": "f5",
+   "who": "N",
+   "say": "Kind of. Water drips from one tank into the next at a steady speed, and the water level shows the time."
+  },
+  {
+   "id": "f6",
+   "who": "N",
+   "say": "Time Day is still marked in Japan every June tenth. But trains need more than clocks. They need people who don't slip up.",
+   "cap": "Time Day is still marked in Japan every June 10. But trains need more than clocks. They need people who don't slip up.",
+   "after": 1.0
+  },
+  {
+   "id": "g1",
+   "who": "N",
+   "say": "Seventh clue. Watch the driver of a Japanese train. He points at the signal, and says it out loud."
+  },
+  {
+   "id": "g2",
+   "who": "N",
+   "say": "This is called shisa kanko, pointing and calling. You look, you point, and you say what you see."
+  },
+  {
+   "id": "g3",
+   "who": "N",
+   "say": "It began more than a hundred years ago, with steam train crews calling out the signals. Pointing was added in the late nineteen twenties.",
+   "cap": "It began more than 100 years ago, with steam train crews calling out the signals. Pointing was added in the late 1920s."
+  },
+  {
+   "id": "g4",
+   "who": "T",
+   "say": "Pointing at things? My mom says that's rude!",
+   "after": 0.4
+  },
+  {
+   "id": "g5",
+   "who": "N",
+   "say": "Maybe. But it works. In nineteen ninety-four, Japan's Railway Technical Research Institute put it to the test.",
+   "cap": "Maybe. But it works. In 1994, Japan's Railway Technical Research Institute put it to the test."
+  },
+  {
+   "id": "g6",
+   "who": "N",
+   "say": "Without pointing or calling, people pushed the wrong button two point three eight percent of the time. With both, only zero point three eight percent.",
+   "cap": "Without pointing or calling, people pushed the wrong button 2.38% of the time. With both, only 0.38%."
+  },
+  {
+   "id": "g7",
+   "who": "N",
+   "say": "That's about one sixth as many mistakes. Today, even the New York City subway uses pointing and calling.",
+   "cap": "That's about 1/6 as many mistakes. Today, even the New York City subway uses pointing and calling."
+  },
+  {
+   "id": "g8",
+   "who": "N",
+   "say": "Small checks, done every single time. Now let's see what they can build.",
+   "after": 1.0
+  },
+  {
+   "id": "h1",
+   "who": "N",
+   "say": "Eighth clue. In nineteen sixty-four, just before the Tokyo Olympics, the Tokaido Shinkansen opened. It was the world's first train to run faster than two hundred kilometers an hour.",
+   "cap": "Eighth clue. In 1964, just before the Tokyo Olympics, the Tokaido Shinkansen opened. It was the world's first train to run faster than 200 km/h."
+  },
+  {
+   "id": "h2",
+   "who": "N",
+   "say": "Today, it runs about three hundred eighty trains a day.",
+   "cap": "Today, it runs about 380 trains a day."
+  },
+  {
+   "id": "h3",
+   "who": "N",
+   "say": "So how late is it? In fiscal year twenty sixteen, the average delay per train was just twenty-four seconds.",
+   "cap": "So how late is it? In fiscal year 2016, the average delay per train was just 24 seconds."
+  },
+  {
+   "id": "h4",
+   "who": "N",
+   "say": "And that number includes delays from earthquakes, heavy rain and heavy snow."
+  },
+  {
+   "id": "h5",
+   "who": "T",
+   "say": "Twenty-four seconds? Even with earthquakes?",
+   "cap": "24 seconds? Even with earthquakes?",
+   "after": 0.4
+  },
+  {
+   "id": "h6",
+   "who": "N",
+   "say": "In fiscal year twenty twenty-four, it was one point four minutes per train, also counting natural disasters. Still tiny, for hundreds of trains a day.",
+   "cap": "In fiscal year 2024, it was 1.4 minutes per train, also counting natural disasters. Still tiny, for hundreds of trains a day."
+  },
+  {
+   "id": "h7",
+   "who": "N",
+   "say": "And since it opened, no train accident has ever killed or injured a passenger on board.",
+   "after": 1.0
+  },
+  {
+   "id": "k1",
+   "who": "N",
+   "say": "Ninth clue. At Tokyo Station, a Shinkansen pulls in. It will leave again in just twelve minutes.",
+   "cap": "Ninth clue. At Tokyo Station, a Shinkansen pulls in. It will leave again in just 12 minutes."
+  },
+  {
+   "id": "k2",
+   "who": "N",
+   "say": "First the passengers get off. Then a cleaning crew has about seven minutes to get the whole train ready.",
+   "cap": "First the passengers get off. Then a cleaning crew has about 7 minutes to get the whole train ready."
+  },
+  {
+   "id": "k3",
+   "who": "N",
+   "say": "One person cleans one car, with about a hundred seats. Pick up the trash, turn the seats around, sweep, and do a final check.",
+   "cap": "One person cleans one car, with about 100 seats. Pick up the trash, turn the seats around, sweep, and do a final check."
+  },
+  {
+   "id": "k4",
+   "who": "T",
+   "say": "A hundred seats in seven minutes? I can't clean my room in a week!",
+   "cap": "100 seats in 7 minutes? I can't clean my room in a week!",
+   "after": 0.4
+  },
+  {
+   "id": "k5",
+   "who": "N",
+   "say": "When the train comes in and when it leaves, the crew line up and bow. People call it the seven-minute miracle.",
+   "cap": "When the train comes in and when it leaves, the crew line up and bow. People call it the \"7-minute miracle.\""
+  },
+  {
+   "id": "k6",
+   "who": "N",
+   "say": "Twelve minutes later, the train leaves on time. The whole station moves to the same clock.",
+   "cap": "12 minutes later, the train leaves on time. The whole station moves to the same clock.",
+   "after": 1.0
+  },
+  {
+   "id": "p1",
+   "who": "N",
+   "say": "Tenth clue. But what if a train is late? In Japan, there's a special piece of paper for that."
+  },
+  {
+   "id": "p2",
+   "who": "N",
+   "say": "It's called a chien shomeisho, a delay certificate. Railway companies hand them out when trains are late, even by as little as five minutes.",
+   "cap": "It's called a chien shōmeisho, a delay certificate. Railway companies hand them out when trains are late, even by as little as 5 minutes."
+  },
+  {
+   "id": "p3",
+   "who": "N",
+   "say": "You show it to your boss or your teacher. It proves that the train was late, not you."
+  },
+  {
+   "id": "p4",
+   "who": "T",
+   "say": "A paper that says it's not my fault? I need a hundred of those!",
+   "cap": "A paper that says it's not my fault? I need 100 of those!",
+   "after": 0.4
+  },
+  {
+   "id": "p5",
+   "who": "N",
+   "say": "In big cities, some companies even put them on their websites, so you can print one out at work."
+  },
+  {
+   "id": "p6",
+   "who": "N",
+   "say": "Think about what that means. Being on time is so normal that being late needs a piece of paper. So, are you ready for the answer?",
+   "after": 1.0
+  },
+  {
+   "id": "m1",
+   "who": "N",
+   "say": "So why do Japanese trains leave on time, right to the second?",
+   "after": 0.8
+  },
+  {
+   "id": "m2",
+   "who": "N",
+   "say": "There's no single magic secret. It's a long chain."
+  },
+  {
+   "id": "m3",
+   "who": "N",
+   "say": "First, a city that lived by a bell. Then a railway that needed one fixed time for everyone."
+  },
+  {
+   "id": "m4",
+   "who": "N",
+   "say": "Then equal hours, one standard time for the whole country, and a Time Day telling people to keep their time."
+  },
+  {
+   "id": "m5",
+   "who": "N",
+   "say": "And on top of that, thousands of small checks, every day. Point, call, clean, bow, and check the clock again."
+  },
+  {
+   "id": "m6",
+   "who": "N",
+   "say": "For Japanese railways, a timetable is a promise to everyone on the platform. So twenty seconds early is a broken promise.",
+   "cap": "For Japanese railways, a timetable is a promise to everyone on the platform. So 20 seconds early is a broken promise."
+  },
+  {
+   "id": "m7",
+   "who": "T",
+   "say": "So the company said sorry because it broke a promise!",
+   "after": 0.4
+  },
+  {
+   "id": "m8",
+   "who": "N",
+   "say": "Exactly. Not because anyone was angry. But because someone might have been left behind.",
+   "after": 1.0
+  },
+  {
+   "id": "z1",
+   "who": "N",
+   "say": "Next time you're on a platform in Japan, look up at the clock, and watch the driver point."
+  },
+  {
+   "id": "z2",
+   "who": "N",
+   "say": "The doors will close right on time. And that promise started long ago, with a bell in Edo."
+  },
+  {
+   "id": "z3",
+   "who": "T",
+   "say": "Next stop, my room! I'll be there in exactly seven minutes!",
+   "cap": "Next stop, my room! I'll be there in exactly 7 minutes!",
+   "after": 0.4
+  },
+  {
+   "id": "z4",
+   "who": "N",
+   "say": "Thanks for riding with Taro Explains Japan. See you on the next train."
+  }
+ ],
+ "music": [
+  [
+   0,
+   "mystery"
+  ],
+  [
+   "o2",
+   "playful"
+  ],
+  [
+   "o3",
+   "gentle"
+  ],
+  [
+   "o6",
+   "playful"
+  ],
+  [
+   "o7",
+   "hush"
+  ],
+  [
+   "o8",
+   "drive"
+  ],
+  [
+   "a1",
+   "tension"
+  ],
+  [
+   "a4",
+   "sad"
+  ],
+  [
+   "a6",
+   "gentle"
+  ],
+  [
+   "b1",
+   "wa"
+  ],
+  [
+   "b5",
+   "playful"
+  ],
+  [
+   "b6",
+   "wa"
+  ],
+  [
+   "c1",
+   "mystery"
+  ],
+  [
+   "c4",
+   "playful"
+  ],
+  [
+   "c5",
+   "wa"
+  ],
+  [
+   "d1",
+   "grand"
+  ],
+  [
+   "d3",
+   "playful"
+  ],
+  [
+   "d4",
+   "drive"
+  ],
+  [
+   "e1",
+   "bright"
+  ],
+  [
+   "e4",
+   "playful"
+  ],
+  [
+   "e5",
+   "wonder"
+  ],
+  [
+   "f1",
+   "gentle"
+  ],
+  [
+   "f4",
+   "playful"
+  ],
+  [
+   "f5",
+   "wonder"
+  ],
+  [
+   "g1",
+   "tension"
+  ],
+  [
+   "g4",
+   "playful"
+  ],
+  [
+   "g5",
+   "mystery"
+  ],
+  [
+   "g7",
+   "bright"
+  ],
+  [
+   "h1",
+   "grand"
+  ],
+  [
+   "h5",
+   "playful"
+  ],
+  [
+   "h6",
+   "wonder"
+  ],
+  [
+   "k1",
+   "drive"
+  ],
+  [
+   "k4",
+   "playful"
+  ],
+  [
+   "k5",
+   "festive"
+  ],
+  [
+   "p1",
+   "mystery"
+  ],
+  [
+   "p4",
+   "playful"
+  ],
+  [
+   "p6",
+   "hush"
+  ],
+  [
+   "m1",
+   "wonder"
+  ],
+  [
+   "m6",
+   "grand"
+  ],
+  [
+   "m7",
+   "playful"
+  ],
+  [
+   "z1",
+   "finale"
+  ]
+ ],
+ "sfx": [
+  [
+   "o1+.3",
+   "whoosh",
+   0.5
+  ],
+  [
+   "o2",
+   "boing",
+   0.6
+  ],
+  [
+   "o4+1",
+   "tick",
+   0.4
+  ],
+  [
+   "o6",
+   "boing",
+   0.5
+  ],
+  [
+   "o9",
+   "pop",
+   0.5
+  ],
+  [
+   "a2+2",
+   "knock",
+   0.4
+  ],
+  [
+   "a3+.5",
+   "wrong",
+   0.4
+  ],
+  [
+   "a4",
+   "boing",
+   0.5
+  ],
+  [
+   "b1+1",
+   "whoosh",
+   0.5
+  ],
+  [
+   "b5",
+   "boing",
+   0.6
+  ],
+  [
+   "b7+1",
+   "bell",
+   0.5
+  ],
+  [
+   "c2+1",
+   "bell",
+   0.5
+  ],
+  [
+   "c4",
+   "boing",
+   0.5
+  ],
+  [
+   "d1+1",
+   "whoosh",
+   0.6
+  ],
+  [
+   "d3",
+   "pop",
+   0.5
+  ],
+  [
+   "e3+1",
+   "sparkle",
+   0.5
+  ],
+  [
+   "e4",
+   "boing",
+   0.5
+  ],
+  [
+   "e6+1",
+   "ping",
+   0.5
+  ],
+  [
+   "f3+1",
+   "splash",
+   0.4
+  ],
+  [
+   "f4",
+   "boing",
+   0.5
+  ],
+  [
+   "g2+1",
+   "ping",
+   0.5
+  ],
+  [
+   "g4",
+   "boing",
+   0.5
+  ],
+  [
+   "g6+2",
+   "correct",
+   0.5
+  ],
+  [
+   "h1+1",
+   "whoosh",
+   0.6
+  ],
+  [
+   "h5",
+   "boing",
+   0.5
+  ],
+  [
+   "k2+1",
+   "tick",
+   0.4
+  ],
+  [
+   "k4",
+   "boing",
+   0.6
+  ],
+  [
+   "k5+1",
+   "sparkle",
+   0.5
+  ],
+  [
+   "p2+1",
+   "pop",
+   0.5
+  ],
+  [
+   "p4",
+   "boing",
+   0.5
+  ],
+  [
+   "m6",
+   "correct",
+   0.6
+  ],
+  [
+   "m7",
+   "pop",
+   0.5
+  ],
+  [
+   "z2+1",
+   "bell",
+   0.5
+  ],
+  [
+   "z3",
+   "boing",
+   0.5
+  ]
+ ],
+ "ambient": [
+  [
+   "o1",
+   "o9$",
+   "room"
+  ],
+  [
+   "a1",
+   "a8$",
+   "birds"
+  ],
+  [
+   "b1",
+   "b7$",
+   "wind"
+  ],
+  [
+   "c1",
+   "c6$",
+   "wind"
+  ],
+  [
+   "d1",
+   "d5$",
+   "birds"
+  ],
+  [
+   "e1",
+   "e7$",
+   "room"
+  ],
+  [
+   "f1",
+   "f6$",
+   "birds"
+  ],
+  [
+   "g1",
+   "g8$",
+   "room"
+  ],
+  [
+   "h1",
+   "h7$",
+   "wind"
+  ],
+  [
+   "k1",
+   "k6$",
+   "room"
+  ],
+  [
+   "p1",
+   "p6$",
+   "room"
+  ],
+  [
+   "z1",
+   "z4$",
+   "room"
+  ]
+ ],
+ "verticals": {
+  "short": {
+   "title": [
+    "A Train Left 20s Early.",
+    "Japan Said Sorry"
+   ],
+   "music": [
+    [
+     0,
+     "mystery"
+    ],
+    [
+     "s2",
+     "playful"
+    ],
+    [
+     "s3",
+     "gentle"
+    ],
+    [
+     "s6",
+     "playful"
+    ],
+    [
+     "s7",
+     "hush"
+    ],
+    [
+     "s8",
+     "grand"
+    ]
+   ],
+   "sfx": [
+    [
+     "s1+1",
+     "tick",
+     0.4
+    ],
+    [
+     "s2",
+     "boing",
+     0.6
+    ],
+    [
+     "s5+1",
+     "ping",
+     0.5
+    ],
+    [
+     "s6",
+     "boing",
+     0.5
+    ],
+    [
+     "s8",
+     "sparkle",
+     0.5
+    ]
+   ],
+   "lines": [
+    {
+     "id": "s1",
+     "who": "N",
+     "say": "A train in Japan left twenty seconds early. And the company said sorry.",
+     "cap": "A train in Japan|left 20 seconds early.|And the company|said sorry.",
+     "at": "o4",
+     "rate": 1,
+     "cam0": [
+      92,
+      4,
+      9,
+      -0.5,
+      4.2,
+      -0.4,
+      58
+     ],
+     "cam1": [
+      86,
+      4,
+      8,
+      -0.5,
+      4.2,
+      -0.4,
+      58
+     ]
+    },
+    {
+     "id": "s2",
+     "who": "T",
+     "say": "Wait, really? Just twenty seconds?",
+     "cap": "Wait, really?|Just 20 seconds?",
+     "at": "o6",
+     "rate": 1,
+     "cam0": [
+      116,
+      6,
+      6,
+      4,
+      2.05,
+      1.4,
+      55
+     ],
+     "cam1": [
+      122,
+      6,
+      5.5,
+      4,
+      2.05,
+      1.4,
+      55
+     ]
+    },
+    {
+     "id": "s3",
+     "who": "N",
+     "say": "It was November twenty seventeen, at Minami-Nagareyama Station near Tokyo. The train was supposed to leave at nine forty-four and forty seconds.",
+     "cap": "November 2017,|Minami-Nagareyama|Station, near Tokyo.|Due out at 9:44:40.",
+     "at": "o3",
+     "rate": 1,
+     "cam0": [
+      70,
+      8,
+      20,
+      2,
+      2.6,
+      -3,
+      62
+     ],
+     "cam1": [
+      80,
+      8,
+      17,
+      2,
+      2.6,
+      -3,
+      62
+     ]
+    },
+    {
+     "id": "s4",
+     "who": "N",
+     "say": "It left at nine forty-four and twenty seconds. No passengers complained.",
+     "cap": "It left at 9:44:20.|No passengers|complained.",
+     "at": "o4",
+     "rate": 1,
+     "cam0": [
+      120,
+      8,
+      14,
+      6,
+      2,
+      -3,
+      60
+     ],
+     "cam1": [
+      112,
+      8,
+      16,
+      8,
+      2,
+      -3,
+      60
+     ]
+    },
+    {
+     "id": "s4b",
+     "who": "N",
+     "say": "Why? The staff hadn't checked the departure time carefully enough.",
+     "cap": "Why? Staff hadn't|checked the|departure time|carefully enough.",
+     "at": "o4",
+     "rate": 1,
+     "cam0": [
+      100,
+      6,
+      12,
+      1,
+      3,
+      -1,
+      60
+     ],
+     "cam1": [
+      92,
+      6,
+      11,
+      1,
+      3,
+      -1,
+      60
+     ]
+    },
+    {
+     "id": "s5",
+     "who": "N",
+     "say": "But the company still said, we sincerely apologize for the inconvenience.",
+     "cap": "But the company said:|\"We sincerely|apologize for|the inconvenience.\"",
+     "at": "o5",
+     "rate": 1,
+     "cam0": [
+      95,
+      6,
+      9,
+      1,
+      3.2,
+      -1.6,
+      58
+     ],
+     "cam1": [
+      90,
+      6,
+      8,
+      1,
+      3.2,
+      -1.6,
+      58
+     ]
+    },
+    {
+     "id": "s6",
+     "who": "T",
+     "say": "Nobody was angry, and they still said sorry?",
+     "cap": "Nobody was angry,|and they still|said sorry?",
+     "at": "o6",
+     "rate": 1,
+     "cam0": [
+      124,
+      6,
+      5.5,
+      4,
+      2.05,
+      1.4,
+      55
+     ],
+     "cam1": [
+      112,
+      6,
+      5.5,
+      4,
+      2.05,
+      1.4,
+      55
+     ]
+    },
+    {
+     "id": "s7",
+     "who": "N",
+     "say": "In Japan, leaving early is worse than being late. A late train still comes. An early train leaves people behind.",
+     "cap": "Leaving early|is worse than late.|A late train comes.|An early one|leaves people behind.",
+     "at": "a6",
+     "rate": 1,
+     "cam0": [
+      88,
+      8,
+      14,
+      200,
+      3,
+      -1,
+      60
+     ],
+     "cam1": [
+      96,
+      8,
+      12,
+      200,
+      3,
+      -1,
+      60
+     ]
+    },
+    {
+     "id": "s7b",
+     "who": "N",
+     "say": "Japan's railway rules even say a train must not leave before the time in its timetable.",
+     "cap": "Railway rules say:|a train must not|leave before its|timetable time.",
+     "at": "a7",
+     "rate": 1,
+     "cam0": [
+      92,
+      4,
+      9,
+      201,
+      3.2,
+      -1.2,
+      58
+     ],
+     "cam1": [
+      86,
+      4,
+      8,
+      201,
+      3.2,
+      -1.2,
+      58
+     ]
+    },
+    {
+     "id": "s8",
+     "who": "N",
+     "say": "For Japanese railways, a timetable is a promise. The full story is on Taro Explains Japan.",
+     "cap": "A timetable|is a promise.|Full story on|Taro Explains Japan.",
+     "at": "m6",
+     "rate": 1,
+     "cam0": [
+      92,
+      4,
+      9,
+      2199.4,
+      3.8,
+      -2,
+      58
+     ],
+     "cam1": [
+      98,
+      6,
+      10,
+      2199.4,
+      3.8,
+      -2,
+      58
+     ]
+    }
+   ]
+  }
+ }
+}
