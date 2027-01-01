@@ -16,8 +16,8 @@ E=[('0','g3',dict(zoom=(1.0,1.10),zc=(.5,.55))),('a2-.5','b2',{}),('a3-.5','f3',
 ('j1-1.2','j1',dict(zoom=(1.0,1.06),zc=(.5,.55))),('j3-.5','j3',{}),('j4-.4','j4',{}),
 ('k1-1.2','k1',{}),('k2-.4','k2',{}),('k3-.4','f1',dict(rev=1,**HAZ)),('k4-.4','k4',{}),
 ('l1-1.2','l1',dict(zoom=(1.0,1.10),zc=(.3,.6))),('l2+2.6','l2',dict(zoom=(1.0,1.08),zc=(.5,.6))),('l3-.4','l3',dict(zoom=(1.0,1.10),zc=(.55,.6))),('l4-.4','l4',{}),
-('m1-1.2','g3',dict(zoom=(1.0,1.10),zc=(.5,.55))),('m2-.6','m2',{}),('m3-.4','m3',{}),('m4-.4','m2',dict(rev=1)),('m5-.5','m5',{}),('m6-.5','m6',HAZ)]
-TI=[('a4+1.0','a4$+2.0','一粒の砂の旅','砂浜から、とけたガラスの中へ','l'),('b3+3.2','b3$+.8','1/16〜2mm','「砂」と呼ばれる粒の大きさ','l'),
+('m1-1.2','g3',dict(zoom=(1.0,1.10),zc=(.5,.55))),('m2-.6','m2',{}),('m3-.4','m3',{}),('m4-.4','m2',dict(rev=1)),('m5-.5','m5',dict(zoom=(1.0,1.10),zc=(.35,.5))),('m6-.5','m6',HAZ)]
+TI=[('a4+1.0','a4$+2.0','一粒の砂の旅','砂浜から、溶けたガラスの中へ','l'),('b3+3.2','b3$+.8','1/16〜2mm','「砂」と呼ばれる粒の大きさ','l'),
 ('c2+.4','c2$+1.0','星砂','有孔虫という、小さな生きものの殻','l'),('c5+5.0','c5$+1.0','1年で 100kg以上','大きなブダイがつくる、白い砂','l'),('c7+.5','c7$+1.4','かんらん石','宝石の名前は、ペリドット','l'),
 ('d3+4.0','d3$+.6','石英','水晶と同じ鉱物','l'),('e1+4.4','e1$+1.2','鳴き砂','','l'),('f2+4.0','f2$+.9','およそ 34度','乾いた砂が、すべり落ちる斜面','l'),('g4+2.2','g4$+1.0','落ちる速さは、ほぼ同じ','','c'),
 ('h2+4.0','h2$+.8','2500km 以上','砂ぼこりの、海をこえる旅','l'),('h3+3.4','h3$+.8','およそ 2800万トン','1年で、アマゾンに降る砂ぼこり','l'),
@@ -56,7 +56,7 @@ CUTS=dict(
 )
 EDGE=dict(b1=13,b2=25,c1=9,c2=17,c5=11,c6=13,e3=13,k4=11);SMOOTH={};SKYCLIP=()
 LOOK=dict(b1=(1.04,1.25,1.22),b2=(1.04,1.25,1.22),c1=(1.05,1.22,1.25),c2=(1.05,1.22,1.25),c5=(1.08,1.25,1.15),e3=(1.05,1.15,1.05),c3=(1.06,1.18,1.2),c4=(1.06,1.18,1.2),e1=(1.05,1.15,1.1),e2=(1.05,1.15,1.1))
-ONE={k:(1.,1.,0) for k in('g1','g2','g3','l1','l2','l3','d3','j1')}
+ONE={k:(1.,1.,0) for k in('g1','g2','g3','l1','l2','l3','d3','j1','m5')}
 _d=os.path.dirname(os.path.abspath(__file__))+'/'
 at_=lambda s:sys.modules['__main__'].at(s)
 # ---- 雷（j1）: 暗い夜の1枚と、光った瞬間の1枚（j1L）を重ねる ----
@@ -100,16 +100,14 @@ def flow(n):
     def f(I,q):
         if n not in STR:return I
         W,H=q['W'],q['H'];cx,y0,y1,w=STR[n];cx*=W;y0*=H;y1*=H;w*=W;k='s'+n
-        if k not in _b:r=np.random.default_rng(3);_b[k]=cv2.GaussianBlur(r.normal(size=(4096,64)).astype(np.float32),(0,0),1.1)*2.2
+        if k not in _b:r=np.random.default_rng(3);_b[k]=cv2.GaussianBlur(r.normal(size=(4096,64)).astype(np.float32),(0,0),sigmaX=1.0,sigmaY=5.)*4.6
         N=_b[k];a,b=int(cx-w*1.6),int(cx+w*1.6)+1;ya,yb=int(y0),int(y1);yy,xx=np.mgrid[ya:yb,a:b].astype(np.float32);h=(yy-y0)/H;v=(.62*q['t']*H+14*h*0+(yy)*0);s=W/1920
-        m=cv2.remap(N,(xx-a)/s%62,((yy*.55-v*(1.+.0*h))/s)%4090,cv2.INTER_LINEAR);al=np.clip((w-np.abs(xx-cx))/(w*.25)+.5,0,1)*np.clip((yy-ya)/(6*s),0,1);R=I[ya:yb,a:b];lum=np.maximum(R.mean(2,keepdims=True),.03);R*=(1+.34*m*al)[...,None];I[ya:yb,a:b]=np.clip(R,0,1)
-        # 山の頂上で、はねて転がる粒
-        r=np.random.default_rng(int(q['t']*30)//1%997)
-        g=np.random.default_rng(11);n_=70;ph=g.random(n_);sp=g.uniform(1.1,2.2,n_);sd=g.choice((-1,1),n_);dr=g.uniform(.3,1.,n_);u=(q['t']*sp+ph)%1
-        if n!='g2':
+        m=cv2.remap(N,(xx-a)/s%62,((yy*.55-v*(1.+.0*h))/s)%4090,cv2.INTER_LINEAR);al=np.clip((w-np.abs(xx-cx))/(w*.25)+.5,0,1)*np.clip((yy-ya)/(6*s),0,1);R=I[ya:yb,a:b];lum=np.maximum(R.mean(2,keepdims=True),.03);R*=(1+.17*m*al)[...,None];I[ya:yb,a:b]=np.clip(R,0,1)
+        if n!='g2':   # 山の斜面を、はねて転がる粒
+            g=np.random.default_rng(11);n_=150;ph=g.random(n_);sp=g.uniform(.35,.9,n_);th=g.uniform(-1.5,1.5,n_);dr=g.uniform(.25,1.,n_);cl=g.uniform(.72,1.15,n_);sc=1. if n=='g3' else .24;u=(q['t']*sp+ph)%1;cy=np.floor(q['t']*sp+ph)
             for i in range(n_):
-                x=cx+sd[i]*dr[i]*u[i]*W*.050*(1 if n=='g3' else .25);y=y1+(u[i]*dr[i]*W*.050*.62-(.010*H*4*u[i]*(1-u[i]) if u[i]<.5 else 0))*(1 if n=='g3' else .25)
-                cv2.circle(I,(int(x*8),int(y*8)),int(max(1,1.5*s*(1 if n=='g3' else .5))*8),(float(.86),float(.62),float(.36)),-1,cv2.LINE_AA,3)
+                h_=math.sin(cy[i]*12.9+i*7.1);a_=th[i]*(.6+.4*h_);ro=(u[i]**1.35*.15+.004)*dr[i]*W*sc;x=cx+ro*math.sin(a_);y=y1+ro*(.57+.16*math.cos(a_))-abs(math.sin(u[i]*9))*(1-u[i])*.006*H*sc
+                k=min(1,(1-u[i])*4,u[i]*12)*.75;r_=max(1,int((1.9 if n=='g3' else .8)*s));X_,Y_=int(x),int(y);P_=I[Y_-r_:Y_+r_,X_-r_:X_+r_];P_+=(np.array((.90,.66,.40),np.float32)*cl[i]-P_)*k
         return I
     return f
 def sandwind(I,q):   # 風に流れる砂のもや
