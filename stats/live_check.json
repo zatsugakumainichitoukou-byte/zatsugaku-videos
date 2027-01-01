@@ -72,5 +72,17 @@
   "source_sec": 548.3,
   "result": "OK",
   "note": "1:25.8〜1:28.3の静止は、暦の図を見せながら語りが続く場面。字幕も音も出ていて正常"
+ },
+ "Taro Explains Japan/20270101/short": {
+  "id": "iWoHj5kog-M",
+  "title": "In Old Japan, Everyone Got a Year Older on New Year's Day #shorts",
+  "published": "2027-01-01T23:04+09:00",
+  "checked": "2027-01-01T23:50+09:00",
+  "source_sec": 51.3,
+  "result": "NG",
+  "problems": [
+   "0:18.4〜0:19.0の約0.6秒、前の場面の札「+1 for all」が次の場面に出てタローの顔をふさぐ（投稿元の動画から。en/anime/20270101/film.js の hudV の終わりが E('i3',1) で長い）。公開の状態・長さ・年齢制限・見られない国は正常"
+  ],
+  "notified": true
  }
 }
