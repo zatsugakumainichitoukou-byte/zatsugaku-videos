@@ -14,7 +14,7 @@ if which in('day','vista','crest','slip'):
     M=sandmat((.66,.345,.135),(.56,.27,.10),rip=.15,ramt=.55,rdir=.15 if not CR else 1.3);light('SUN',sd*100,(0,0,0),6.0,.55,(1,.78,.52))
 elif which=='night':
     M=sandmat((.46,.34,.24),(.36,.26,.18),rip=.15,ramt=.55,rdir=.15)
-field(h,-34,34,-6,60,1500,1500,M,1.5);field(lambda X,Y:h(X,Y)-np.where((np.abs(X)<33.5)&(Y<59.5),2.5,0),-420,420,-6,800,1300,1300,M,1.4)
+field(h,-420,420,-7,800,1900,1700,M,k=4.3)
 H=lambda x,y:float(h(np.array([x]),np.array([y]))[0])
 z0=H(-9,2)
 if which=='day':

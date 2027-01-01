@@ -3,7 +3,7 @@ import os,sys,json,math
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from lines import L,X
 import numpy as np,cv2
-HAZ=dict(fog=(.0030,60,(.80,.68,.55),.55))   # 砂漠の遠くのかすみ
+HAZ=dict(fog=(.0030,60,(.80,.72,.64),.20))   # 砂漠の遠くのかすみ
 E=[('0','g3',dict(zoom=(1.0,1.10),zc=(.5,.55))),('a2-.5','b2',{}),('a3-.5','f3',HAZ),('a4-.5','c3',{}),('a4+3.0','f1',dict(span=(0,.5),**HAZ)),('a4+5.6','l1',dict(zoom=(1.10,1.0))),
 ('b1-1.3','e2',{}),('b1+2.4','b1',{}),('b3-.5','b2',dict(rev=1)),('b4-.4','b1',dict(span=(.9,.3))),
 ('c1-1.2','c1',{}),('c2-.5','c2',{}),('c3-1.0','c3',dict(span=(.0,1))),('c4-.4','c4',{}),('c5-.4','c5',{}),('c6-.8','c7',{}),('c7-.4','c6',{}),
@@ -90,7 +90,7 @@ def storm(I,q):
         e=t-s0
         if e>=0:g+=.55*math.exp(-e*5)
     L_=_b['L'];f=min(1,f);I=I*(1-f)+L_*f
-    if g>.01:I=I+np.maximum(L_-I,0)*_b['G']*g*.8
+    if g>.01:I=I*(1+_b['G']*g*5.)+_b['G']*g*np.array((.05,.06,.09),np.float32)
     if b>.01:I=1-(1-np.clip(I,0,1))*(1-np.clip(_b['B'][...,None]*np.array((.80,.86,1.),np.float32)*min(1.1,b*1.3),0,1))
     return I
 BOLT={'':(.40,.62),'v':(.45,.56)}
@@ -117,5 +117,5 @@ def sandwind(I,q):   # 風に流れる砂のもや
     if 'w' not in _b:r=np.random.default_rng(5);a=r.normal(size=(512,512)).astype(np.float32);a=cv2.GaussianBlur(np.tile(a,(1,2)),(0,0),sigmaX=26,sigmaY=5)+.35*cv2.GaussianBlur(np.tile(a[::-1],(1,2)),(0,0),sigmaX=7,sigmaY=1.6);_b['w']=a/a.std()
     y,x=np.mgrid[0:H,0:W].astype(np.float32);N=_b['w'];t=q['t'];m=0
     for f,v,k in((.28,150,.6),(.55,330,.5),(1.1,700,.28)):m=m+k*cv2.remap(N,((x*f+t*v)%1000),((y*f*1.4+f*900+6*np.sin(x*.004+t))%508),cv2.INTER_LINEAR)
-    Z=q['Z'];d=np.clip(Z.reshape(H,W)/90,0,1) if Z is not None else 1;al=np.clip(.16+.24*m,0,.75)*(.25+.75*d);al=al[...,None];return I*(1-al)+np.array((.80,.62,.44),np.float32)*al
+    Z=q['Z'];d=cv2.GaussianBlur(cv2.dilate(np.clip(Z.reshape(H,W)/55,0,1),np.ones((27,27),np.uint8)),(0,0),5) if Z is not None else 1;al=np.clip(.42+.26*m,0,.88)*(.38+.62*d);al=al[...,None];return I*(1-al)+np.array((.80,.62,.44),np.float32)*al
 OVER={'j1':storm,'g1':flow('g1'),'g2':flow('g2'),'g3':flow('g3'),'a3':sandwind}

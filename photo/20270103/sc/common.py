@@ -61,9 +61,11 @@ def dunes(L):
             Z=np.maximum(Z,np.where(d<0,up,lee))
         return Z.reshape(sh)
     return h
-def field(h,x0,x1,y0,y1,nx,ny,mat,yp=1.,base=None,smooth=0):   # 高さの面。yp>1 で手前ほど細かい
+def field(h,x0,x1,y0,y1,nx,ny,mat,yp=1.,base=None,smooth=0,k=0):   # 高さの面。yp>1 で手前ほど細かい
     import cv2
-    x=np.linspace(x0,x1,nx+1,dtype=np.float32);y=(y0+(y1-y0)*np.linspace(0,1,ny+1)**yp).astype(np.float32);X,Y=np.meshgrid(x,y);Z=h(X,Y)
+    x=np.linspace(x0,x1,nx+1,dtype=np.float32);y=(y0+(y1-y0)*np.linspace(0,1,ny+1)**yp).astype(np.float32);
+    if k:x=((x0+x1)/2+(x1-x0)/2*np.sinh(k*np.linspace(-1,1,nx+1))/math.sinh(k)).astype(np.float32);y=(y0+(y1-y0)*np.sinh(k*np.linspace(0,1,ny+1))/math.sinh(k)).astype(np.float32)   # まん中・手前ほど細かい1枚の面（継ぎ目なし）
+    X,Y=np.meshgrid(x,y);Z=h(X,Y)
     if smooth:Z=cv2.GaussianBlur(Z,(0,0),smooth)
     me=D.meshes.new('fld');n=(nx+1)*(ny+1);co=np.stack([X,Y,Z],2).reshape(-1,3);i,j=np.meshgrid(np.arange(nx),np.arange(ny));a=(j*(nx+1)+i).ravel();F=np.stack([a,a+1,a+nx+2,a+nx+1],1).astype(np.int32)
     me.vertices.add(n);me.vertices.foreach_set('co',co.ravel());me.loops.add(len(F)*4);me.loops.foreach_set('vertex_index',F.ravel());me.polygons.add(len(F));me.polygons.foreach_set('loop_start',np.arange(0,len(F)*4,4,dtype=np.int32));me.polygons.foreach_set('loop_total',np.full(len(F),4,np.int32));me.update();me.validate();me.shade_smooth()
