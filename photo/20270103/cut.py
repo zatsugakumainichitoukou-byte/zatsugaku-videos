@@ -42,7 +42,7 @@ CUTS=dict(
  short=dict(start=.5,pause=1,tail=1.7,lines=[x_('q1'),x_('q2'),re_('j3','s3',.6,'電気の通り道で|砂が溶けて、|ガラスの管になります。|名前は「フルグライト」。|雷の化石とも|呼ばれます。'),re_('j4','s4',.6,'フロリダでは、|長さ5mを超えるものが|掘り出されました。'),x_('q3')],
   edl=[(0,'j1v',dict(zoom=(1.,1.05))),('q2-.3','j3v',{}),('s4-.3','j4v',{}),('q3-.3','j1v',dict(zoom=(1.05,1.)))],
   titles=[('0.2','q1$+.5','砂 × 雷','なにができる？','c'),('q2+.2','s3+2.6','ガラスの管','雷の通り道','c'),('s3+3.6','s3$+.3','フルグライト','雷の化石','c'),('s4+.8','s4$+.4','5m 以上','フロリダで掘り出されたもの','c')],
-  music=[(0,'dark'),('q2-.2','mystery'),('s4-.2','wonder'),('q3-.3','open')],amb=[('wind',0,'q3$+1.4',1.)],sfx=[('0.95','thunder',1.),('q2+.2','ping',.6),('s4+.8','ping',.5),('q3+.95','thunder',.7)]),
+  music=[(0,'dark'),('q2-.2','mystery'),('s4-.2','wonder'),('q3-.3','open')],amb=[('wind',0,'q3$+1.4',1.)],sfx=[('0.6','thunder',1.),('q2+.2','ping',.6),('s4+.8','ping',.5),('q3+.95','thunder',.7)]),
  # 21:00 白い砂浜
  short2=dict(start=.5,pause=1,tail=1.7,lines=[x_('r1'),x_('r2'),re_('c5','s3',.7,'サンゴの硬い骨が、|おなかの中で|すりつぶされて、|白い砂になって|出てきます。|大きなブダイなら、|1年で100kgを|超えるといわれます。'),re_('b3','s4',.6,'砂かどうかを決めるのは、|材料ではなく大きさだけ。|1/16ミリから|2ミリまでの粒を、|砂と呼びます。'),x_('r3')],
   edl=[(0,'c3v',{}),('r2-.3','c4v',{}),('s3+1.2','c5v',{}),('s4-.3','b1v',{}),('r3-.3','c3v',dict(rev=1))],
@@ -80,7 +80,7 @@ def _bolt(W,H,x0,x1,y1,seed):   # 稲妻の形（枝分かれ）。0..1 の画
 def storm(I,q):
     W,H=q['W'],q['H'];V='v' if H>W else '';c=os.environ.get('PHOTO_CUT','long')
     if 'L' not in _b:_b['L']=cv2.imread(_d+f'key/j1L{V}_one.jpg')[:,:,::-1].astype(np.float32)/255;gx,gy=BOLT[V];_b['B']=_bolt(W,H,W*(gx+.10),W*gx,H*gy,7);y,x=np.mgrid[0:H,0:W].astype(np.float32);_b['G']=np.exp(-(((x/W-.72)/.34)**2+((y/H-.30)/.26)**2))[...,None]
-    t=q['t'];S=[at_('j2+.9')] if c=='long' else [0.9]+([at_('q3+.9')] if t>6 else []);f=0;b=0;g=0
+    t=q['t'];S=[at_('j2+.9')] if c=='long' else [0.55]+([at_('q3+.9')] if t>6 else []);f=0;b=0;g=0
     for s0 in S:
         for d,a in((0,1.),(.36,.62)):
             e=t-s0-d
@@ -93,7 +93,7 @@ def storm(I,q):
     if g>.01:I=I*(1+_b['G']*g*5.)+_b['G']*g*np.array((.05,.06,.09),np.float32)
     if b>.01:I=1-(1-np.clip(I,0,1))*(1-np.clip(_b['B'][...,None]*np.array((.80,.86,1.),np.float32)*min(1.1,b*1.3),0,1))
     return I
-BOLT={'':(.40,.62),'v':(.45,.56)}
+BOLT={'':(.40,.62),'v':(.49,.625)}
 # ---- 砂時計の落ちる砂（1枚絵の上で、砂の筋だけ流す）: STR=(中心x, 上y, 下y, 幅)〔画面に対する割合〕 ----
 STR=json.load(open(_d+'stream.json')) if os.path.exists(_d+'stream.json') else {}
 def flow(n):
