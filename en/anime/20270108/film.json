@@ -1,0 +1,1364 @@
+{
+ "lang": "en",
+ "voices": {
+  "N": "en_m",
+  "T": "t2en"
+ },
+ "start": 0.6,
+ "tail": 3.5,
+ "tune": 8,
+ "lines": [
+  {
+   "id": "o1",
+   "who": "N",
+   "say": "Why are the streets in Japan so clean, when there are almost no trash cans?"
+  },
+  {
+   "id": "o2",
+   "who": "T",
+   "say": "Wait. I've been holding this empty bottle for an hour!",
+   "after": 0.4
+  },
+  {
+   "id": "o3",
+   "who": "N",
+   "say": "You're not alone, Taro. Japan's Tourism Agency asks foreign visitors what gave them trouble on their trip."
+  },
+  {
+   "id": "o4",
+   "who": "N",
+   "say": "In the latest survey, from late twenty twenty-five to early twenty twenty-six, the number one answer was: not enough trash cans.",
+   "cap": "In the latest survey (Nov 2025 to Jan 2026), the No. 1 answer was: not enough trash cans."
+  },
+  {
+   "id": "o5",
+   "who": "T",
+   "say": "Number one? Out of everything?",
+   "after": 0.4
+  },
+  {
+   "id": "o6",
+   "who": "N",
+   "say": "Yes. Seventeen point two percent of visitors said so. Talking with staff came second.",
+   "cap": "Yes. 17.2% of visitors said so. Talking with staff came second."
+  },
+  {
+   "id": "o7",
+   "who": "N",
+   "say": "And yet, the streets are clean. So where does all the trash go?",
+   "after": 0.8
+  },
+  {
+   "id": "o8",
+   "who": "N",
+   "say": "Today, let's follow the trash. To a train station, an old city, a school, a temple, and a stadium far away."
+  },
+  {
+   "id": "o9",
+   "who": "T",
+   "say": "Follow the trash? Okay, let's go!",
+   "after": 0.4
+  },
+  {
+   "id": "a1",
+   "who": "N",
+   "say": "Our first stop is a train station in Tokyo. Look around. Can you see a trash can?"
+  },
+  {
+   "id": "a2",
+   "who": "N",
+   "say": "In nineteen ninety-five, there was a poison gas attack on the Tokyo subway. After that, many stations took their trash cans away, for safety.",
+   "cap": "In 1995, there was a poison gas attack on the Tokyo subway. After that, many stations took their trash cans away, for safety."
+  },
+  {
+   "id": "a3",
+   "who": "N",
+   "say": "Even now, on big days, bins get closed. Before the Tokyo Marathon in twenty fifteen, police sealed trash bins in the city.",
+   "cap": "Even now, on big days, bins get closed. Before the 2015 Tokyo Marathon, police sealed trash bins in the city."
+  },
+  {
+   "id": "a4",
+   "who": "T",
+   "say": "So the trash cans went away for safety?",
+   "after": 0.4
+  },
+  {
+   "id": "a5",
+   "who": "N",
+   "say": "That's one reason. But here's the strange part. When the trash cans disappeared, the trash did not show up on the streets."
+  },
+  {
+   "id": "a6",
+   "who": "N",
+   "say": "People just changed what they did. And that is the real mystery.",
+   "after": 0.8
+  },
+  {
+   "id": "b1",
+   "who": "N",
+   "say": "Watch this man on his way to work. He finishes his rice ball, folds up the wrapper, and puts it in his bag."
+  },
+  {
+   "id": "b2",
+   "who": "N",
+   "say": "In Japan, there's an unspoken rule: you are responsible for your own trash. Many people carry wrappers and bottles home."
+  },
+  {
+   "id": "b3",
+   "who": "T",
+   "say": "He's taking his trash home? Like a souvenir?",
+   "after": 0.4
+  },
+  {
+   "id": "b4",
+   "who": "N",
+   "say": "Kind of! You can often find bins outside convenience stores."
+  },
+  {
+   "id": "b5",
+   "who": "N",
+   "say": "And next to many vending machines, there's a box for bottles and cans. But it's meant for the drinks from that machine."
+  },
+  {
+   "id": "b6",
+   "who": "N",
+   "say": "So Taro, your bottle came from this machine. It can go right here."
+  },
+  {
+   "id": "b7",
+   "who": "T",
+   "say": "Finally! Bye, bottle!",
+   "after": 0.4
+  },
+  {
+   "id": "c1",
+   "who": "N",
+   "say": "Now let's follow the trash into a home. Here, things get even more serious."
+  },
+  {
+   "id": "c2",
+   "who": "N",
+   "say": "In Japan, trash is sorted. Burnable trash. Plastics. Plastic bottles. Cans. And glass."
+  },
+  {
+   "id": "c3",
+   "who": "N",
+   "say": "And the rules are a little different in every city. So when you move, you learn the rules all over again."
+  },
+  {
+   "id": "c4",
+   "who": "T",
+   "say": "Five kinds of trash? My room only has one kind. Everywhere.",
+   "after": 0.4
+  },
+  {
+   "id": "c5",
+   "who": "N",
+   "say": "Ha! Even at summer festivals, people line up to put each piece of trash into the right bin.",
+   "after": 0.8
+  },
+  {
+   "id": "d1",
+   "who": "N",
+   "say": "Let's follow just one kind of trash: the plastic bottle. In Japan, it's called a PET bottle."
+  },
+  {
+   "id": "d2",
+   "who": "N",
+   "say": "In twenty nineteen, Japan collected ninety-three percent of its PET bottles. And eighty-five point eight percent were recycled.",
+   "cap": "In 2019, Japan collected 93.0% of its PET bottles, and 85.8% were recycled."
+  },
+  {
+   "id": "d7",
+   "who": "N",
+   "say": "Ten years before that, in twenty oh-nine, the collection rate was seventy-seven point four percent.",
+   "cap": "Ten years before that, in 2009, the collection rate was 77.4%."
+  },
+  {
+   "id": "d3",
+   "who": "T",
+   "say": "Wait, really? That's almost all of them!",
+   "after": 0.4
+  },
+  {
+   "id": "d4",
+   "who": "N",
+   "say": "Japan's Ministry of the Environment says that is among the highest in the world, far above Europe and America."
+  },
+  {
+   "id": "d5",
+   "who": "N",
+   "say": "A drink company, Kirin, compared them: about eighty-five percent in Japan, about forty in Europe, and about twenty in the United States.",
+   "cap": "Kirin compared them: about 85% in Japan, about 40% in Europe, and about 20% in the U.S."
+  },
+  {
+   "id": "d6",
+   "who": "N",
+   "say": "But one little town in the mountains goes much, much further.",
+   "after": 0.8
+  },
+  {
+   "id": "e1",
+   "who": "N",
+   "say": "Welcome to Kamikatsu, a small town in the green hills of Tokushima, on the island of Shikoku."
+  },
+  {
+   "id": "e2",
+   "who": "N",
+   "say": "In twenty oh-three, Kamikatsu became the first town in Japan to declare zero waste.",
+   "cap": "In 2003, Kamikatsu became the first town in Japan to declare \"zero waste.\""
+  },
+  {
+   "id": "e3",
+   "who": "N",
+   "say": "Garbage trucks have never come to people's doors here. People bring their own trash to the Zero Waste Center."
+  },
+  {
+   "id": "e9",
+   "who": "N",
+   "say": "And food scraps? People turn them into compost at home."
+  },
+  {
+   "id": "e4",
+   "who": "N",
+   "say": "And there, they sort it into forty-five different kinds.",
+   "cap": "And there, they sort it into 45 different kinds."
+  },
+  {
+   "id": "e10",
+   "who": "N",
+   "say": "It didn't start that way. In nineteen ninety-seven, there were nine kinds. Then twenty-two, then thirty-five, and now forty-five.",
+   "cap": "It didn't start that way. In 1997, there were 9 kinds. Then 22, then 35, and now 45."
+  },
+  {
+   "id": "e5",
+   "who": "T",
+   "say": "Forty-five?! I can't even count to forty-five that fast!",
+   "after": 0.4,
+   "cap": "45?! I can't even count to 45 that fast!"
+  },
+  {
+   "id": "e6",
+   "who": "N",
+   "say": "The town recycles about eighty percent of its waste. The national average is only about twenty percent.",
+   "cap": "The town recycles about 80% of its waste. The national average is only about 20%."
+  },
+  {
+   "id": "e7",
+   "who": "N",
+   "say": "There's even a shop called Kurukuru, where things people don't need are free for anyone to take. About five hundred fifty kilograms of them every month.",
+   "cap": "There's even a shop, Kurukuru, where things people don't need are free to take. About 550 kg of them every month."
+  },
+  {
+   "id": "e8",
+   "who": "N",
+   "say": "But is this a new idea? To find out, we have to go back in time. Way back.",
+   "after": 0.8
+  },
+  {
+   "id": "f1",
+   "who": "N",
+   "say": "This is Edo, the old name of Tokyo. Around the year eighteen hundred, about a million people lived here, more than in London or Paris.",
+   "cap": "This is Edo, the old name of Tokyo. Around 1800, about a million people lived here, more than in London or Paris."
+  },
+  {
+   "id": "f2",
+   "who": "T",
+   "say": "Wait, a million people? That's a lot of trash!",
+   "after": 0.4,
+   "seed": 2
+  },
+  {
+   "id": "f3",
+   "who": "N",
+   "say": "You'd think so. But in Edo, almost nothing was trash. Even the ash from the fire had a buyer."
+  },
+  {
+   "id": "f4",
+   "who": "N",
+   "say": "Ash buyers walked the town. They collected ash from homes and bathhouses, and sold it to farmers to help their crops grow."
+  },
+  {
+   "id": "f7",
+   "who": "N",
+   "say": "One professor who studied the history of ash says Japan may be the only country where merchants bought ash from the city to use somewhere else."
+  },
+  {
+   "id": "f5",
+   "who": "N",
+   "say": "Old paper had buyers too. They bought old account books and sold them to paper makers. The paper came back as new paper, even toilet paper."
+  },
+  {
+   "id": "f8",
+   "who": "N",
+   "say": "And human waste? Until around nineteen fifty-five, it was the most important fertilizer for farmers in Japan. Farmers paid for it, with money or vegetables.",
+   "cap": "And human waste? Until around 1955, it was the most important fertilizer for farmers in Japan. Farmers paid for it, with money or vegetables."
+  },
+  {
+   "id": "f9",
+   "who": "T",
+   "say": "They paid money for poop?!",
+   "after": 0.4
+  },
+  {
+   "id": "f6",
+   "who": "T",
+   "say": "Toilet paper from old books? So that's recycling!",
+   "after": 0.4
+  },
+  {
+   "id": "g1",
+   "who": "N",
+   "say": "And when something broke, you didn't throw it away. You called a repair man."
+  },
+  {
+   "id": "g2",
+   "who": "N",
+   "say": "Tinkers fixed pots and kettles, even the ones with holes in the bottom."
+  },
+  {
+   "id": "g3",
+   "who": "N",
+   "say": "Broken dishes were glued back together with starch from sticky rice. Wooden tubs got new bamboo hoops."
+  },
+  {
+   "id": "g4",
+   "who": "N",
+   "say": "People even bought old umbrellas. Workers fixed the ribs and pasted on new oiled paper."
+  },
+  {
+   "id": "g5",
+   "who": "T",
+   "say": "Someone fixed umbrellas for a living?",
+   "after": 0.4
+  },
+  {
+   "id": "g6",
+   "who": "N",
+   "say": "Yes! And Edo had about four thousand dealers who sold old clothes.",
+   "cap": "Yes! And Edo had about 4,000 dealers who sold old clothes."
+  },
+  {
+   "id": "g8",
+   "who": "N",
+   "say": "Clothes were woven by hand, and they cost a lot. Old kimonos were even taken apart and sold piece by piece."
+  },
+  {
+   "id": "g9",
+   "who": "N",
+   "say": "Even schoolbooks were used again and again. One arithmetic book at a temple school was used for one hundred nine years.",
+   "cap": "Even schoolbooks were used again and again. One arithmetic book at a temple school was used for 109 years."
+  },
+  {
+   "id": "g7",
+   "who": "N",
+   "say": "So, long ago, Japan learned not to waste things. But who keeps the streets clean today? The answer starts in a classroom.",
+   "after": 0.8
+  },
+  {
+   "id": "h1",
+   "who": "N",
+   "say": "It's a normal day at a Japanese school. The bell rings, the children stand up, and they grab brooms."
+  },
+  {
+   "id": "h2",
+   "who": "N",
+   "say": "In Japan, students clean their own school."
+  },
+  {
+   "id": "h3",
+   "who": "N",
+   "say": "In small groups, they take turns cleaning the classroom, the hallways, the music room, the schoolyard, and even the bathrooms."
+  },
+  {
+   "id": "h4",
+   "who": "T",
+   "say": "Even the bathrooms? Kids do that?",
+   "after": 0.4
+  },
+  {
+   "id": "h5",
+   "who": "N",
+   "say": "They use brooms, dustpans, and a cloth called a zokin. They wipe the floors by hand."
+  },
+  {
+   "id": "h6",
+   "who": "N",
+   "say": "And at the end of each term, there's a big cleaning, the o-soji. They even wax the floors."
+  },
+  {
+   "id": "h7",
+   "who": "N",
+   "say": "Kids learn to care for their school, and to work together.",
+   "after": 0.8
+  },
+  {
+   "id": "k1",
+   "who": "N",
+   "say": "Cleaning as something important is a very old idea. Let's visit Eiheiji, a Zen temple in the mountains of Fukui."
+  },
+  {
+   "id": "k2",
+   "who": "N",
+   "say": "It was founded by Zen Master Dogen, who lived from twelve hundred to twelve fifty-three. He started the Soto school of Zen in Japan.",
+   "cap": "It was founded by Zen Master Dogen (1200 to 1253), who started the Soto school of Zen in Japan."
+  },
+  {
+   "id": "k3",
+   "who": "N",
+   "say": "Here, young monks in training get up at three thirty in the morning. In winter, at four thirty.",
+   "cap": "Here, young monks in training get up at 3:30 a.m. In winter, at 4:30."
+  },
+  {
+   "id": "k4",
+   "who": "T",
+   "say": "Three thirty?! That's still night!",
+   "after": 0.4,
+   "cap": "3:30?! That's still night!"
+  },
+  {
+   "id": "k5",
+   "who": "N",
+   "say": "And they clean the long wooden hallways by hand, pushing a wet cloth all the way down. It's called zokin-gake."
+  },
+  {
+   "id": "k7",
+   "who": "N",
+   "say": "And the day ends with zazen, sitting meditation, until nine at night.",
+   "cap": "And the day ends with zazen, sitting meditation, until 9 p.m."
+  },
+  {
+   "id": "k6",
+   "who": "N",
+   "say": "Here, cleaning is not a chore you hurry through. It's part of the practice.",
+   "after": 0.8
+  },
+  {
+   "id": "m1",
+   "who": "N",
+   "say": "Now let's jump far away. Qatar. November twenty-third, twenty twenty-two. The soccer World Cup.",
+   "cap": "Now let's jump far away. Qatar. November 23, 2022. The soccer World Cup."
+  },
+  {
+   "id": "m2",
+   "who": "N",
+   "say": "Japan had just beaten Germany, with two late goals. The Japanese fans went wild."
+  },
+  {
+   "id": "m3",
+   "who": "N",
+   "say": "And then, they took out light blue trash bags, and started cleaning the stadium."
+  },
+  {
+   "id": "m4",
+   "who": "T",
+   "say": "After winning? They cleaned?",
+   "after": 0.4
+  },
+  {
+   "id": "m5",
+   "who": "N",
+   "say": "One fan told Al Jazeera: what you think is special is actually nothing unusual for us. It's a part of our education.",
+   "cap": "One fan told Al Jazeera: \"What you think is special is actually nothing unusual for us. It's a part of our education.\""
+  },
+  {
+   "id": "m6",
+   "who": "N",
+   "say": "In twenty eighteen, in Russia, Japan lost to Belgium at the very last moment. The fans cleaned up anyway.",
+   "cap": "In 2018, in Russia, Japan lost to Belgium at the very last moment. The fans cleaned up anyway."
+  },
+  {
+   "id": "m7",
+   "who": "N",
+   "say": "In Qatar, Japanese fans were even seen cleaning after a match their team didn't play in.",
+   "after": 0.8
+  },
+  {
+   "id": "p1",
+   "who": "N",
+   "say": "So, let's answer our question. Why are Japan's streets so clean, with almost no trash cans?"
+  },
+  {
+   "id": "p2",
+   "who": "N",
+   "say": "First, many bins went away, for safety. But people didn't drop their trash. They took it home."
+  },
+  {
+   "id": "p3",
+   "who": "N",
+   "say": "Because in Japan, your trash is your own. And keeping a shared place clean is a way of showing respect for others."
+  },
+  {
+   "id": "p4",
+   "who": "N",
+   "say": "That idea is old. In Edo, almost nothing was wasted. In Zen temples, cleaning is practice."
+  },
+  {
+   "id": "p5",
+   "who": "N",
+   "say": "And every child learns it with a broom and a zokin, at school, day after day."
+  },
+  {
+   "id": "p6",
+   "who": "T",
+   "say": "So the streets are clean because everyone cleans. Not because someone else does!",
+   "after": 0.4
+  },
+  {
+   "id": "p7",
+   "who": "N",
+   "say": "Exactly. The cleanest street isn't the one that gets cleaned the most. It's the one where nobody drops anything."
+  },
+  {
+   "id": "p8",
+   "who": "T",
+   "say": "Okay! I'm taking my trash home too!",
+   "after": 0.4
+  },
+  {
+   "id": "z1",
+   "who": "N",
+   "say": "Next time you visit Japan, bring a small bag for your trash. You'll fit right in."
+  },
+  {
+   "id": "z2",
+   "who": "T",
+   "say": "And if you find a trash can, take a picture. It's rare!",
+   "after": 0.4
+  },
+  {
+   "id": "z3",
+   "who": "N",
+   "say": "Thanks for watching. See you next time."
+  },
+  {
+   "id": "z4",
+   "who": "T",
+   "say": "Bye bye!",
+   "after": 0.4
+  }
+ ],
+ "music": [
+  [
+   0,
+   "mystery"
+  ],
+  [
+   "o2",
+   "playful"
+  ],
+  [
+   "o3",
+   "gentle"
+  ],
+  [
+   "o5",
+   "playful"
+  ],
+  [
+   "o7",
+   "hush"
+  ],
+  [
+   "o8",
+   "drive"
+  ],
+  [
+   "a1",
+   "tension"
+  ],
+  [
+   "a4",
+   "gentle"
+  ],
+  [
+   "a5",
+   "mystery"
+  ],
+  [
+   "b1",
+   "bright"
+  ],
+  [
+   "b3",
+   "playful"
+  ],
+  [
+   "b4",
+   "gentle"
+  ],
+  [
+   "b7",
+   "playful"
+  ],
+  [
+   "c1",
+   "gentle"
+  ],
+  [
+   "c4",
+   "playful"
+  ],
+  [
+   "c5",
+   "festive"
+  ],
+  [
+   "d1",
+   "bright"
+  ],
+  [
+   "d3",
+   "playful"
+  ],
+  [
+   "d4",
+   "grand"
+  ],
+  [
+   "d6",
+   "mystery"
+  ],
+  [
+   "e1",
+   "wonder"
+  ],
+  [
+   "e5",
+   "playful"
+  ],
+  [
+   "e6",
+   "gentle"
+  ],
+  [
+   "e8",
+   "mystery"
+  ],
+  [
+   "f1",
+   "wa"
+  ],
+  [
+   "f2",
+   "playful"
+  ],
+  [
+   "f3",
+   "wa"
+  ],
+  [
+   "f6",
+   "playful"
+  ],
+  [
+   "g1",
+   "wa"
+  ],
+  [
+   "g5",
+   "playful"
+  ],
+  [
+   "g6",
+   "wa"
+  ],
+  [
+   "g7",
+   "hush"
+  ],
+  [
+   "h1",
+   "bright"
+  ],
+  [
+   "h4",
+   "playful"
+  ],
+  [
+   "h5",
+   "gentle"
+  ],
+  [
+   "k1",
+   "hush"
+  ],
+  [
+   "k2",
+   "wa"
+  ],
+  [
+   "k4",
+   "playful"
+  ],
+  [
+   "k5",
+   "gentle"
+  ],
+  [
+   "m1",
+   "drive"
+  ],
+  [
+   "m2",
+   "festive"
+  ],
+  [
+   "m3",
+   "grand"
+  ],
+  [
+   "m4",
+   "playful"
+  ],
+  [
+   "m5",
+   "gentle"
+  ],
+  [
+   "p1",
+   "hush"
+  ],
+  [
+   "p2",
+   "wonder"
+  ],
+  [
+   "p5",
+   "grand"
+  ],
+  [
+   "p6",
+   "playful"
+  ],
+  [
+   "p7",
+   "sad"
+  ],
+  [
+   "p8",
+   "playful"
+  ],
+  [
+   "z1",
+   "finale"
+  ]
+ ],
+ "sfx": [
+  [
+   "o1+.3",
+   "whoosh",
+   0.5
+  ],
+  [
+   "o2",
+   "boing",
+   0.5
+  ],
+  [
+   "o5",
+   "boing",
+   0.5
+  ],
+  [
+   "o9",
+   "boing",
+   0.5
+  ],
+  [
+   "a4",
+   "boing",
+   0.5
+  ],
+  [
+   "b3",
+   "boing",
+   0.5
+  ],
+  [
+   "b7",
+   "boing",
+   0.5
+  ],
+  [
+   "c4",
+   "boing",
+   0.5
+  ],
+  [
+   "d3",
+   "boing",
+   0.5
+  ],
+  [
+   "e5",
+   "boing",
+   0.5
+  ],
+  [
+   "f2",
+   "boing",
+   0.5
+  ],
+  [
+   "f6",
+   "boing",
+   0.5
+  ],
+  [
+   "g5",
+   "boing",
+   0.5
+  ],
+  [
+   "h4",
+   "boing",
+   0.5
+  ],
+  [
+   "k4",
+   "boing",
+   0.5
+  ],
+  [
+   "m4",
+   "boing",
+   0.5
+  ],
+  [
+   "p6",
+   "boing",
+   0.5
+  ],
+  [
+   "p8",
+   "boing",
+   0.5
+  ],
+  [
+   "z2",
+   "boing",
+   0.5
+  ],
+  [
+   "z4",
+   "boing",
+   0.5
+  ],
+  [
+   "a1+1",
+   "whoosh",
+   0.5
+  ],
+  [
+   "a3+1",
+   "tick",
+   0.4
+  ],
+  [
+   "b1+1",
+   "step",
+   0.5
+  ],
+  [
+   "b6+2",
+   "pop",
+   0.5
+  ],
+  [
+   "c2+1",
+   "pop",
+   0.4
+  ],
+  [
+   "c2+3",
+   "pop",
+   0.4
+  ],
+  [
+   "d2+2",
+   "ping",
+   0.5
+  ],
+  [
+   "e1+1",
+   "whoosh",
+   0.5
+  ],
+  [
+   "e4+1",
+   "sparkle",
+   0.5
+  ],
+  [
+   "f1+1",
+   "whoosh",
+   0.5
+  ],
+  [
+   "f4+1",
+   "bell",
+   0.4
+  ],
+  [
+   "g2+1",
+   "knock",
+   0.4
+  ],
+  [
+   "h1+1",
+   "bell",
+   0.5
+  ],
+  [
+   "k1+1",
+   "bell",
+   0.4
+  ],
+  [
+   "m1+1",
+   "whoosh",
+   0.6
+  ],
+  [
+   "m2+1",
+   "hit",
+   0.5
+  ],
+  [
+   "m3+2",
+   "sparkle",
+   0.5
+  ],
+  [
+   "p2+1",
+   "ping",
+   0.4
+  ],
+  [
+   "p7+2",
+   "sparkle",
+   0.5
+  ]
+ ],
+ "ambient": [
+  [
+   "o1",
+   "o9$",
+   "birds"
+  ],
+  [
+   "a1",
+   "a6$",
+   "room"
+  ],
+  [
+   "b1",
+   "b7$",
+   "birds"
+  ],
+  [
+   "c1",
+   "c5$",
+   "room"
+  ],
+  [
+   "d1",
+   "d6$",
+   "room"
+  ],
+  [
+   "e1",
+   "e8$",
+   "birds"
+  ],
+  [
+   "f1",
+   "f6$",
+   "wind"
+  ],
+  [
+   "g1",
+   "g7$",
+   "room"
+  ],
+  [
+   "h1",
+   "h7$",
+   "room"
+  ],
+  [
+   "k1",
+   "k6$",
+   "wind"
+  ],
+  [
+   "m1",
+   "m7$",
+   "room"
+  ],
+  [
+   "z1",
+   "z4$",
+   "birds"
+  ]
+ ],
+ "verticals": {
+  "short": {
+   "title": [
+    "This Town Sorts Trash",
+    "Into 45 Kinds"
+   ],
+   "music": [
+    [
+     0,
+     "mystery"
+    ],
+    [
+     "s2",
+     "playful"
+    ],
+    [
+     "s3",
+     "wonder"
+    ],
+    [
+     "s5",
+     "gentle"
+    ],
+    [
+     "s6",
+     "playful"
+    ],
+    [
+     "s7",
+     "bright"
+    ],
+    [
+     "s8",
+     "grand"
+    ]
+   ],
+   "sfx": [
+    [
+     "s1+1",
+     "sparkle",
+     0.5
+    ],
+    [
+     "s2",
+     "boing",
+     0.6
+    ],
+    [
+     "s3+2",
+     "whoosh",
+     0.4
+    ],
+    [
+     "s5+2",
+     "ping",
+     0.5
+    ],
+    [
+     "s6",
+     "boing",
+     0.5
+    ],
+    [
+     "s7+1",
+     "pop",
+     0.5
+    ]
+   ],
+   "lines": [
+    {
+     "id": "s1",
+     "who": "N",
+     "say": "This town in Japan sorts its trash into forty-five kinds.",
+     "cap": "This town in Japan|sorts its trash|into 45 kinds.",
+     "at": "e4+5",
+     "rate": 1,
+     "cam0": [
+      92,
+      12,
+      14,
+      999,
+      3,
+      -3,
+      60
+     ],
+     "cam1": [
+      84,
+      12,
+      12,
+      999,
+      3,
+      -3,
+      60
+     ]
+    },
+    {
+     "id": "s2",
+     "who": "T",
+     "say": "Forty-five?! Who can even remember that?",
+     "cap": "45?! Who can|even remember that?",
+     "at": "e5",
+     "rate": 1,
+     "cam0": [
+      118,
+      6,
+      6,
+      1003.2,
+      2.05,
+      2.8,
+      55
+     ],
+     "cam1": [
+      126,
+      6,
+      5.5,
+      1003.2,
+      2.05,
+      2.8,
+      55
+     ]
+    },
+    {
+     "id": "s10",
+     "who": "N",
+     "say": "It didn't start that way. In nineteen ninety-seven, there were nine kinds. Then twenty-two, then thirty-five, and now forty-five.",
+     "cap": "In 1997, there|were 9 kinds.|Then 22,|then 35,|and now 45.",
+     "at": "e3+6",
+     "rate": 1,
+     "cam0": [
+      92,
+      24,
+      14,
+      999,
+      2,
+      -3.5,
+      60
+     ],
+     "cam1": [
+      100,
+      26,
+      12,
+      999,
+      2,
+      -3.5,
+      60
+     ]
+    },
+    {
+     "id": "s3",
+     "who": "N",
+     "say": "It's Kamikatsu, a small town in the hills of Tokushima. In twenty oh-three, it was the first town in Japan to declare zero waste.",
+     "cap": "It's Kamikatsu,|a small town|in Tokushima.|In 2003, the first|town in Japan|to declare|\"zero waste.\"",
+     "at": "e2",
+     "rate": 1,
+     "cam0": [
+      95,
+      8,
+      16,
+      1000,
+      3.5,
+      -3,
+      60
+     ],
+     "cam1": [
+      85,
+      8,
+      14,
+      1000,
+      3.5,
+      -3,
+      60
+     ]
+    },
+    {
+     "id": "s4",
+     "who": "N",
+     "say": "Garbage trucks have never come to people's doors. Everyone brings their own trash to the Zero Waste Center.",
+     "cap": "No garbage truck|has ever come|to people's doors.|They bring their|own trash to the|Zero Waste Center.",
+     "at": "e3",
+     "rate": 1,
+     "cam0": [
+      80,
+      8,
+      14,
+      998,
+      2.6,
+      -2,
+      60
+     ],
+     "cam1": [
+      92,
+      8,
+      12,
+      998,
+      2.6,
+      -2,
+      60
+     ]
+    },
+    {
+     "id": "s9",
+     "who": "N",
+     "say": "Food scraps? People turn them into compost at home.",
+     "cap": "Food scraps?|People turn them|into compost|at home.",
+     "at": "e9",
+     "rate": 1,
+     "cam0": [
+      100,
+      8,
+      14,
+      1002,
+      2.6,
+      -1,
+      60
+     ],
+     "cam1": [
+      90,
+      8,
+      12,
+      1002,
+      2.6,
+      -1,
+      60
+     ]
+    },
+    {
+     "id": "s5",
+     "who": "N",
+     "say": "The town recycles about eighty percent of its waste. The national average is about twenty.",
+     "cap": "The town recycles|about 80%|of its waste.|The national average|is about 20%.",
+     "at": "e6",
+     "rate": 1,
+     "cam0": [
+      95,
+      8,
+      12,
+      999,
+      3.2,
+      -3,
+      58
+     ],
+     "cam1": [
+      100,
+      12,
+      11,
+      999,
+      3.2,
+      -3,
+      58
+     ]
+    },
+    {
+     "id": "s6",
+     "who": "T",
+     "say": "Eighty percent? That's four times more!",
+     "cap": "80%? That's four|times more!",
+     "at": "e5",
+     "rate": 1,
+     "cam0": [
+      124,
+      6,
+      5.5,
+      1003.2,
+      2.05,
+      2.8,
+      55
+     ],
+     "cam1": [
+      114,
+      6,
+      5.5,
+      1003.2,
+      2.05,
+      2.8,
+      55
+     ]
+    },
+    {
+     "id": "s7",
+     "who": "N",
+     "say": "And at the Kurukuru shop, things people don't need are free for anyone to take.",
+     "cap": "And at the|Kurukuru shop,|things people|don't need are|free to take.",
+     "at": "e7",
+     "rate": 1,
+     "cam0": [
+      92,
+      8,
+      13,
+      1002,
+      3,
+      -3,
+      60
+     ],
+     "cam1": [
+      84,
+      8,
+      11,
+      1002,
+      3,
+      -3,
+      60
+     ]
+    },
+    {
+     "id": "s11",
+     "who": "N",
+     "say": "About five hundred fifty kilograms of things get a second life there every month.",
+     "cap": "About 550 kg|of things get|a second life there|every month.",
+     "at": "e7",
+     "rate": 1,
+     "cam0": [
+      84,
+      8,
+      11,
+      1002,
+      3,
+      -3,
+      60
+     ],
+     "cam1": [
+      94,
+      8,
+      10,
+      1002,
+      3,
+      -3,
+      60
+     ]
+    },
+    {
+     "id": "s8",
+     "who": "N",
+     "say": "Would this work where you live?",
+     "cap": "Would this work|where you live?",
+     "at": "e6+3",
+     "rate": 1,
+     "cam0": [
+      100,
+      20,
+      18,
+      999,
+      2,
+      -3,
+      62
+     ],
+     "cam1": [
+      90,
+      24,
+      22,
+      999,
+      2,
+      -3,
+      62
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -176,5 +176,32 @@
    "-8768747396814651338",
    "4108412149095680796"
   ]
+ },
+ {
+  "date": "2027-01-08",
+  "theme": "Why Japan's streets are clean with almost no trash cans: JTA survey (few trash cans = top trouble 17.2%), 1995 bin removal, 2015 Tokyo Marathon sealed bins, take your trash home, konbini and vending-machine bins, sorting by city, PET bottle 93.0%/85.8% (2019), Kirin comparison, Kamikatsu zero waste 2003 / 45 kinds / 80% / Kurukuru, Edo recycling (ash buyers, used paper, tinkers, rice-starch repair, umbrellas, 4,000 used-clothes dealers), school cleaning (o-soji), Eiheiji zokin-gake, 2022 World Cup fans cleaning",
+  "question": "Why are Japan's streets so clean, when there are almost no trash cans?",
+  "facts": [
+   "観光庁の訪日外国人旅行者の受入環境調査（2025年11月18日〜2026年1月13日、4,110人）で、旅行中に困ったことの1位は「ごみ箱の少なさ」17.2%（前回に続き最多）。2位はスタッフとのコミュニケーション15.4%、混雑12.9%（観光庁）",
+   "1995年の東京の地下鉄サリン事件のあと、駅などの公共のごみ箱の多くが安全のため撤去された。2015年の東京マラソンの前には警察がごみ箱を封印した（Bloomberg、Metropolis）",
+   "日本では自分のごみは自分で責任を持つという暗黙のルールがあり、包み紙やボトルを家まで持ち帰る人が多い。ごみ箱はコンビニの外にあることが多く、自販機の横の回収箱はその自販機で買った缶・びん用（Metropolis）",
+   "ごみは可燃・プラ・PETボトル・缶・びんなどに分別し、区分は自治体ごとに少しずつ違う。祭りでも人々が並んで分別して捨てる（Metropolis）",
+   "PETボトルの回収率は2019年度に93.0%、リサイクル率は85.8%で、欧米を大きく上回り世界最高水準（環境省）。キリンの説明では日本約85%、欧州約40%、米国約20%（Impress）",
+   "徳島県上勝町は2003年に日本で初めて「ゼロ・ウェイスト宣言」をした。ごみ収集車の戸別収集はなく、住民がゼロ・ウェイストセンターに持ち込み、45分別する。リサイクル率は約80%（全国平均は約20%）（観光庁多言語解説文、nippon.com）",
+   "上勝町の「くるくる工房」（くるくるショップ）は、いらない物を置いていき誰でも無料で持ち帰れる店で、毎月約550kgが再利用される（nippon.com）",
+   "江戸は当時世界最大級の都市で、人口は推定100万〜125万人。ロンドン約86万人（1801年）、パリ約67万人（1802年）より多い（JFS ジャパン・フォー・サステナビリティ）",
+   "江戸では灰買いが家や湯屋の灰を買い集め、肥料として農家に売った。紙くず買いは古い帳面などを買って紙すきに売り、再生紙（ちり紙まで）になった（JFS、東京都立図書館）",
+   "江戸の鋳掛屋は底に穴のあいた鍋・釜も直し、瀬戸物は餅米のでんぷんでつなぎ、桶は竹のたがを替えた。古傘買いが集めた傘は骨を直して油紙を張り替えた。古着屋は江戸に約4,000軒あった（JFS、東京都立図書館）",
+   "日本の学校では児童・生徒が自分たちで掃除をする。班ごとに教室・廊下・音楽室・校庭・トイレなどを交代で担当し、ほうき・ちりとり・雑巾を使う。学期末には床のワックスがけなどの大掃除がある（国際交流基金 Kids Web Japan、TJF）",
+   "永平寺は曹洞宗を日本で開いた道元（1200〜1253）の寺。修行僧（雲水）は3時半（冬は4時半）に起き、長い廊下を手で雑巾がけする（観光庁多言語解説文）",
+   "2022年11月23日、カタールW杯のハリファ国際スタジアムで日本がドイツに逆転勝ちしたあと、日本のサポーターは水色のごみ袋でスタンドを掃除した。ファンは「特別だと思うことも私たちには普通。教育の一部」と話した。2018年ロシア大会のベルギー戦の敗戦後も掃除し、カタールでは日本が出ない試合の後にも掃除する姿が見られた（Al Jazeera）"
+  ],
+  "voice_preset": "en_m",
+  "long_title": "Why Japan Is So Clean With Almost No Trash Cans",
+  "short_title": "This Japanese Town Sorts Its Trash Into 45 Kinds #shorts",
+  "metricool_uuids": [
+   "7423850355562596149",
+   "-4568883472292820587"
+  ]
  }
 ]
